@@ -1,0 +1,30 @@
+locale,market,query,intent,cluster,target_url,volume,difficulty,metric_source,observed_date,evidence_id,priority
+en,English,how to create a strong password,tool,howto,/en/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+en,English,best password manager,commercial,manager,/en/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-031,P1
+en,English,password manager,commercial,manager,/en/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+en,English,12 character password,length,password,/en/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-033,P2
+en,English,passphrase,informational,passphrase,/en/guides/passphrase-vs-password-entropy,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-034,P2
+en,English,NIST 800-63B password rules,informational,policy,/en/guides/nist-800-63b-password-rules,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-035,P2
+en,English,NordPass review,commercial,manager,/en/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-036,P1
+ua,Ukrainian,надійний пароль,tool,strength,/ua/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+ua,Ukrainian,пароль менеджер,commercial,manager,/ua/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+ru,Russian,надёжный пароль,tool,strength,/ru/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+ru,Russian,парольный менеджер,commercial,manager,/ru/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+de,German,sicheres Passwort,tool,strength,/de/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+de,German,Passwort-Manager,commercial,manager,/de/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+es,Spanish,contraseña segura,tool,strength,/es/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+es,Spanish,gestor de contraseñas,commercial,manager,/es/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+fr,French,mot de passe sécurisé,tool,strength,/fr/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+fr,French,gestionnaire de mots de passe,commercial,manager,/fr/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+it,Italian,password sicuro,tool,strength,/it/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+it,Italian,gestor di password,commercial,manager,/it/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+pt,Portuguese (BR),senha segura,tool,strength,/pt/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+pt,Portuguese (BR),gerenciador de senhas,commercial,manager,/pt/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+pl,Polish,bezpieczny hasło,tool,strength,/pl/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+pl,Polish,menedżer hasła,commercial,manager,/pl/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+ja,Japanese,安全なパスワード,tool,strength,/ja/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+ja,Japanese,パスワードマネージャー,commercial,manager,/ja/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+zh,Chinese (Simplified),安全密码,tool,strength,/zh/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+zh,Chinese (Simplified),密码管理器,commercial,manager,/zh/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1
+vi,Vietnamese,mật khẩu an toàn,tool,strength,/vi/guides/how-to-create-strong-passwords,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-030,P1
+vi,Vietnamese,quản lý mật khẩu,commercial,manager,/vi/best-password-managers-2026,unknown,unknown,keyword-map autocomplete,2026-11-07,EV-032,P1

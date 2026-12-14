@@ -63,7 +63,7 @@ button:disabled,
 }
 
 /* Per-language font families. */
-.container.ua *,
+.container.uk *,
 .container.ru * {
   font-family: var(--font-arsenal), sans-serif !important;
 }
@@ -159,8 +159,8 @@ button:disabled,
 
 /* Locale fonts for portaled dialogs, which render outside .container.<locale>.
    The global * font rule beats inheritance, so descendants must be targeted too. */
-.locale-font-ua,
-.locale-font-ua *,
+.locale-font-uk,
+.locale-font-uk *,
 .locale-font-ru,
 .locale-font-ru * {
   font-family: var(--font-arsenal), sans-serif !important;
@@ -523,7 +523,7 @@ button {
   font-weight: 400;
 }
 
-.container.ua button,
+.container.uk button,
 .container.ru button {
   font-family: var(--font-arsenal), sans-serif !important;
   font-weight: 500;
@@ -544,7 +544,7 @@ h2 {
   font-weight: 700;
 }
 
-.container.ua h2,
+.container.uk h2,
 .container.ru h2 {
   font-family: var(--font-arsenal), sans-serif !important;
 }
@@ -560,8 +560,8 @@ footer a {
   font-weight: 400;
 }
 
-.container.ua header a,
-.container.ua footer a,
+.container.uk header a,
+.container.uk footer a,
 .container.ru header a,
 .container.ru footer a {
   font-family: var(--font-arsenal), sans-serif !important;
@@ -723,7 +723,7 @@ ol {
 }
 
 /* Additional per-language styles. */
-.container.ua,
+.container.uk,
 .container.ru {
   font-family: var(--font-arsenal), sans-serif !important;
 }
@@ -747,15 +747,15 @@ ol {
 }
 
 /* Headings and body text per language. */
-.container.ua h1,
-.container.ua h2,
-.container.ua h3,
-.container.ua h4,
-.container.ua h5,
-.container.ua h6,
-.container.ua p,
-.container.ua span,
-.container.ua div,
+.container.uk h1,
+.container.uk h2,
+.container.uk h3,
+.container.uk h4,
+.container.uk h5,
+.container.uk h6,
+.container.uk p,
+.container.uk span,
+.container.uk div,
 .container.ru h1,
 .container.ru h2,
 .container.ru h3,
@@ -938,7 +938,7 @@ ol {
   position: relative;
 }
 
-/* Print stylesheet (tools.org.ua audit recommendation: +1.5 score) */
+/* Print stylesheet (tools.org.uk audit recommendation: +1.5 score) */
 @media print {
   header,
   footer,

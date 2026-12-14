@@ -120,7 +120,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Wi-Fi пароль: як створити та змінити надійний пароль мережі',
   excerpt:
     'Практичний гід: як вибрати надійний пароль Wi-Fi, змінити його на роутері та відокремити гостьові й розумні пристрої в окрему мережу. Пароль Wi-Fi захищає не лише інтернет.',

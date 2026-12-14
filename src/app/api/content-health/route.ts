@@ -161,7 +161,7 @@ export async function GET(request: Request) {
 
   try {
     const source = resolveSource();
-    const probeLocale = process.env.CONTENT_HEALTH_PROBE_LOCALE || 'ua';
+    const probeLocale = process.env.CONTENT_HEALTH_PROBE_LOCALE || 'uk';
     const probeSlug = process.env.CONTENT_HEALTH_PROBE_SLUG || 'how-to-create-strong-passwords';
 
     const [mongo, postgres, guide] = await Promise.all([

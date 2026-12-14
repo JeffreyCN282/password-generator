@@ -22,7 +22,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const CSV_PATH = path.join(ROOT, 'docs', 'backlink-sources.csv');
 const DEFAULT_TARGET = 'www.generatepasswordto.me';
-const UA = 'generatepasswordto.me-link-audit/1.0 (+https://www.generatepasswordto.me)';
+const UK = 'generatepasswordto.me-link-audit/1.0 (+https://www.generatepasswordto.me)';
 
 const args = new Map(
   process.argv.slice(2).map((raw) => {
@@ -118,7 +118,7 @@ async function probe(url) {
     const response = await fetch(url, {
       redirect: 'follow',
       signal: AbortSignal.timeout(12_000),
-      headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml' },
+      headers: { 'user-agent': UK, accept: 'text/html,application/xhtml+xml' },
     });
     const body = response.headers.get('content-type')?.includes('text/html')
       ? await response.text()
@@ -219,7 +219,7 @@ async function verify(pageUrl, target) {
   const response = await fetch(pageUrl, {
     redirect: 'follow',
     signal: AbortSignal.timeout(15_000),
-    headers: { 'user-agent': UA },
+    headers: { 'user-agent': UK },
   });
   const html = await response.text();
   const noindex =

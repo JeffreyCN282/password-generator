@@ -82,7 +82,7 @@ const affiliateI18n: Record<string, AffiliateStrings> = {
     nordpassReviewTitle: 'NordPass In-Depth Review',
     nordpassReviewText: 'NordPass uses next-generation XChaCha20 encryption, faster and more secure than AES-256 used by most competitors. It offers passkey support, a built-in data breach scanner, secure password sharing, and an intuitive interface on all platforms. Family plans include secure sharing, simple account recovery, and easy access management for loved ones.',
   },
-  ua: {
+  uk: {
     heading: 'Що робити далі з сильним паролем?',
     intro: 'Надійний пароль це лише перший крок. Для справжнього захисту ваших акаунтів потрібен менеджер паролів, який зберігає, автозаповнює та синхронізує облікові дані на всіх пристроях.',
     introLine2: 'Ми порівняли найпопулярніші менеджери паролів 2026 року, щоб допомогти вам зробити правильний вибір.',

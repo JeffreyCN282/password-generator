@@ -104,7 +104,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Найпоширеніші помилки з паролями та як їх виправити',
   excerpt:
     'Огляд найнебезпечніших звичок з паролями, що впливають на мільйони користувачів, та практичні покрокові способи замінити їх безпечними рутинами, які дійсно працюють.',

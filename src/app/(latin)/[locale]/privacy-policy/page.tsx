@@ -7,12 +7,12 @@ import { LEGAL_COPY } from '@/lib/legal-i18n';
 import { homeHref } from '@/lib/locale-links';
 
 const baseUrl = 'https://www.generatepasswordto.me';
-const supportedLangs = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
-const hreflangMap: Record<string, string> = { ua: 'uk' };
+const supportedLangs = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const hreflangMap: Record<string, string> = { uk: 'uk' };
 
 const ADS_DISCLOSURE: Record<string, string> = {
   en: 'Advertising: this site displays ads served by third-party vendors, including Google. Google uses cookies (including the DoubleClick cookie) to serve ads based on your prior visits to this and other websites. You can opt out of personalized advertising in Google Ads Settings (adssettings.google.com) or at aboutads.info.',
-  ua: 'Реклама: на сайті показуються оголошення третіх сторін, зокрема Google. Google використовує файли cookie (включно з cookie DoubleClick), щоб показувати рекламу на основі ваших попередніх відвідувань цього та інших сайтів. Ви можете вимкнути персоналізовану рекламу в налаштуваннях реклами Google (adssettings.google.com) або на aboutads.info.',
+  uk: 'Реклама: на сайті показуються оголошення третіх сторін, зокрема Google. Google використовує файли cookie (включно з cookie DoubleClick), щоб показувати рекламу на основі ваших попередніх відвідувань цього та інших сайтів. Ви можете вимкнути персоналізовану рекламу в налаштуваннях реклами Google (adssettings.google.com) або на aboutads.info.',
   ru: 'Реклама: на сайте показываются объявления третьих сторон, в том числе Google. Google использует файлы cookie (включая cookie DoubleClick), чтобы показывать рекламу на основе ваших предыдущих посещений этого и других сайтов. Вы можете отключить персонализированную рекламу в настройках рекламы Google (adssettings.google.com) или на aboutads.info.',
   pl: 'Reklamy: witryna wyświetla reklamy dostarczane przez podmioty zewnętrzne, w tym Google. Google wykorzystuje pliki cookie (w tym cookie DoubleClick), aby wyświetlać reklamy na podstawie wcześniejszych wizyt w tej i innych witrynach. Możesz wyłączyć reklamy spersonalizowane w ustawieniach reklam Google (adssettings.google.com) lub na aboutads.info.',
   de: 'Werbung: Diese Website zeigt Anzeigen von Drittanbietern, einschließlich Google. Google verwendet Cookies (einschließlich des DoubleClick-Cookies), um Anzeigen basierend auf früheren Besuchen dieser und anderer Websites zu schalten. Sie können personalisierte Werbung in den Google-Anzeigeneinstellungen (adssettings.google.com) oder unter aboutads.info deaktivieren.',

@@ -11,7 +11,7 @@ import path from 'node:path';
 
 const LOCALES = {
   en: { hl: 'en', gl: 'us', seeds: ['password generator', 'strong password generator', 'random password', 'password manager', 'passphrase generator', 'how to create a strong password'] },
-  ua: { hl: 'uk', gl: 'ua', seeds: ['генератор паролів', 'надійний пароль', 'менеджер паролів', 'як створити пароль', 'парольна фраза'] },
+  uk: { hl: 'uk', gl: 'uk', seeds: ['генератор паролів', 'надійний пароль', 'менеджер паролів', 'як створити пароль', 'парольна фраза'] },
   ru: { hl: 'ru', gl: 'ru', seeds: ['генератор паролей', 'надежный пароль', 'менеджер паролей', 'как создать пароль', 'парольная фраза'] },
   pl: { hl: 'pl', gl: 'pl', seeds: ['generator haseł', 'silne hasło', 'menedżer haseł', 'jak stworzyć hasło'] },
   de: { hl: 'de', gl: 'de', seeds: ['passwort generator', 'sicheres passwort', 'passwort manager', 'wie erstelle ich ein sicheres passwort'] },
@@ -39,7 +39,7 @@ async function suggest(hl, gl, q) {
 
 const EXTRA_SEEDS = {
   en: ['password strength', 'how long should a password be', 'password manager app', 'breach password check', 'random pin generator', 'generate secure password'],
-  ua: ['перевірити пароль', 'як запам’ятати пароль', 'згенерувати пароль', 'пароль з великими літерами', 'менеджер паролів онлайн'],
+  uk: ['перевірити пароль', 'як запам’ятати пароль', 'згенерувати пароль', 'пароль з великими літерами', 'менеджер паролів онлайн'],
   ru: ['проверить пароль', 'как запомнить пароль', 'сгенерировать пароль', 'пароль из букв и цифр', 'менеджер паролей онлайн'],
   pl: ['sprawdzić hasło', 'jak zapamiętać hasło', 'generator pin', 'bezpieczne hasło przykład'],
   de: ['passwort prüfen', 'passwort merken', 'pin generator', 'sicheres passwort beispiel'],

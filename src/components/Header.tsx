@@ -57,7 +57,7 @@ const Header = ({ onLanguageChange, currentLanguage }: HeaderProps) => {
   const a11y = (key: string) => t(key, { lng: language });
 
   const localePrefix = `/${language}`;
-  const homeHref = language === 'en' ? '/' : localePrefix;
+  const homeHref = language === 'en' ? '/en' : localePrefix;
   /* Keep only the primary pages in the header so each gets more internal
      weight. Legal/contact pages already live in the footer. */
   const navItemDefinitions: Array<{ labelKey: LinkLabelKey; href: string }> = [

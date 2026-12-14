@@ -1,6 +1,6 @@
 {
   "breach_title": {
-    "ua": "Перевірка пароля на витік",
+    "uk": "Перевірка пароля на витік",
     "en": "Password Breach Check",
     "es": "Verificación de filtración de contraseña",
     "fr": "Vérification de fuite de mot de passe",
@@ -14,7 +14,7 @@
     "vi": "Kiểm tra rò rỉ mật khẩu"
   },
   "breach_description": {
-    "ua": "Перевірте, чи був ваш пароль скомпрометований у відомих витоках даних. Ми використовуємо Have I Been Pwned API з k-анонімністю, тому ваш пароль ніколи не передається на сервер.",
+    "uk": "Перевірте, чи був ваш пароль скомпрометований у відомих витоках даних. Ми використовуємо Have I Been Pwned API з k-анонімністю, тому ваш пароль ніколи не передається на сервер.",
     "en": "Check if your password has been compromised in known data breaches. We use the Have I Been Pwned API with k-anonymity, so your password is never sent to a server.",
     "es": "Comprueba si tu contraseña ha sido comprometida en filtraciones conocidas. Usamos la API de Have I Been Pwned con k-anonimato, así que tu contraseña nunca se envía a un servidor.",
     "fr": "Vérifiez si votre mot de passe a été compromis dans des fuites connues. Nous utilisons l'API Have I Been Pwned avec k-anonymat, donc votre mot de passe n'est jamais envoyé à un serveur.",
@@ -28,7 +28,7 @@
     "vi": "Kiểm tra xem mật khẩu của bạn có bị lộ trong các vụ rò rỉ dữ liệu đã biết hay không. Chúng tôi sử dụng API Have I Been Pwned với k-anonymity, nên mật khẩu của bạn không bao giờ được gửi đến máy chủ."
   },
   "breach_placeholder": {
-    "ua": "Введіть пароль для перевірки...",
+    "uk": "Введіть пароль для перевірки...",
     "en": "Enter a password to check...",
     "es": "Introduce una contraseña para verificar...",
     "fr": "Entrez un mot de passe à vérifier...",
@@ -42,7 +42,7 @@
     "vi": "Nhập mật khẩu cần kiểm tra..."
   },
   "breach_check_btn": {
-    "ua": "Перевірити",
+    "uk": "Перевірити",
     "en": "Check",
     "es": "Verificar",
     "fr": "Vérifier",
@@ -56,7 +56,7 @@
     "vi": "Kiểm tra"
   },
   "breach_checking": {
-    "ua": "Перевіряю...",
+    "uk": "Перевіряю...",
     "en": "Checking...",
     "es": "Verificando...",
     "fr": "Vérification...",
@@ -70,7 +70,7 @@
     "vi": "Đang kiểm tra..."
   },
   "breach_found": {
-    "ua": "Цей пароль було знайдено у витоках даних!",
+    "uk": "Цей пароль було знайдено у витоках даних!",
     "en": "This password has been found in data breaches!",
     "es": "¡Esta contraseña ha sido encontrada en filtraciones de datos!",
     "fr": "Ce mot de passe a été trouvé dans des fuites de données !",
@@ -84,7 +84,7 @@
     "vi": "Mật khẩu này đã bị lộ trong các vụ rò rỉ dữ liệu!"
   },
   "breach_found_detail": {
-    "ua": "Цей пароль з'являвся у витоках {count} разів. Настійно рекомендуємо використати наш генератор для створення нового надійного пароля.",
+    "uk": "Цей пароль з'являвся у витоках {count} разів. Настійно рекомендуємо використати наш генератор для створення нового надійного пароля.",
     "en": "This password has appeared in breaches {count} times. We strongly recommend using our generator to create a new strong password.",
     "es": "Esta contraseña ha aparecido en filtraciones {count} veces. Recomendamos usar nuestro generador para crear una nueva contraseña fuerte.",
     "fr": "Ce mot de passe est apparu dans des fuites {count} fois. Nous recommandons d'utiliser notre générateur pour créer un nouveau mot de passe fort.",
@@ -98,7 +98,7 @@
     "vi": "Mật khẩu này đã xuất hiện trong các vụ rò rỉ {count} lần. Chúng tôi đặc biệt khuyến nghị sử dụng trình tạo của chúng tôi để tạo một mật khẩu mạnh mới."
   },
   "breach_safe": {
-    "ua": "Цей пароль не знайдено у відомих витоках",
+    "uk": "Цей пароль не знайдено у відомих витоках",
     "en": "This password was not found in known breaches",
     "es": "Esta contraseña no fue encontrada en filtraciones conocidas",
     "fr": "Ce mot de passe n'a pas été trouvé dans les fuites connues",
@@ -112,7 +112,7 @@
     "vi": "Không tìm thấy mật khẩu này trong các vụ rò rỉ đã biết"
   },
   "breach_safe_detail": {
-    "ua": "Однак це не гарантує повної безпеки. Завжди використовуйте унікальні паролі для кожного акаунта.",
+    "uk": "Однак це не гарантує повної безпеки. Завжди використовуйте унікальні паролі для кожного акаунта.",
     "en": "However, this doesn't guarantee complete safety. Always use unique passwords for each account.",
     "es": "Sin embargo, esto no garantiza seguridad total. Usa siempre contraseñas únicas para cada cuenta.",
     "fr": "Cependant, cela ne garantit pas une sécurité complète. Utilisez toujours des mots de passe uniques pour chaque compte.",
@@ -126,7 +126,7 @@
     "vi": "Tuy nhiên, điều này không đảm bảo an toàn tuyệt đối. Hãy luôn sử dụng mật khẩu duy nhất cho mỗi tài khoản."
   },
   "breach_error": {
-    "ua": "Не вдалося перевірити пароль. Спробуйте пізніше.",
+    "uk": "Не вдалося перевірити пароль. Спробуйте пізніше.",
     "en": "Failed to check password. Please try again later.",
     "es": "Error al verificar la contraseña. Inténtalo más tarde.",
     "fr": "Échec de la vérification. Veuillez réessayer plus tard.",
@@ -140,7 +140,7 @@
     "vi": "Không thể kiểm tra mật khẩu. Vui lòng thử lại sau."
   },
   "breach_privacy_note": {
-    "ua": "Ваш пароль обробляється локально. На сервер передаються лише перші 5 символів SHA-1 хешу (k-анонімність).",
+    "uk": "Ваш пароль обробляється локально. На сервер передаються лише перші 5 символів SHA-1 хешу (k-анонімність).",
     "en": "Your password is processed locally. Only the first 5 characters of the SHA-1 hash are sent to the server (k-anonymity).",
     "es": "Tu contraseña se procesa localmente. Solo los primeros 5 caracteres del hash SHA-1 se envían al servidor (k-anonimato).",
     "fr": "Votre mot de passe est traité localement. Seuls les 5 premiers caractères du hash SHA-1 sont envoyés au serveur (k-anonymat).",
@@ -154,7 +154,7 @@
     "vi": "Mật khẩu của bạn được xử lý cục bộ. Chỉ 5 ký tự đầu tiên của giá trị băm SHA-1 được gửi đến máy chủ (k-anonymity)."
   },
   "why_choose_title": {
-    "ua": "Чому обирають наш генератор",
+    "uk": "Чому обирають наш генератор",
     "en": "Why Choose Our Generator",
     "es": "Por qué elegir nuestro generador",
     "fr": "Pourquoi choisir notre générateur",
@@ -168,7 +168,7 @@
     "vi": "Tại sao chọn trình tạo của chúng tôi"
   },
   "advantage_1_title": {
-    "ua": "100% локальна генерація",
+    "uk": "100% локальна генерація",
     "en": "100% Local Generation",
     "es": "Generación 100% local",
     "fr": "Génération 100% locale",
@@ -182,7 +182,7 @@
     "vi": "Tạo 100% cục bộ"
   },
   "advantage_1_desc": {
-    "ua": "Паролі створюються у вашому браузері. Жодні дані не передаються на зовнішні сервери: повна конфіденційність.",
+    "uk": "Паролі створюються у вашому браузері. Жодні дані не передаються на зовнішні сервери: повна конфіденційність.",
     "en": "Passwords are created in your browser. No data is sent to external servers: complete privacy.",
     "es": "Las contraseñas se crean en tu navegador. Ningún dato se envía a servidores externos: privacidad total.",
     "fr": "Les mots de passe sont créés dans votre navigateur. Aucune donnée n'est envoyée à des serveurs externes : confidentialité totale.",
@@ -196,7 +196,7 @@
     "vi": "Mật khẩu được tạo ngay trong trình duyệt của bạn. Không có dữ liệu nào được gửi đến máy chủ bên ngoài: quyền riêng tư hoàn toàn."
   },
   "advantage_2_title": {
-    "ua": "Відкритий код",
+    "uk": "Відкритий код",
     "en": "Open Source",
     "es": "Código abierto",
     "fr": "Open Source",
@@ -210,7 +210,7 @@
     "vi": "Mã nguồn mở"
   },
   "advantage_2_desc": {
-    "ua": "Вихідний код доступний на GitHub. Будь-хто може перевірити алгоритм генерації та переконатися у безпеці.",
+    "uk": "Вихідний код доступний на GitHub. Будь-хто може перевірити алгоритм генерації та переконатися у безпеці.",
     "en": "Source code is available on GitHub. Anyone can audit the generation algorithm and verify its security.",
     "es": "El código fuente está disponible en GitHub. Cualquiera puede auditar el algoritmo y verificar su seguridad.",
     "fr": "Le code source est disponible sur GitHub. Chacun peut auditer l'algorithme et vérifier sa sécurité.",
@@ -224,7 +224,7 @@
     "vi": "Mã nguồn có sẵn trên GitHub. Bất kỳ ai cũng có thể kiểm tra thuật toán tạo và xác minh tính bảo mật."
   },
   "advantage_3_title": {
-    "ua": "Стандарти NIST та PCI DSS",
+    "uk": "Стандарти NIST та PCI DSS",
     "en": "NIST & PCI DSS Standards",
     "es": "Estándares NIST y PCI DSS",
     "fr": "Normes NIST et PCI DSS",
@@ -238,7 +238,7 @@
     "vi": "Tiêu chuẩn NIST & PCI DSS"
   },
   "advantage_3_desc": {
-    "ua": "Паролі генеруються відповідно до сучасних стандартів безпеки NIST 800-63B та PCI DSS з використанням криптографічних алгоритмів.",
+    "uk": "Паролі генеруються відповідно до сучасних стандартів безпеки NIST 800-63B та PCI DSS з використанням криптографічних алгоритмів.",
     "en": "Passwords are generated according to modern NIST 800-63B and PCI DSS security standards using cryptographic algorithms.",
     "es": "Las contraseñas se generan según los estándares NIST 800-63B y PCI DSS usando algoritmos criptográficos.",
     "fr": "Les mots de passe sont générés selon les normes NIST 800-63B et PCI DSS avec des algorithmes cryptographiques.",
@@ -252,7 +252,7 @@
     "vi": "Mật khẩu được tạo theo các tiêu chuẩn bảo mật hiện đại NIST 800-63B và PCI DSS bằng các thuật toán mật mã."
   },
   "advantage_4_title": {
-    "ua": "12 мов підтримки",
+    "uk": "12 мов підтримки",
     "en": "12 Languages Supported",
     "es": "12 idiomas soportados",
     "fr": "12 langues prises en charge",
@@ -266,7 +266,7 @@
     "vi": "Hỗ trợ 12 ngôn ngữ"
   },
   "advantage_4_desc": {
-    "ua": "Повна локалізація інтерфейсу та контенту українською, англійською та ще 10 мовами для зручності користувачів по всьому світу.",
+    "uk": "Повна локалізація інтерфейсу та контенту українською, англійською та ще 10 мовами для зручності користувачів по всьому світу.",
     "en": "Full interface and content localization in English, Ukrainian, and 10 other languages for users worldwide.",
     "es": "Localización completa de interfaz y contenido en 12 idiomas para usuarios de todo el mundo.",
     "fr": "Localisation complète de l'interface et du contenu en 12 langues pour les utilisateurs du monde entier.",
@@ -280,7 +280,7 @@
     "vi": "Bản địa hóa đầy đủ giao diện và nội dung bằng tiếng Anh, tiếng Ukraina và 10 ngôn ngữ khác cho người dùng trên toàn thế giới."
   },
   "seotext_img_alt": {
-    "ua": "Генератор надійних паролів онлайн: безпечне створення паролів",
+    "uk": "Генератор надійних паролів онлайн: безпечне створення паролів",
     "en": "Secure online password generator: create strong passwords",
     "es": "Generador de contraseñas seguras en línea",
     "fr": "Générateur de mots de passe sécurisés en ligne",
@@ -294,7 +294,7 @@
     "vi": "Trình tạo mật khẩu trực tuyến an toàn: tạo mật khẩu mạnh"
   },
   "footer_opensource": {
-    "ua": "Відкритий код та безпека",
+    "uk": "Відкритий код та безпека",
     "en": "Open Source & Secure",
     "es": "Código abierto y seguro",
     "fr": "Open Source et sécurisé",
@@ -308,7 +308,7 @@
     "vi": "Mã nguồn mở & An toàn"
   },
   "generated_locally": {
-    "ua": "Генерується локально у вашому браузері",
+    "uk": "Генерується локально у вашому браузері",
     "en": "Generated locally in your browser",
     "es": "Generado localmente en tu navegador",
     "fr": "Généré localement dans votre navigateur",
@@ -322,7 +322,7 @@
     "vi": "Được tạo cục bộ trong trình duyệt của bạn"
   },
   "share_message": {
-    "ua": "Ваш пароль згенеровано з допомогою - GeneratePasswordTo.Me\nПароль - ",
+    "uk": "Ваш пароль згенеровано з допомогою - GeneratePasswordTo.Me\nПароль - ",
     "en": "Your password has been generated using - GeneratePasswordTo.Me\nPassword - ",
     "es": "Tu contraseña ha sido generada usando - GeneratePasswordTo.Me\nContraseña - ",
     "fr": "Votre mot de passe a été généré à l'aide de - GeneratePasswordTo.Me\nMot de passe - ",
@@ -336,7 +336,7 @@
     "vi": "Mật khẩu của bạn đã được tạo bằng - GeneratePasswordTo.Me\nPassword - "
   },
   "share-password": {
-    "ua": "Поділитись паролем",
+    "uk": "Поділитись паролем",
     "en": "Share password",
     "es": "Compartir contraseña",
     "fr": "Partager le mot de passe",
@@ -350,7 +350,7 @@
     "vi": "Chia sẻ mật khẩu"
   },
   "main_title": {
-    "ua": "Генератор паролів онлайн: надійні та випадкові",
+    "uk": "Генератор паролів онлайн: надійні та випадкові",
     "en": "Password Generator: Strong, Random, Free",
     "es": "Generador de contraseñas: seguras y aleatorias",
     "fr": "Générateur de mots de passe : forts et aléatoires",
@@ -364,7 +364,7 @@
     "vi": "Tạo mật khẩu ngẫu nhiên: mạnh và miễn phí"
   },
   "main_subtitle": {
-    "ua": "За допомогою \"Згенерувати пароль для мене\" ви легко створите надійний пароль.",
+    "uk": "За допомогою \"Згенерувати пароль для мене\" ви легко створите надійний пароль.",
     "en": "With \"Generate Password To Me\" you can create strong passwords easily.",
     "es": "Con \"Generar contraseña para mí\" puedes crear contraseñas seguras fácilmente.",
     "fr": "Avec \"Générer un mot de passe pour moi\", vous pouvez créer facilement des mots de passe forts.",
@@ -378,7 +378,7 @@
     "vi": "Với \"Generate Password To Me\", bạn có thể tạo mật khẩu mạnh một cách dễ dàng."
   },
   "generate": {
-    "ua": "Генерувати",
+    "uk": "Генерувати",
     "en": "Generate",
     "es": "Generar",
     "fr": "Générer",
@@ -392,7 +392,7 @@
     "vi": "Tạo"
   },
   "generate_short": {
-    "ua": "Генерувати",
+    "uk": "Генерувати",
     "en": "Generate",
     "es": "Generar",
     "fr": "Générer",
@@ -406,7 +406,7 @@
     "vi": "Tạo"
   },
   "copy": {
-    "ua": "Копіювати",
+    "uk": "Копіювати",
     "en": "Copy",
     "es": "Copiar",
     "fr": "Copier",
@@ -420,7 +420,7 @@
     "vi": "Sao chép"
   },
   "password_length": {
-    "ua": "Довжина пароля:",
+    "uk": "Довжина пароля:",
     "en": "Password Length:",
     "es": "Longitud de la contraseña:",
     "fr": "Longueur du mot de passe :",
@@ -434,7 +434,7 @@
     "vi": "Độ dài mật khẩu:"
   },
   "snackbar_copied": {
-    "ua": "Пароль успішно скопійовано",
+    "uk": "Пароль успішно скопійовано",
     "en": "Password copied successfully",
     "es": "Contraseña copiada con éxito",
     "fr": "Mot de passe copié avec succès",
@@ -448,7 +448,7 @@
     "vi": "Đã sao chép mật khẩu thành công"
   },
   "snackbar_copy_failed": {
-    "ua": "Не вдалося скопіювати. Виділіть пароль і скопіюйте вручну.",
+    "uk": "Не вдалося скопіювати. Виділіть пароль і скопіюйте вручну.",
     "en": "Copy failed. Select the password and copy it manually.",
     "es": "No se pudo copiar. Selecciona la contraseña y cópiala manualmente.",
     "fr": "La copie a échoué. Sélectionnez le mot de passe et copiez-le manuellement.",
@@ -462,7 +462,7 @@
     "vi": "Không sao chép được. Hãy chọn mật khẩu và sao chép thủ công."
   },
   "copied_short": {
-    "ua": "Скопійовано",
+    "uk": "Скопійовано",
     "en": "Copied",
     "es": "Copiado",
     "fr": "Copié",
@@ -476,7 +476,7 @@
     "vi": "Đã sao chép"
   },
   "snackbar_all_copied": {
-    "ua": "Усі паролі успішно скопійовано",
+    "uk": "Усі паролі успішно скопійовано",
     "en": "All passwords copied successfully",
     "es": "Todas las contraseñas copiadas con éxito",
     "fr": "Tous les mots de passe ont été copiés avec succès",
@@ -490,7 +490,7 @@
     "vi": "Đã sao chép tất cả mật khẩu thành công"
   },
   "strength": {
-    "ua": "Надійність:",
+    "uk": "Надійність:",
     "en": "Strength:",
     "es": "Fortaleza:",
     "fr": "Force :",
@@ -504,7 +504,7 @@
     "vi": "Độ mạnh:"
   },
   "Strong": {
-    "ua": "Сильний",
+    "uk": "Сильний",
     "en": "Strong",
     "es": "Fuerte",
     "fr": "Fort",
@@ -518,7 +518,7 @@
     "vi": "Mạnh"
   },
   "very_weak": {
-    "ua": "Дуже слабкий",
+    "uk": "Дуже слабкий",
     "en": "Very Weak",
     "es": "Muy Débil",
     "fr": "Très Faible",
@@ -532,7 +532,7 @@
     "vi": "Rất yếu"
   },
   "weak": {
-    "ua": "Слабкий",
+    "uk": "Слабкий",
     "en": "Weak",
     "es": "Débil",
     "fr": "Faible",
@@ -546,7 +546,7 @@
     "vi": "Yếu"
   },
   "moderate": {
-    "ua": "Середній",
+    "uk": "Середній",
     "en": "Moderate",
     "es": "Moderado",
     "fr": "Modéré",
@@ -560,7 +560,7 @@
     "vi": "Trung bình"
   },
   "strong": {
-    "ua": "Сильний",
+    "uk": "Сильний",
     "en": "Strong",
     "es": "Fuerte",
     "fr": "Fort",
@@ -574,7 +574,7 @@
     "vi": "Mạnh"
   },
   "time_to_crack": {
-    "ua": "На злам може знадобитися:",
+    "uk": "На злам може знадобитися:",
     "en": "Time to crack:",
     "es": "Tiempo para descifrar:",
     "fr": "Temps pour craquer :",
@@ -588,7 +588,7 @@
     "vi": "Thời gian bẻ khóa:"
   },
   "bulk": {
-    "ua": "Пакет",
+    "uk": "Пакет",
     "en": "Bulk",
     "es": "Lote",
     "fr": "Lot",
@@ -602,7 +602,7 @@
     "vi": "Hàng loạt"
   },
   "download": {
-    "ua": "Завантажити",
+    "uk": "Завантажити",
     "en": "Download",
     "es": "Descargar",
     "fr": "Télécharger",
@@ -616,7 +616,7 @@
     "vi": "Tải xuống"
   },
   "share_too_long": {
-    "ua": "Забагато паролів, щоб поділитися посиланням: скористайтеся копіюванням або завантаженням",
+    "uk": "Забагато паролів, щоб поділитися посиланням: скористайтеся копіюванням або завантаженням",
     "en": "Too many passwords to share as a link: use Copy or Download",
     "es": "Demasiadas contraseñas para compartir por enlace: usa Copiar o Descargar",
     "fr": "Trop de mots de passe pour un partage par lien : utilisez Copier ou Télécharger",
@@ -630,7 +630,7 @@
     "vi": "Quá nhiều mật khẩu để chia sẻ qua liên kết: hãy dùng Sao chép hoặc Tải xuống"
   },
   "bulk_generate": {
-    "ua": "Згенерувати кілька паролів",
+    "uk": "Згенерувати кілька паролів",
     "en": "Generate multiple passwords",
     "es": "Generar varias contraseñas",
     "fr": "Générer plusieurs mots de passe",
@@ -644,7 +644,7 @@
     "vi": "Tạo nhiều mật khẩu"
   },
   "bulk_passwords_list": {
-    "ua": "Згенеровані паролі",
+    "uk": "Згенеровані паролі",
     "en": "Generated passwords",
     "es": "Contraseñas generadas",
     "fr": "Mots de passe générés",
@@ -658,7 +658,7 @@
     "vi": "Mật khẩu đã tạo"
   },
   "share": {
-    "ua": "Поділитися",
+    "uk": "Поділитися",
     "en": "Share",
     "es": "Compartir",
     "fr": "Partager",
@@ -672,7 +672,7 @@
     "vi": "Chia sẻ"
   },
   "a11y_close": {
-    "ua": "Закрити",
+    "uk": "Закрити",
     "en": "Close",
     "es": "Cerrar",
     "fr": "Fermer",
@@ -686,7 +686,7 @@
     "vi": "Đóng"
   },
   "quantity": {
-    "ua": "Кількість",
+    "uk": "Кількість",
     "en": "Quantity",
     "es": "Cantidad",
     "fr": "Quantité",
@@ -699,7 +699,7 @@
     "pl": "Ilość",
     "vi": "Số lượng"
   },
-  "ua": "UA",
+  "uk": "UK",
   "en": "EN",
   "es": "ES",
   "fr": "FR",
@@ -712,7 +712,7 @@
   "pl": "PL",
   "vi": "VI",
   "aboutus_title": {
-    "ua": "Про нас:",
+    "uk": "Про нас:",
     "en": "About Us:",
     "es": "Sobre nosotros:",
     "fr": "À propos de nous :",
@@ -726,7 +726,7 @@
     "vi": "Về chúng tôi:"
   },
   "aboutus_who_we_are": {
-    "ua": "Хто ми",
+    "uk": "Хто ми",
     "en": "Who We Are",
     "es": "Quiénes somos",
     "fr": "Qui sommes-nous",
@@ -740,7 +740,7 @@
     "vi": "Chúng tôi là ai"
   },
   "aboutus_intro": {
-    "ua": "Ми зробили один інструмент: генератор паролів, який працює повністю у вашому браузері. Без акаунтів, без збереження паролів, без запитів на сервер. Він відповідає <strong>NIST 800-63B</strong>, працює 12 мовами, а код відкритий.",
+    "uk": "Ми зробили один інструмент: генератор паролів, який працює повністю у вашому браузері. Без акаунтів, без збереження паролів, без запитів на сервер. Він відповідає <strong>NIST 800-63B</strong>, працює 12 мовами, а код відкритий.",
     "en": "We built one tool: a password generator that runs entirely in your browser. No accounts, no stored passwords, no server round-trip. It follows <strong>NIST 800-63B</strong>, works in 12 languages, and the source is open.",
     "es": "Hicimos una sola cosa: un generador de contraseñas que funciona íntegramente en tu navegador. Sin cuentas, sin contraseñas guardadas, sin llamadas al servidor. Sigue <strong>NIST 800-63B</strong>, está en 12 idiomas y el código es abierto.",
     "fr": "Nous avons fait une seule chose : un générateur de mots de passe qui tourne entièrement dans votre navigateur. Sans compte, sans mot de passe stocké, sans appel serveur. Il suit <strong>NIST 800-63B</strong>, existe en 12 langues et le code est ouvert.",
@@ -754,7 +754,7 @@
     "vi": "Chúng tôi làm đúng một việc: trình tạo mật khẩu chạy hoàn toàn trong trình duyệt. Không tài khoản, không lưu mật khẩu, không gửi gì lên máy chủ. Tuân theo <strong>NIST 800-63B</strong>, hỗ trợ 12 ngôn ngữ, mã nguồn mở."
   },
   "aboutus_team": {
-    "ua": "Ми - команда відданих <strong>професіоналів</strong> з пасією до <strong>технологій</strong> і зобов'язанням до вашої <strong>безпеки</strong>. Ми розуміємо важливість захисту вашої <strong>онлайн-присутності</strong>, і саме тому ми пропонуємо низку <strong>інструментів</strong> та <strong>ресурсів</strong>, щоб вам допомогти досягти цієї мети.",
+    "uk": "Ми - команда відданих <strong>професіоналів</strong> з пасією до <strong>технологій</strong> і зобов'язанням до вашої <strong>безпеки</strong>. Ми розуміємо важливість захисту вашої <strong>онлайн-присутності</strong>, і саме тому ми пропонуємо низку <strong>інструментів</strong> та <strong>ресурсів</strong>, щоб вам допомогти досягти цієї мети.",
     "en": "We are a team of dedicated <strong>professionals</strong> with a passion for <strong>technology</strong> and a commitment to your <strong>security</strong>. We understand the importance of protecting your <strong>online presence</strong>, and that's why we offer a range of <strong>tools</strong> and <strong>resources</strong> to help you achieve that goal.",
     "es": "Somos un equipo de <strong>profesionales dedicados</strong> con pasión por la <strong>tecnología</strong> y compromiso con tu <strong>seguridad</strong>. Entendemos la importancia de proteger tu <strong>presencia en línea</strong>, por eso ofrecemos una variedad de <strong>herramientas</strong> y <strong>recursos</strong> para ayudarte a lograr ese objetivo.",
     "fr": "Nous sommes une équipe de <strong>professionnels dévoués</strong> passionnés par la <strong>technologie</strong> et engagés pour votre <strong>sécurité</strong>. Nous comprenons l'importance de protéger votre <strong>présence en ligne</strong>, c'est pourquoi nous proposons une gamme d'<strong>outils</strong> et de <strong>ressources</strong> pour vous aider à atteindre cet objectif.",
@@ -768,7 +768,7 @@
     "vi": "Chúng tôi là một đội ngũ <strong>chuyên gia</strong> tận tâm với niềm đam mê <strong>công nghệ</strong> và cam kết về <strong>an ninh</strong> của bạn. Chúng tôi hiểu tầm quan trọng của việc bảo vệ <strong>sự hiện diện trực tuyến</strong> của bạn, và đó là lý do chúng tôi cung cấp một loạt <strong>công cụ</strong> và <strong>tài nguyên</strong> để giúp bạn đạt được mục tiêu đó."
   },
   "aboutus_mission_title": {
-    "ua": "Наша місія:",
+    "uk": "Наша місія:",
     "en": "Our Mission:",
     "es": "Nuestra misión:",
     "fr": "Notre mission :",
@@ -782,7 +782,7 @@
     "vi": "Sứ mệnh của chúng tôi:"
   },
   "aboutus_mission": {
-    "ua": "Надавати безпечні, надійні та зручні інструменти, які захищають вашу цифрову ідентичність та покращують вашу онлайн-безпеку.",
+    "uk": "Надавати безпечні, надійні та зручні інструменти, які захищають вашу цифрову ідентичність та покращують вашу онлайн-безпеку.",
     "en": "To provide secure, reliable, and user-friendly tools that protect your digital identity and enhance your online security.",
     "es": "Proporcionar herramientas seguras, fiables y fáciles de usar que protejan tu identidad digital y mejoren tu seguridad en línea.",
     "fr": "Fournir des outils sûrs, fiables et conviviaux qui protègent votre identité numérique et renforcent votre sécurité en ligne.",
@@ -796,7 +796,7 @@
     "vi": "Cung cấp các công cụ an toàn, đáng tin cậy và thân thiện với người dùng nhằm bảo vệ danh tính kỹ thuật số của bạn và nâng cao an ninh trực tuyến."
   },
   "aboutus_offer_title": {
-    "ua": "Що ми пропонуємо",
+    "uk": "Що ми пропонуємо",
     "en": "What We Offer",
     "es": "Qué ofrecemos",
     "fr": "Ce que nous offrons",
@@ -810,7 +810,7 @@
     "vi": "Chúng tôi cung cấp gì"
   },
   "aboutus_offer_1": {
-    "ua": "<strong>Генерація надійних паролів</strong>: Наш <strong>генератор паролів</strong> забезпечує захист ваших <strong>онлайн-акаунтів</strong> сильними та <strong>унікальними паролями</strong>.",
+    "uk": "<strong>Генерація надійних паролів</strong>: Наш <strong>генератор паролів</strong> забезпечує захист ваших <strong>онлайн-акаунтів</strong> сильними та <strong>унікальними паролями</strong>.",
     "en": "<strong>Secure Password Generation</strong>: Our <strong>password generator</strong> ensures that your <strong>online accounts</strong> are protected with <strong>strong and unique passwords</strong>.",
     "es": "<strong>Generación de contraseñas seguras</strong>: Nuestro <strong>generador de contraseñas</strong> garantiza que tus <strong>cuentas en línea</strong> estén protegidas con <strong>contraseñas fuertes y únicas</strong>.",
     "fr": "<strong>Génération de mots de passe sécurisés</strong> : Notre <strong>générateur de mots de passe</strong> garantit que vos <strong>comptes en ligne</strong> sont protégés par des <strong>mots de passe forts et uniques</strong>.",
@@ -824,7 +824,7 @@
     "vi": "<strong>Tạo mật khẩu an toàn</strong>: <strong>Trình tạo mật khẩu</strong> của chúng tôi đảm bảo các <strong>tài khoản trực tuyến</strong> của bạn được bảo vệ bằng <strong>mật khẩu mạnh và duy nhất</strong>."
   },
   "aboutus_offer_2": {
-    "ua": "<strong>Шифрування даних</strong>: Ми надаємо <strong>рішення з шифрування</strong>, щоб зберегти ваші <strong>чутливі дані</strong> від пильних очей.",
+    "uk": "<strong>Шифрування даних</strong>: Ми надаємо <strong>рішення з шифрування</strong>, щоб зберегти ваші <strong>чутливі дані</strong> від пильних очей.",
     "en": "<strong>Data Encryption</strong>: We provide <strong>encryption solutions</strong> to keep your <strong>sensitive data</strong> safe from prying eyes.",
     "es": "<strong>Cifrado de datos</strong>: Ofrecemos <strong>soluciones de cifrado</strong> para mantener tus <strong>datos sensibles</strong> a salvo de miradas indiscretas.",
     "fr": "<strong>Chiffrement des données</strong> : Nous proposons des <strong>solutions de chiffrement</strong> pour garder vos <strong>données sensibles</strong> à l'abri des regards indiscrets.",
@@ -838,7 +838,7 @@
     "vi": "<strong>Mã hóa dữ liệu</strong>: Chúng tôi cung cấp <strong>các giải pháp mã hóa</strong> để giữ <strong>dữ liệu nhạy cảm</strong> của bạn an toàn khỏi những ánh mắt tò mò."
   },
   "aboutus_offer_3": {
-    "ua": "<strong>Ресурси з кібербезпеки</strong>: Будьте в курсі останніх <strong>тенденцій кібербезпеки</strong> та <strong>кращих практик</strong>.",
+    "uk": "<strong>Ресурси з кібербезпеки</strong>: Будьте в курсі останніх <strong>тенденцій кібербезпеки</strong> та <strong>кращих практик</strong>.",
     "en": "<strong>Cybersecurity Resources</strong>: Stay informed and up-to-date on the latest <strong>cybersecurity trends</strong> and <strong>best practices</strong>.",
     "es": "<strong>Recursos de ciberseguridad</strong>: Mantente informado y actualizado sobre las últimas <strong>tendencias en ciberseguridad</strong> y <strong>mejores prácticas</strong>.",
     "fr": "<strong>Ressources en cybersécurité</strong> : Restez informé et à jour sur les dernières <strong>tendances en cybersécurité</strong> et les <strong>meilleures pratiques</strong>.",
@@ -852,7 +852,7 @@
     "vi": "<strong>Tài nguyên an ninh mạng</strong>: Luôn cập nhật thông tin mới nhất về <strong>các xu hướng an ninh mạng</strong> và <strong>các thực hành tốt nhất</strong>."
   },
   "aboutus_why_title": {
-    "ua": "Чому обирають нас:",
+    "uk": "Чому обирають нас:",
     "en": "Why Choose Us:",
     "es": "Por qué elegirnos:",
     "fr": "Pourquoi nous choisir :",
@@ -866,7 +866,7 @@
     "vi": "Tại sao chọn chúng tôi:"
   },
   "aboutus_why_1": {
-    "ua": "В центрі нашої діяльності - ваша <strong>безпека</strong> та <strong>конфіденційність</strong>. Наші <strong>інструменти</strong> розроблені з урахуванням вашого <strong>захисту</strong>.",
+    "uk": "В центрі нашої діяльності - ваша <strong>безпека</strong> та <strong>конфіденційність</strong>. Наші <strong>інструменти</strong> розроблені з урахуванням вашого <strong>захисту</strong>.",
     "en": "At our core, we value your <strong>security</strong> and <strong>privacy</strong> above all else. Our <strong>tools</strong> are designed with your <strong>protection</strong> in mind.",
     "es": "En el centro de nuestra actividad está tu <strong>seguridad</strong> y <strong>privacidad</strong>. Nuestras <strong>herramientas</strong> están diseñadas pensando en tu <strong>protección</strong>.",
     "fr": "Au cœur de notre activité, nous valorisons votre <strong>sécurité</strong> et votre <strong>confidentialité</strong> avant tout. Nos <strong>outils</strong> sont conçus pour votre <strong>protection</strong>.",
@@ -880,7 +880,7 @@
     "vi": "Cốt lõi của chúng tôi là coi trọng <strong>an ninh</strong> và <strong>quyền riêng tư</strong> của bạn hơn hết thảy. <strong>Công cụ</strong> của chúng tôi được thiết kế với <strong>sự bảo vệ</strong> dành cho bạn."
   },
   "aboutus_why_2": {
-    "ua": "Наш <strong>інструмент генерації паролів</strong> створює <strong>унікальні паролі</strong>, які є <strong>криптографічно безпечними</strong>. Кожен згенерований пароль є <strong>випадковим</strong> і відповідає <strong>найкращим практикам безпеки</strong>. Чи потрібен вам <strong>простий пароль</strong> або <strong>складний пароль</strong>, наш генератор адаптується до ваших потреб.",
+    "uk": "Наш <strong>інструмент генерації паролів</strong> створює <strong>унікальні паролі</strong>, які є <strong>криптографічно безпечними</strong>. Кожен згенерований пароль є <strong>випадковим</strong> і відповідає <strong>найкращим практикам безпеки</strong>. Чи потрібен вам <strong>простий пароль</strong> або <strong>складний пароль</strong>, наш генератор адаптується до ваших потреб.",
     "en": "Our <strong>password generator tool</strong> creates <strong>unique passwords</strong> that are <strong>cryptographically secure</strong>. Each generated password is <strong>random</strong> and follows <strong>best security practices</strong>. Whether you need a <strong>simple password</strong> or a <strong>complex password</strong>, our generator adapts to your needs.",
     "es": "Nuestra <strong>herramienta generadora de contraseñas</strong> crea <strong>contraseñas únicas</strong> que son <strong>criptográficamente seguras</strong>. Cada contraseña generada es <strong>aleatoria</strong> y sigue las <strong>mejores prácticas de seguridad</strong>. Ya sea que necesites una <strong>contraseña simple</strong> o una <strong>contraseña compleja</strong>, nuestro generador se adapta a tus necesidades.",
     "fr": "Notre <strong>outil de génération de mots de passe</strong> crée des <strong>mots de passe uniques</strong> qui sont <strong>cryptographiquement sûrs</strong>. Chaque mot de passe généré est <strong>aléatoire</strong> et suit les <strong>meilleures pratiques de sécurité</strong>. Que vous ayez besoin d'un <strong>mot de passe simple</strong> ou d'un <strong>mot de passe complexe</strong>, notre générateur s'adapte à vos besoins.",
@@ -894,7 +894,7 @@
     "vi": "<strong>Công cụ tạo mật khẩu</strong> của chúng tôi tạo ra <strong>mật khẩu duy nhất</strong> có tính <strong>bảo mật mật mã</strong>. Mỗi mật khẩu được tạo đều <strong>ngẫu nhiên</strong> và tuân theo <strong>các thực hành bảo mật tốt nhất</strong>. Dù bạn cần một <strong>mật khẩu đơn giản</strong> hay một <strong>mật khẩu phức tạp</strong>, trình tạo của chúng tôi sẽ thích ứng với nhu cầu của bạn."
   },
   "seotext_title": {
-    "ua": "Генератор надійних паролів онлайн",
+    "uk": "Генератор надійних паролів онлайн",
     "en": "Online Secure Password Generator",
     "es": "Generador de Contraseñas Seguras en Línea",
     "fr": "Générateur de mots de passe sécurisé en ligne",
@@ -908,7 +908,7 @@
     "vi": "Trình tạo mật khẩu an toàn trực tuyến"
   },
   "strong_password_info": {
-    "ua": "Створюйте <strong>міцні паролі</strong> для захисту ваших акаунтів від кіберзагроз. Наш генератор використовує передові алгоритми для створення криптографічно безпечних паролів.",
+    "uk": "Створюйте <strong>міцні паролі</strong> для захисту ваших акаунтів від кіберзагроз. Наш генератор використовує передові алгоритми для створення криптографічно безпечних паролів.",
     "en": "Create <strong>strong passwords</strong> to protect your accounts from cyber threats. Our generator uses advanced algorithms to create cryptographically secure passwords.",
     "es": "Crea <strong>contraseñas fuertes</strong> para proteger tus cuentas de las amenazas cibernéticas. Nuestro generador utiliza algoritmos avanzados para crear contraseñas criptográficamente seguras.",
     "fr": "Créez des <strong>mots de passe forts</strong> pour protéger vos comptes contre les cybermenaces. Notre générateur utilise des algorithmes avancés pour créer des mots de passe cryptographiquement sécurisés.",
@@ -922,7 +922,7 @@
     "vi": "Tạo <strong>mật khẩu mạnh</strong> để bảo vệ tài khoản của bạn khỏi các mối đe dọa mạng. Trình tạo của chúng tôi sử dụng các thuật toán tiên tiến để tạo ra mật khẩu có tính bảo mật mật mã."
   },
   "howtouse_title": {
-    "ua": "Як використовувати:",
+    "uk": "Як використовувати:",
     "en": "How to Use:",
     "es": "Cómo usar:",
     "fr": "Comment utiliser :",
@@ -936,7 +936,7 @@
     "vi": "Cách sử dụng:"
   },
   "howtouse_simple_steps": {
-    "ua": "Прості кроки",
+    "uk": "Прості кроки",
     "en": "Simple Steps",
     "es": "Pasos sencillos",
     "fr": "Étapes simples",
@@ -950,7 +950,7 @@
     "vi": "Các bước đơn giản"
   },
   "howtouse_intro": {
-    "ua": "Використання <strong>генератора паролів</strong> просте. Просто слідуйте цим крокам:",
+    "uk": "Використання <strong>генератора паролів</strong> просте. Просто слідуйте цим крокам:",
     "en": "Using the <strong>password generator</strong> is simple. Just follow these steps:",
     "es": "Usar el <strong>generador de contraseñas</strong> es sencillo. Solo sigue estos pasos:",
     "fr": "L'utilisation du <strong>générateur de mots de passe</strong> est simple. Suivez simplement ces étapes :",
@@ -964,7 +964,7 @@
     "vi": "Sử dụng <strong>trình tạo mật khẩu</strong> rất đơn giản. Bạn chỉ cần làm theo các bước sau:"
   },
   "howtouse_step1": {
-    "ua": "Натисніть кнопку \"<strong>Згенерувати пароль</strong>\".",
+    "uk": "Натисніть кнопку \"<strong>Згенерувати пароль</strong>\".",
     "en": "Click on the \"<strong>Generate Password</strong>\" button.",
     "es": "Haz clic en el botón \"<strong>Generar contraseña</strong>\".",
     "fr": "Cliquez sur le bouton \"<strong>Générer le mot de passe</strong>\".",
@@ -978,7 +978,7 @@
     "vi": "Nhấp vào nút \"<strong>Tạo mật khẩu</strong>\"."
   },
   "howtouse_step2": {
-    "ua": "Налаштуйте свій пароль, вибравши бажану <strong>довжину</strong> та включивши <strong>спеціальні символи</strong>, <strong>цифри</strong> та <strong>великі літери</strong>.",
+    "uk": "Налаштуйте свій пароль, вибравши бажану <strong>довжину</strong> та включивши <strong>спеціальні символи</strong>, <strong>цифри</strong> та <strong>великі літери</strong>.",
     "en": "Customize your password by selecting the desired <strong>length</strong> and including <strong>special characters</strong>, <strong>numbers</strong>, and <strong>uppercase letters</strong>.",
     "es": "Personaliza tu contraseña seleccionando la <strong>longitud</strong> deseada e incluyendo <strong>caracteres especiales</strong>, <strong>números</strong> y <strong>mayúsculas</strong>.",
     "fr": "Personnalisez votre mot de passe en sélectionnant la <strong>longueur</strong> souhaitée et en incluant des <strong>caractères spéciaux</strong>, des <strong>chiffres</strong> et des <strong>lettres majuscules</strong>.",
@@ -992,7 +992,7 @@
     "vi": "Tùy chỉnh mật khẩu của bạn bằng cách chọn <strong>độ dài</strong> mong muốn và bao gồm <strong>ký tự đặc biệt</strong>, <strong>số</strong> và <strong>chữ hoa</strong>."
   },
   "howtouse_step3": {
-    "ua": "Натисніть \"<strong>Згенерувати</strong>\", і ваш <strong>безпечний пароль</strong> буде створений миттєво.",
+    "uk": "Натисніть \"<strong>Згенерувати</strong>\", і ваш <strong>безпечний пароль</strong> буде створений миттєво.",
     "en": "Click \"<strong>Generate</strong>,\" and your <strong>secure password</strong> will be generated instantly.",
     "es": "Haz clic en \"<strong>Generar</strong>\" y tu <strong>contraseña segura</strong> se generará al instante.",
     "fr": "Cliquez sur \"<strong>Générer</strong>\" et votre <strong>mot de passe sécurisé</strong> sera généré instantanément.",
@@ -1006,7 +1006,7 @@
     "vi": "Nhấp \"<strong>Tạo</strong>\", và <strong>mật khẩu an toàn</strong> của bạn sẽ được tạo ngay lập tức."
   },
   "howtouse_what_you_get": {
-    "ua": "Що ви отримуєте:",
+    "uk": "Що ви отримуєте:",
     "en": "What You Get:",
     "es": "Qué obtienes:",
     "fr": "Ce que vous obtenez :",
@@ -1020,7 +1020,7 @@
     "vi": "Những gì bạn nhận được:"
   },
   "howtouse_benefit1": {
-    "ua": "Міцні, унікальні паролі",
+    "uk": "Міцні, унікальні паролі",
     "en": "Strong, unique passwords",
     "es": "Contraseñas fuertes y únicas",
     "fr": "Mots de passe forts et uniques",
@@ -1034,7 +1034,7 @@
     "vi": "Mật khẩu mạnh, duy nhất"
   },
   "howtouse_benefit2": {
-    "ua": "Налаштовувана довжина",
+    "uk": "Налаштовувана довжина",
     "en": "Customizable length",
     "es": "Longitud personalizable",
     "fr": "Longueur personnalisable",
@@ -1048,7 +1048,7 @@
     "vi": "Độ dài tùy chỉnh"
   },
   "howtouse_benefit3": {
-    "ua": "Різні типи символів",
+    "uk": "Різні типи символів",
     "en": "Multiple character types",
     "es": "Varios tipos de caracteres",
     "fr": "Types de caractères multiples",
@@ -1062,7 +1062,7 @@
     "vi": "Nhiều loại ký tự"
   },
   "howtouse_benefit4": {
-    "ua": "Миттєва генерація",
+    "uk": "Миттєва генерація",
     "en": "Instant generation",
     "es": "Generación instantánea",
     "fr": "Génération instantanée",
@@ -1076,7 +1076,7 @@
     "vi": "Tạo tức thì"
   },
   "howtouse_benefit5": {
-    "ua": "Копіювання в буфер обміну",
+    "uk": "Копіювання в буфер обміну",
     "en": "Copy to clipboard",
     "es": "Copiar al portapapeles",
     "fr": "Copier dans le presse-papiers",
@@ -1090,7 +1090,7 @@
     "vi": "Sao chép vào clipboard"
   },
   "howtouse_security_tips": {
-    "ua": "Поради щодо безпеки",
+    "uk": "Поради щодо безпеки",
     "en": "Security Tips",
     "es": "Consejos de seguridad",
     "fr": "Conseils de sécurité",
@@ -1104,7 +1104,7 @@
     "vi": "Mẹo bảo mật"
   },
   "howtouse_security_tips_title": {
-    "ua": "<strong>Поради щодо безпеки</strong>:",
+    "uk": "<strong>Поради щодо безпеки</strong>:",
     "en": "<strong>Security Tips</strong>:",
     "es": "<strong>Consejos de seguridad</strong>:",
     "fr": "<strong>Conseils de sécurité</strong> :",
@@ -1118,7 +1118,7 @@
     "vi": "<strong>Mẹo bảo mật</strong>:"
   },
   "howtouse_tip1": {
-    "ua": "Ніколи не використовуйте один і той же <strong>пароль</strong> для кількох <strong>акаунтів</strong>.",
+    "uk": "Ніколи не використовуйте один і той же <strong>пароль</strong> для кількох <strong>акаунтів</strong>.",
     "en": "Never use the same <strong>password</strong> for multiple <strong>accounts</strong>.",
     "es": "Nunca uses la misma <strong>contraseña</strong> para varias <strong>cuentas</strong>.",
     "fr": "N'utilisez jamais le même <strong>mot de passe</strong> pour plusieurs <strong>comptes</strong>.",
@@ -1132,7 +1132,7 @@
     "vi": "Không bao giờ dùng cùng một <strong>mật khẩu</strong> cho nhiều <strong>tài khoản</strong>."
   },
   "howtouse_tip2": {
-    "ua": "Регулярно змінюйте свої <strong>паролі</strong>.",
+    "uk": "Регулярно змінюйте свої <strong>паролі</strong>.",
     "en": "Change your <strong>passwords</strong> regularly.",
     "es": "Cambia tus <strong>contraseñas</strong> regularmente.",
     "fr": "Changez régulièrement vos <strong>mots de passe</strong>.",
@@ -1146,7 +1146,7 @@
     "vi": "Thay đổi <strong>mật khẩu</strong> của bạn thường xuyên."
   },
   "howtouse_tip3": {
-    "ua": "Зберігайте свої <strong>паролі</strong> в <strong>безпечному</strong> та <strong>зашифрованому менеджері паролів</strong>.",
+    "uk": "Зберігайте свої <strong>паролі</strong> в <strong>безпечному</strong> та <strong>зашифрованому менеджері паролів</strong>.",
     "en": "Store your <strong>passwords</strong> in a <strong>secure</strong> and <strong>encrypted password manager</strong>.",
     "es": "Guarda tus <strong>contraseñas</strong> en un <strong>gestor de contraseñas seguro</strong> y <strong>cifrado</strong>.",
     "fr": "Stockez vos <strong>mots de passe</strong> dans un <strong>gestionnaire de mots de passe sécurisé</strong> et <strong>chiffré</strong>.",
@@ -1160,7 +1160,7 @@
     "vi": "Lưu trữ <strong>mật khẩu</strong> của bạn trong một <strong>trình quản lý mật khẩu</strong> <strong>an toàn và được mã hóa</strong>."
   },
   "howtouse_tip4": {
-    "ua": "Уникайте використання легко <strong>вгадуваної інформації</strong>, як ваше ім'я або дата народження.",
+    "uk": "Уникайте використання легко <strong>вгадуваної інформації</strong>, як ваше ім'я або дата народження.",
     "en": "Avoid using easily <strong>guessable information</strong>, like your name or birthdate.",
     "es": "Evita usar información <strong>fácil de adivinar</strong>, como tu nombre o fecha de nacimiento.",
     "fr": "Évitez d'utiliser des <strong>informations faciles à deviner</strong>, comme votre nom ou votre date de naissance.",
@@ -1174,7 +1174,7 @@
     "vi": "Tránh sử dụng <strong>thông tin dễ đoán</strong> như tên hoặc ngày sinh của bạn."
   },
   "welcome_title": {
-    "ua": "Ласкаво просимо до \"Згенерувати пароль для мене\"!",
+    "uk": "Ласкаво просимо до \"Згенерувати пароль для мене\"!",
     "en": "Welcome to \"Generate Password To Me\"!",
     "es": "¡Bienvenido a \"Generar Contraseña Para Mí\"!",
     "fr": "Bienvenue sur \"Générer un mot de passe pour moi\" !",
@@ -1188,7 +1188,7 @@
     "vi": "Chào mừng bạn đến với \"Generate Password To Me\"!"
   },
   "seotext_intro1": {
-    "ua": "Ми тут, щоб надати вам <strong>безпечний</strong> і <strong>надійний</strong> спосіб створення <strong>надійних паролів</strong>.",
+    "uk": "Ми тут, щоб надати вам <strong>безпечний</strong> і <strong>надійний</strong> спосіб створення <strong>надійних паролів</strong>.",
     "en": "We are here to provide you with a <strong>secure</strong> and <strong>reliable</strong> way to generate <strong>strong passwords</strong>.",
     "es": "Estamos aquí para ofrecerte una forma <strong>segura</strong> y <strong>fiable</strong> de generar <strong>contraseñas fuertes</strong>.",
     "fr": "Nous sommes ici pour vous offrir un moyen <strong>sûr</strong> et <strong>fiable</strong> de générer des <strong>mots de passe forts</strong>.",
@@ -1202,7 +1202,7 @@
     "vi": "Chúng tôi ở đây để cung cấp cho bạn một cách <strong>an toàn</strong> và <strong>đáng tin cậy</strong> để tạo <strong>mật khẩu mạnh</strong>."
   },
   "seotext_intro2": {
-    "ua": "Оскільки загрози <strong>кібератак</strong> і <strong>витоку даних</strong> постійно зростають, дуже важливо мати <strong>надійний пароль</strong>, який зможе захистити вашу <strong>конфіденційну інформацію</strong>. Наш <strong>онлайн-генератор паролів</strong> пропонує просте та ефективне рішення.",
+    "uk": "Оскільки загрози <strong>кібератак</strong> і <strong>витоку даних</strong> постійно зростають, дуже важливо мати <strong>надійний пароль</strong>, який зможе захистити вашу <strong>конфіденційну інформацію</strong>. Наш <strong>онлайн-генератор паролів</strong> пропонує просте та ефективне рішення.",
     "en": "With the ever-increasing threats of <strong>cyber attacks</strong> and <strong>data breaches</strong>, you need a <strong>strong password</strong> that can protect your <strong>sensitive information</strong>. Our <strong>online password generator</strong> offers a simple and effective solution.",
     "es": "Con las crecientes amenazas de <strong>ciberataques</strong> y <strong>filtraciones de datos</strong>, es fundamental tener una <strong>contraseña robusta</strong> que pueda proteger tu <strong>información sensible</strong>. Nuestro <strong>generador de contraseñas en línea</strong> ofrece una solución simple y eficaz.",
     "fr": "Avec la multiplication des <strong>cyberattaques</strong> et des <strong>fuites de données</strong>, il faut un <strong>mot de passe fort</strong> pour protéger vos <strong>informations sensibles</strong>. Notre <strong>générateur de mots de passe en ligne</strong> offre une solution simple et efficace.",
@@ -1216,7 +1216,7 @@
     "vi": "Với các mối đe dọa ngày càng tăng từ <strong>tấn công mạng</strong> và <strong>rò rỉ dữ liệu</strong>, việc sở hữu một <strong>mật khẩu vững chắc</strong> để bảo vệ <strong>thông tin nhạy cảm</strong> là điều thiết yếu. <strong>Trình tạo mật khẩu trực tuyến</strong> của chúng tôi mang đến một giải pháp đơn giản và hiệu quả."
   },
   "seotext_why_title": {
-    "ua": "Чому варто вибрати наш генератор паролів?",
+    "uk": "Чому варто вибрати наш генератор паролів?",
     "en": "Why choose our password generator?",
     "es": "¿Por qué elegir nuestro generador de contraseñas?",
     "fr": "Pourquoi choisir notre générateur de mots de passe ?",
@@ -1230,7 +1230,7 @@
     "vi": "Tại sao chọn trình tạo mật khẩu của chúng tôi?"
   },
   "seotext_why1": {
-    "ua": "Перш за все, ми надаємо пріоритет вашій <strong>безпеці</strong>. Наш <strong>алгоритм</strong> гарантує, що згенеровані паролі є надійними, і їх практично неможливо вгадати. Ми враховуємо різні чинники, такі як <strong>довжина пароля</strong>, <strong>складність</strong> і включення <strong>цифр</strong>, <strong>символів</strong>, а також <strong>великих і малих літер</strong>.",
+    "uk": "Перш за все, ми надаємо пріоритет вашій <strong>безпеці</strong>. Наш <strong>алгоритм</strong> гарантує, що згенеровані паролі є надійними, і їх практично неможливо вгадати. Ми враховуємо різні чинники, такі як <strong>довжина пароля</strong>, <strong>складність</strong> і включення <strong>цифр</strong>, <strong>символів</strong>, а також <strong>великих і малих літер</strong>.",
     "en": "First and foremost, we prioritize your <strong>security</strong>. Our <strong>algorithm</strong> ensures that the passwords generated are highly <strong>secure</strong> and virtually impossible to guess. We take into account various factors, such as <strong>password length</strong>, <strong>complexity</strong>, and the inclusion of <strong>numbers</strong>, <strong>symbols</strong>, and <strong>uppercase and lowercase letters</strong>.",
     "es": "Ante todo, priorizamos tu <strong>seguridad</strong>. Nuestro <strong>algoritmo</strong> garantiza que las contraseñas generadas sean altamente <strong>seguras</strong> y prácticamente imposibles de adivinar. Tenemos en cuenta varios factores, como la <strong>longitud de la contraseña</strong>, la <strong>complejidad</strong> y la inclusión de <strong>números</strong>, <strong>símbolos</strong> y <strong>mayúsculas y minúsculas</strong>.",
     "fr": "Avant tout, nous privilégions votre <strong>sécurité</strong>. Notre <strong>algorithme</strong> garantit que les mots de passe générés sont très <strong>sûrs</strong> et pratiquement impossibles à deviner. Nous prenons en compte divers facteurs, tels que la <strong>longueur du mot de passe</strong>, la <strong>complexité</strong> et l'inclusion de <strong>chiffres</strong>, <strong>symboles</strong> et de <strong>lettres majuscules et minuscules</strong>.",
@@ -1244,7 +1244,7 @@
     "vi": "Trên hết, chúng tôi ưu tiên <strong>an ninh</strong> của bạn. <strong>Thuật toán</strong> của chúng tôi đảm bảo các mật khẩu được tạo có tính <strong>bảo mật</strong> rất cao và gần như không thể đoán. Chúng tôi tính đến nhiều yếu tố như <strong>độ dài mật khẩu</strong>, <strong>độ phức tạp</strong> và việc bao gồm <strong>số</strong>, <strong>ký hiệu</strong>, cũng như <strong>chữ hoa và chữ thường</strong>."
   },
   "seotext_why2": {
-    "ua": "Наш <strong>інструмент генерації паролів</strong> створює <strong>унікальні паролі</strong>, які є <strong>криптографічно безпечними</strong>. Кожен згенерований пароль є <strong>випадковим</strong> і відповідає <strong>найкращим практикам безпеки</strong>. Чи потрібен вам <strong>простий пароль</strong> або <strong>складний пароль</strong>, наш генератор адаптується до ваших потреб.",
+    "uk": "Наш <strong>інструмент генерації паролів</strong> створює <strong>унікальні паролі</strong>, які є <strong>криптографічно безпечними</strong>. Кожен згенерований пароль є <strong>випадковим</strong> і відповідає <strong>найкращим практикам безпеки</strong>. Чи потрібен вам <strong>простий пароль</strong> або <strong>складний пароль</strong>, наш генератор адаптується до ваших потреб.",
     "en": "Our <strong>password generator tool</strong> creates <strong>unique passwords</strong> that are <strong>cryptographically secure</strong>. Each generated password is <strong>random</strong> and follows <strong>best security practices</strong>. Whether you need a <strong>simple password</strong> or a <strong>complex password</strong>, our generator adapts to your needs.",
     "es": "Nuestra <strong>herramienta generadora de contraseñas</strong> crea <strong>contraseñas únicas</strong> que son <strong>criptográficamente seguras</strong>. Cada contraseña generada es <strong>aleatoria</strong> y sigue las <strong>mejores prácticas de seguridad</strong>. Ya sea que necesites una <strong>contraseña simple</strong> o una <strong>contraseña compleja</strong>, nuestro generador se adapta a tus necesidades.",
     "fr": "Notre <strong>outil de génération de mots de passe</strong> crée des <strong>mots de passe uniques</strong> qui sont <strong>cryptographiquement sûrs</strong>. Chaque mot de passe généré est <strong>aléatoire</strong> et suit les <strong>meilleures pratiques de sécurité</strong>. Que vous ayez besoin d'un <strong>mot de passe simple</strong> ou d'un <strong>mot de passe complexe</strong>, notre générateur s'adapte à vos besoins.",
@@ -1258,7 +1258,7 @@
     "vi": "<strong>Công cụ tạo mật khẩu</strong> của chúng tôi tạo ra <strong>mật khẩu duy nhất</strong> có tính <strong>bảo mật mật mã</strong>. Mỗi mật khẩu được tạo đều <strong>ngẫu nhiên</strong> và tuân theo <strong>các thực hành bảo mật tốt nhất</strong>. Dù bạn cần một <strong>mật khẩu đơn giản</strong> hay một <strong>mật khẩu phức tạp</strong>, trình tạo của chúng tôi sẽ thích ứng với nhu cầu của bạn."
   },
   "seotext_features_title": {
-    "ua": "Ключові особливості:",
+    "uk": "Ключові особливості:",
     "en": "Key Features:",
     "es": "Características clave:",
     "fr": "Fonctionnalités clés :",
@@ -1272,7 +1272,7 @@
     "vi": "Các tính năng chính:"
   },
   "seotext_feature1": {
-    "ua": "Передові алгоритми шифрування",
+    "uk": "Передові алгоритми шифрування",
     "en": "Advanced encryption algorithms",
     "es": "Algoritmos de cifrado avanzados",
     "fr": "Algorithmes de chiffrement avancés",
@@ -1286,7 +1286,7 @@
     "vi": "Thuật toán mã hóa tiên tiến"
   },
   "seotext_feature2": {
-    "ua": "Налаштовувана довжина пароля",
+    "uk": "Налаштовувана довжина пароля",
     "en": "Customizable password length",
     "es": "Longitud de contraseña personalizable",
     "fr": "Longueur de mot de passe personnalisable",
@@ -1300,7 +1300,7 @@
     "vi": "Độ dài mật khẩu tùy chỉnh"
   },
   "seotext_feature3": {
-    "ua": "Різні типи символів",
+    "uk": "Різні типи символів",
     "en": "Multiple character types",
     "es": "Varios tipos de caracteres",
     "fr": "Types de caractères multiples",
@@ -1314,7 +1314,7 @@
     "vi": "Nhiều loại ký tự"
   },
   "seotext_feature4": {
-    "ua": "Миттєва генерація",
+    "uk": "Миттєва генерація",
     "en": "Instant generation",
     "es": "Generación instantánea",
     "fr": "Génération instantanée",
@@ -1328,7 +1328,7 @@
     "vi": "Tạo tức thì"
   },
   "seotext_feature5": {
-    "ua": "Без зберігання даних",
+    "uk": "Без зберігання даних",
     "en": "No data storage",
     "es": "Sin almacenamiento de datos",
     "fr": "Aucun stockage de données",
@@ -1342,7 +1342,7 @@
     "vi": "Không lưu trữ dữ liệu"
   },
   "seolist_title": {
-    "ua": "Практичний посібник зі створення сильних і безпечних паролів: поради та інструменти для онлайн-безпеки",
+    "uk": "Практичний посібник зі створення сильних і безпечних паролів: поради та інструменти для онлайн-безпеки",
     "en": "Practical Guide to Creating Strong and Secure Passwords: Tips and Tools for Online Safety",
     "es": "Guía práctica para crear contraseñas fuertes y seguras: consejos y herramientas para la seguridad en línea",
     "fr": "Guide pratique pour créer des mots de passe forts et sécurisés : conseils et outils pour la sécurité en ligne",
@@ -1356,7 +1356,7 @@
     "vi": "Hướng dẫn thực hành về tạo mật khẩu mạnh và an toàn: mẹo và công cụ cho an toàn trực tuyến"
   },
   "seolist_intro1": {
-    "ua": "<strong>Безпека паролів</strong> важлива як ніколи. Кіберзагрози змінюються, тому <strong>міцний пароль</strong> є вашою першою лінією захисту від несанкціонованого доступу до особистих і робочих акаунтів.",
+    "uk": "<strong>Безпека паролів</strong> важлива як ніколи. Кіберзагрози змінюються, тому <strong>міцний пароль</strong> є вашою першою лінією захисту від несанкціонованого доступу до особистих і робочих акаунтів.",
     "en": "Password security matters more than ever. Cyber threats keep changing, so a <strong>strong password</strong> is your first line of defense against unauthorized access to personal and work accounts.",
     "es": "En el mundo digital actual, la <strong>seguridad de las contraseñas</strong> es más importante que nunca. Con las amenazas cibernéticas en constante evolución, tener <strong>contraseñas fuertes</strong> es tu primera línea de defensa contra el acceso no autorizado a tus cuentas personales y profesionales.",
     "fr": "Dans le monde numérique d'aujourd'hui, la <strong>sécurité des mots de passe</strong> est plus importante que jamais. Avec l'évolution constante des menaces informatiques, disposer de <strong>mots de passe forts</strong> est votre première ligne de défense contre l'accès non autorisé à vos comptes personnels et professionnels.",
@@ -1370,7 +1370,7 @@
     "vi": "<strong>bảo mật mật khẩu</strong> rất quan trọng. Với các mối đe dọa mạng không ngừng phát triển, sở hữu <strong>mật khẩu mạnh</strong> là tuyến phòng thủ đầu tiên giúp chống truy cập trái phép vào các tài khoản cá nhân và công việc của bạn."
   },
   "seolist_intro2": {
-    "ua": "Цей комплексний посібник проведе вас через все, що вам потрібно знати про <strong>генерацію паролів</strong>, <strong>найкращі практики безпеки</strong> та інструменти, доступні для захисту вашої <strong>цифрової ідентичності</strong>.",
+    "uk": "Цей комплексний посібник проведе вас через все, що вам потрібно знати про <strong>генерацію паролів</strong>, <strong>найкращі практики безпеки</strong> та інструменти, доступні для захисту вашої <strong>цифрової ідентичності</strong>.",
     "en": "This comprehensive guide will walk you through everything you need to know about <strong>password generation</strong>, <strong>security best practices</strong>, and the tools available to protect your <strong>digital identity</strong>.",
     "es": "Esta guía integral te llevará a través de todo lo que necesitas saber sobre la <strong>generación de contraseñas</strong>, <strong>mejores prácticas de seguridad</strong> y las herramientas disponibles para proteger tu <strong>identidad digital</strong>.",
     "fr": "Ce guide complet vous expliquera tout ce que vous devez savoir sur la <strong>génération de mots de passe</strong>, les <strong>meilleures pratiques de sécurité</strong> et les outils disponibles pour protéger votre <strong>identité numérique</strong>.",
@@ -1384,7 +1384,7 @@
     "vi": "Hướng dẫn toàn diện này sẽ giúp bạn nắm được mọi điều cần biết về <strong>tạo mật khẩu</strong>, <strong>các thực hành bảo mật tốt nhất</strong> và các công cụ sẵn có để bảo vệ <strong>danh tính kỹ thuật số</strong> của bạn."
   },
   "seolist_basic_password_security_title": {
-    "ua": "Базова безпека паролів",
+    "uk": "Базова безпека паролів",
     "en": "Basic Password Security",
     "es": "Seguridad básica de contraseñas",
     "fr": "Sécurité de base des mots de passe",
@@ -1398,7 +1398,7 @@
     "vi": "Bảo mật mật khẩu cơ bản"
   },
   "seolist_basic_password_security_1": {
-    "ua": "Найбільша загроза для ваших акаунтів: прості та передбачувані паролі. За даними досліджень, понад 80% зламів пов'язані зі слабкими або повторно використаними паролями. Щоб цього уникнути, створюйте паролі довжиною від 12 символів, що містять великі та малі літери, цифри й спецсимволи.",
+    "uk": "Найбільша загроза для ваших акаунтів: прості та передбачувані паролі. За даними досліджень, понад 80% зламів пов'язані зі слабкими або повторно використаними паролями. Щоб цього уникнути, створюйте паролі довжиною від 12 символів, що містять великі та малі літери, цифри й спецсимволи.",
     "en": "The biggest threat to your accounts is simple, predictable passwords. Research shows that over 80% of breaches involve weak or reused credentials. To stay safe, create passwords at least 12 characters long that include uppercase and lowercase letters, numbers, and special characters.",
     "es": "La mayor amenaza para tus cuentas son las contraseñas simples y predecibles. Las investigaciones muestran que más del 80% de las filtraciones involucran credenciales débiles o reutilizadas. Para protegerte, crea contraseñas de al menos 12 caracteres con letras, números y símbolos.",
     "fr": "La plus grande menace pour vos comptes, ce sont les mots de passe simples et prévisibles. Les recherches montrent que plus de 80 % des violations impliquent des identifiants faibles ou réutilisés. Pour rester en sécurité, créez des mots de passe d'au moins 12 caractères.",
@@ -1412,7 +1412,7 @@
     "vi": "Mối đe dọa lớn nhất đối với tài khoản của bạn là các mật khẩu đơn giản và dễ đoán. Nghiên cứu cho thấy hơn 80% các vụ rò rỉ liên quan đến thông tin đăng nhập yếu hoặc được dùng lại. Để an toàn, hãy tạo mật khẩu dài ít nhất 12 ký tự bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt."
   },
   "seolist_basic_password_security_2": {
-    "ua": "Ніколи не використовуйте один пароль для кількох сервісів. Якщо один з них зазнає витоку даних, зловмисники автоматично спробують ті ж дані на інших сайтах, і це називається credential stuffing. Окремий унікальний пароль для кожного акаунту обмежує наслідки будь-якого витоку.",
+    "uk": "Ніколи не використовуйте один пароль для кількох сервісів. Якщо один з них зазнає витоку даних, зловмисники автоматично спробують ті ж дані на інших сайтах, і це називається credential stuffing. Окремий унікальний пароль для кожного акаунту обмежує наслідки будь-якого витоку.",
     "en": "Never reuse a password across multiple services. If one service suffers a data breach, attackers will automatically try those same credentials on other sites, a technique called credential stuffing. A unique password for each account limits the damage from any single breach.",
     "es": "Nunca reutilices una contraseña en múltiples servicios. Si un servicio sufre una filtración, los atacantes probarán esas mismas credenciales en otros sitios, una técnica llamada credential stuffing. Una contraseña única para cada cuenta limita el daño.",
     "fr": "Ne réutilisez jamais un mot de passe sur plusieurs services. Si un service subit une fuite de données, les attaquants essaieront ces mêmes identifiants sur d'autres sites, c'est le credential stuffing. Un mot de passe unique par compte limite les dégâts.",
@@ -1426,7 +1426,7 @@
     "vi": "Đừng bao giờ dùng lại một mật khẩu trên nhiều dịch vụ. Nếu một dịch vụ bị rò rỉ dữ liệu, kẻ tấn công sẽ tự động thử cùng thông tin đăng nhập đó trên các trang khác, kỹ thuật này gọi là credential stuffing. Một mật khẩu duy nhất cho mỗi tài khoản sẽ giới hạn thiệt hại từ bất kỳ vụ rò rỉ nào."
   },
   "seolist_basic_password_security_3": {
-    "ua": "Обираючи інструмент для генерації паролів, зверніть увагу на використання криптографічного API браузера (Web Crypto API) замість звичайного Math.random(). Останній не забезпечує достатньої випадковості для безпеки. Наш генератор працює повністю у вашому браузері, тому ваші паролі ніколи не покидають ваш пристрій.",
+    "uk": "Обираючи інструмент для генерації паролів, зверніть увагу на використання криптографічного API браузера (Web Crypto API) замість звичайного Math.random(). Останній не забезпечує достатньої випадковості для безпеки. Наш генератор працює повністю у вашому браузері, тому ваші паролі ніколи не покидають ваш пристрій.",
     "en": "When choosing a password generation tool, look for one that uses the browser's Web Crypto API instead of basic Math.random(). The latter doesn't provide enough randomness for security purposes. Our generator runs entirely in your browser, so your passwords never leave your device.",
     "es": "Al elegir una herramienta de generación de contraseñas, busca una que use la Web Crypto API del navegador en lugar de Math.random(). Este último no proporciona suficiente aleatoriedad. Nuestro generador funciona completamente en tu navegador.",
     "fr": "Lors du choix d'un outil de génération de mots de passe, privilégiez ceux qui utilisent l'API Web Crypto du navigateur plutôt que Math.random(). Ce dernier ne fournit pas une entropie suffisante. Notre générateur fonctionne entièrement dans votre navigateur.",
@@ -1440,7 +1440,7 @@
     "vi": "Khi chọn công cụ tạo mật khẩu, hãy ưu tiên công cụ dùng Web Crypto API của trình duyệt thay vì Math.random() cơ bản. Cái sau không cung cấp đủ tính ngẫu nhiên cho mục đích bảo mật. Trình tạo của chúng tôi chạy hoàn toàn trong trình duyệt của bạn, nên mật khẩu không bao giờ rời khỏi thiết bị."
   },
   "seolist_advanced_security_title": {
-    "ua": "Розширена безпека",
+    "uk": "Розширена безпека",
     "en": "Advanced Security",
     "es": "Seguridad avanzada",
     "fr": "Sécurité avancée",
@@ -1454,7 +1454,7 @@
     "vi": "Bảo mật nâng cao"
   },
   "seolist_advanced_security_1": {
-    "ua": "Атаки методом перебору (brute force) перевіряють мільярди комбінацій за секунду. Пароль з 8 малих літер можна зламати за хвилини, але 16-символьний пароль з різними типами символів потребує тисячоліть. Саме довжина та різноманітність символів роблять пароль надійним.",
+    "uk": "Атаки методом перебору (brute force) перевіряють мільярди комбінацій за секунду. Пароль з 8 малих літер можна зламати за хвилини, але 16-символьний пароль з різними типами символів потребує тисячоліть. Саме довжина та різноманітність символів роблять пароль надійним.",
     "en": "Brute-force attacks test billions of combinations per second. An 8-character lowercase password can be cracked in minutes, but a 16-character password with mixed character types would take millennia. It's the length and character diversity that make a password truly resilient.",
     "es": "Los ataques de fuerza bruta prueban miles de millones de combinaciones por segundo. Una contraseña de 8 caracteres en minúsculas se descifra en minutos, pero una de 16 con tipos mixtos tardaría milenios. La longitud y diversidad de caracteres hacen segura la contraseña.",
     "fr": "Les attaques par force brute testent des milliards de combinaisons par seconde. Un mot de passe de 8 caractères en minuscules est cracké en minutes, mais un de 16 caractères avec des types mixtes nécessiterait des millénaires. C'est la longueur et la diversité qui comptent.",
@@ -1468,7 +1468,7 @@
     "vi": "Tấn công brute-force thử hàng tỷ tổ hợp mỗi giây. Một mật khẩu 8 ký tự chữ thường có thể bị bẻ khóa trong vài phút, nhưng một mật khẩu 16 ký tự với nhiều loại ký tự sẽ mất hàng nghìn năm. Chính độ dài và sự đa dạng ký tự khiến mật khẩu thực sự bền vững."
   },
   "seolist_advanced_security_2": {
-    "ua": "Додатково до міцного пароля варто увімкнути двофакторну аутентифікацію (2FA). Навіть якщо хтось дізнається ваш пароль, для входу потрібний додатковий код з телефону або аутентифікатора. Google, Apple та більшість банків підтримують 2FA.",
+    "uk": "Додатково до міцного пароля варто увімкнути двофакторну аутентифікацію (2FA). Навіть якщо хтось дізнається ваш пароль, для входу потрібний додатковий код з телефону або аутентифікатора. Google, Apple та більшість банків підтримують 2FA.",
     "en": "Beyond a strong password, enable two-factor authentication (2FA) wherever possible. Even if someone discovers your password, they'll still need a second code from your phone or authenticator app. Google, Apple, and most banks support 2FA.",
     "es": "Además de una contraseña segura, activa la autenticación de dos factores (2FA) siempre que sea posible. Aunque alguien descubra tu contraseña, necesitará un segundo código de tu teléfono. Google, Apple y la mayoría de los bancos soportan 2FA.",
     "fr": "En plus d'un mot de passe fort, activez l'authentification à deux facteurs (2FA) partout où c'est possible. Même si quelqu'un découvre votre mot de passe, il aura besoin d'un second code depuis votre téléphone. Google, Apple et la plupart des banques prennent en charge le 2FA.",
@@ -1482,7 +1482,7 @@
     "vi": "Ngoài một mật khẩu mạnh, hãy bật xác thực hai yếu tố (2FA) ở mọi nơi có thể. Ngay cả khi ai đó biết mật khẩu của bạn, họ vẫn cần mã thứ hai từ điện thoại hoặc ứng dụng xác thực. Google, Apple và hầu hết các ngân hàng đều hỗ trợ 2FA."
   },
   "seolist_advanced_security_3": {
-    "ua": "Парольні фрази (passphrase) це альтернатива складним паролям: 4–6 випадкових слів, які легко запам’ятати, але майже неможливо вгадати. Наприклад: «sofa-giraffe-thunder-maple» містить понад 100 бітів ентропії та набагато зручніша за xK#9mP$2.",
+    "uk": "Парольні фрази (passphrase) це альтернатива складним паролям: 4–6 випадкових слів, які легко запам’ятати, але майже неможливо вгадати. Наприклад: «sofa-giraffe-thunder-maple» містить понад 100 бітів ентропії та набагато зручніша за xK#9mP$2.",
     "en": "Passphrases are an alternative to complex passwords: 4–6 random words that are easy to remember but nearly impossible to guess. For example, ‘sofa-giraffe-thunder-maple’ has over 100 bits of entropy and is far more convenient than xK#9mP$2.",
     "es": "Las frases de contraseña son una alternativa: 4–6 palabras aleatorias fáciles de recordar pero casi imposibles de adivinar. Por ejemplo, ‘sofa-jirafa-trueno-arce’ tiene más de 100 bits de entropía y es mucho más cómoda que xK#9mP$2.",
     "fr": "Les phrases de passe sont une alternative : 4–6 mots aléatoires faciles à retenir mais quasi impossibles à deviner. Par exemple, ‘sofa-girafe-tonnerre-érable’ a plus de 100 bits d'entropie et est bien plus pratique que xK#9mP$2.",
@@ -1496,7 +1496,7 @@
     "vi": "Passphrase là một lựa chọn thay thế cho mật khẩu phức tạp: 4–6 từ ngẫu nhiên dễ nhớ nhưng gần như không thể đoán. Ví dụ, 'sofa-giraffe-thunder-maple' có hơn 100 bit entropy và tiện lợi hơn nhiều so với xK#9mP$2."
   },
   "seolist_best_practices_title": {
-    "ua": "Найкращі практики",
+    "uk": "Найкращі практики",
     "en": "Best Practices",
     "es": "Mejores prácticas",
     "fr": "Meilleures pratiques",
@@ -1510,7 +1510,7 @@
     "vi": "Các thực hành tốt nhất"
   },
   "seolist_best_practices_1": {
-    "ua": "Зберігайте паролі в менеджері паролів (1Password, Bitwarden, KeePass), а не в текстовому файлі чи нотатках телефону. Менеджер шифрує всі ваші паролі та автоматично підставляє їх на потрібних сайтах, що також захищає від фішингу.",
+    "uk": "Зберігайте паролі в менеджері паролів (1Password, Bitwarden, KeePass), а не в текстовому файлі чи нотатках телефону. Менеджер шифрує всі ваші паролі та автоматично підставляє їх на потрібних сайтах, що також захищає від фішингу.",
     "en": "Store passwords in a password manager (1Password, Bitwarden, KeePass) rather than in text files or phone notes. A manager encrypts all your passwords and auto-fills them on the right sites, which also protects against phishing.",
     "es": "Almacena tus contraseñas en un gestor (1Password, Bitwarden, KeePass) en lugar de archivos de texto. Un gestor cifra todas tus contraseñas y las rellena automáticamente en los sitios correctos, protegiéndote también del phishing.",
     "fr": "Stockez vos mots de passe dans un gestionnaire (1Password, Bitwarden, KeePass) plutôt que dans des fichiers texte. Un gestionnaire chiffre tous vos mots de passe et les remplit automatiquement, protégeant aussi contre le phishing.",
@@ -1524,7 +1524,7 @@
     "vi": "Lưu trữ mật khẩu trong trình quản lý mật khẩu (1Password, Bitwarden, KeePass) thay vì trong tệp văn bản hay ghi chú điện thoại. Trình quản lý sẽ mã hóa toàn bộ mật khẩu và tự động điền vào đúng trang, đồng thời giúp phòng tránh phishing."
   },
   "seolist_best_practices_2": {
-    "ua": "Уникайте особистої інформації у паролях: імен, дат народження, назв домашніх тварин, номерів телефону. Хакери перевіряють ваші соцмережі першими і компонують словники з ваших публічних даних. Найкращий пароль той, який не має жодного зв'язку з вами.",
+    "uk": "Уникайте особистої інформації у паролях: імен, дат народження, назв домашніх тварин, номерів телефону. Хакери перевіряють ваші соцмережі першими і компонують словники з ваших публічних даних. Найкращий пароль той, який не має жодного зв'язку з вами.",
     "en": "Avoid personal information in passwords: names, birthdays, pet names, phone numbers. Hackers check your social media first and build dictionaries from your public data. The best password is one that has no connection to you at all.",
     "es": "Evita información personal en contraseñas: nombres, fechas, mascotas, teléfonos. Los hackers revisan tus redes sociales primero y crean diccionarios con tus datos públicos. La mejor contraseña es la que no tiene conexión contigo.",
     "fr": "Évitez les informations personnelles dans les mots de passe : noms, anniversaires, animaux, numéros de téléphone. Les hackers consultent vos réseaux sociaux en premier et compilent des dictionnaires à partir de vos données publiques.",
@@ -1538,7 +1538,7 @@
     "vi": "Tránh dùng thông tin cá nhân trong mật khẩu: tên, ngày sinh, tên thú cưng, số điện thoại. Hacker thường kiểm tra mạng xã hội của bạn trước và xây dựng từ điển từ dữ liệu công khai. Mật khẩu tốt nhất là mật khẩu không liên quan gì đến bạn."
   },
   "seolist_best_practices_3": {
-    "ua": "За рекомендаціями NIST 2024 року, змінюйте пароль лише при підозрі на витік, а не кожні 90 днів. Часта примусова зміна призводить до слабких варіацій (наприклад, Password1, Password2). Замість цього перевіряйте свої паролі через сервіси виявлення витоків.",
+    "uk": "За рекомендаціями NIST 2024 року, змінюйте пароль лише при підозрі на витік, а не кожні 90 днів. Часта примусова зміна призводить до слабких варіацій (наприклад, Password1, Password2). Замість цього перевіряйте свої паролі через сервіси виявлення витоків.",
     "en": "Per NIST 2024 guidelines, change passwords only when a breach is suspected, not every 90 days. Frequent forced rotation leads to weak variations (e.g., Password1, Password2). Instead, monitor your passwords through breach detection services.",
     "es": "Según las pautas NIST 2024, cambia las contraseñas solo ante sospecha de filtración, no cada 90 días. La rotación forzada frecuente lleva a variaciones débiles (ej., Password1, Password2). En su lugar, monitorea tus contraseñas mediante servicios de detección.",
     "fr": "Selon les recommandations NIST 2024, ne changez vos mots de passe qu'en cas de suspicion de fuite, pas tous les 90 jours. La rotation forcée fréquente mène à des variations faibles (ex. Password1, Password2). Surveillez plutôt vos mots de passe via des services de détection.",
@@ -1552,7 +1552,7 @@
     "vi": "Theo hướng dẫn NIST 2024, chỉ đổi mật khẩu khi nghi ngờ bị rò rỉ, chứ không phải 90 ngày một lần. Việc bắt buộc đổi thường xuyên dẫn đến những biến thể yếu (ví dụ: Password1, Password2). Thay vào đó, hãy giám sát mật khẩu qua các dịch vụ phát hiện rò rỉ."
   },
   "seolist_additional_security_tips_title": {
-    "ua": "Додаткові поради щодо безпеки",
+    "uk": "Додаткові поради щодо безпеки",
     "en": "Additional Security Tips",
     "es": "Consejos de seguridad adicionales",
     "fr": "Conseils de sécurité supplémentaires",
@@ -1566,7 +1566,7 @@
     "vi": "Mẹo bảo mật bổ sung"
   },
   "seolist_additional_security_tips_1": {
-    "ua": "Перевіряйте, чи не були ваші паролі скомпрометовані у витоках даних. Сервіс Have I Been Pwned зберігає базу з понад 12 мільярдів зламаних паролів. Наш інструмент перевірки витоку використовує k-анонімність, тому ваш пароль ніколи не передається на сервер.",
+    "uk": "Перевіряйте, чи не були ваші паролі скомпрометовані у витоках даних. Сервіс Have I Been Pwned зберігає базу з понад 12 мільярдів зламаних паролів. Наш інструмент перевірки витоку використовує k-анонімність, тому ваш пароль ніколи не передається на сервер.",
     "en": "Check whether your passwords have been compromised in data breaches. Have I Been Pwned maintains a database of over 12 billion breached passwords. Our breach check tool uses k-anonymity, so your password is never sent to any server.",
     "es": "Verifica si tus contraseñas han sido comprometidas en filtraciones. Have I Been Pwned mantiene una base de datos de más de 12 mil millones de contraseñas filtradas. Nuestra herramienta usa k-anonimidad, por lo que tu contraseña nunca se envía al servidor.",
     "fr": "Vérifiez si vos mots de passe ont été compromis dans des fuites de données. Have I Been Pwned maintient une base de plus de 12 milliards de mots de passe compromis. Notre outil utilise le k-anonymat : votre mot de passe n'est jamais envoyé au serveur.",
@@ -1580,7 +1580,7 @@
     "vi": "Kiểm tra xem mật khẩu của bạn có bị lộ trong các vụ rò rỉ dữ liệu hay không. Have I Been Pwned duy trì cơ sở dữ liệu hơn 12 tỷ mật khẩu bị rò rỉ. Công cụ kiểm tra rò rỉ của chúng tôi sử dụng k-anonymity, nên mật khẩu của bạn không bao giờ được gửi đến bất kỳ máy chủ nào."
   },
   "seolist_additional_security_tips_2": {
-    "ua": "Для різних акаунтів потрібні різні рівні захисту. Для банку, електронної пошти та криптогаманців використовуйте максимально складні паролі (20+ символів) з 2FA. Для менш важливих сервісів достатньо 14 символів, але кожен пароль має бути унікальним.",
+    "uk": "Для різних акаунтів потрібні різні рівні захисту. Для банку, електронної пошти та криптогаманців використовуйте максимально складні паролі (20+ символів) з 2FA. Для менш важливих сервісів достатньо 14 символів, але кожен пароль має бути унікальним.",
     "en": "Different accounts require different levels of protection. For banking, email, and crypto wallets, use maximally complex passwords (20+ characters) with 2FA. For less critical services, 14 characters suffice, but every password should still be unique.",
     "es": "Diferentes cuentas requieren diferentes niveles de protección. Para banca, email y criptomonedas, usa contraseñas máximamente complejas (20+ caracteres) con 2FA. Para servicios menos críticos, 14 caracteres bastan, pero cada contraseña debe ser única.",
     "fr": "Différents comptes nécessitent différents niveaux de protection. Pour la banque, l'email et les cryptomonnaies, utilisez des mots de passe très complexes (20+ caractères) avec 2FA. Pour les services moins critiques, 14 caractères suffisent, mais chaque mot de passe doit être unique.",
@@ -1594,7 +1594,7 @@
     "vi": "Các tài khoản khác nhau yêu cầu mức độ bảo vệ khác nhau. Đối với ngân hàng, email và ví tiền mã hóa, hãy dùng mật khẩu phức tạp tối đa (20+ ký tự) kèm 2FA. Đối với các dịch vụ ít quan trọng hơn, 14 ký tự là đủ, nhưng mỗi mật khẩu vẫn phải là duy nhất."
   },
   "seolist_advanced_security_measures_title": {
-    "ua": "Розширені заходи безпеки",
+    "uk": "Розширені заходи безпеки",
     "en": "Advanced Security Measures",
     "es": "Medidas de seguridad avanzadas",
     "fr": "Mesures de sécurité avancées",
@@ -1608,7 +1608,7 @@
     "vi": "Các biện pháp bảo mật nâng cao"
   },
   "seolist_advanced_security_measures_1": {
-    "ua": "При вході на сайти звертайте увагу на URL у адресному рядку: фішингові сайти копіюють дизайн, але не можуть підробити доменне ім’я. Менеджери паролів автоматично перевіряють домен перед автозаповненням, і це ще одна причина їх використовувати.",
+    "uk": "При вході на сайти звертайте увагу на URL у адресному рядку: фішингові сайти копіюють дизайн, але не можуть підробити доменне ім’я. Менеджери паролів автоматично перевіряють домен перед автозаповненням, і це ще одна причина їх використовувати.",
     "en": "When logging into sites, check the URL in the address bar: phishing sites copy designs but can't fake the domain name. Password managers automatically verify the domain before auto-filling, which is another reason to use them.",
     "es": "Al iniciar sesión, verifica la URL en la barra de direcciones: los sitios de phishing copian diseños pero no pueden falsificar el dominio. Los gestores de contraseñas verifican automáticamente el dominio antes de autocompletar.",
     "fr": "Lors de la connexion, vérifiez l'URL dans la barre d'adresse : les sites de phishing copient le design mais ne peuvent pas falsifier le nom de domaine. Les gestionnaires de mots de passe vérifient automatiquement le domaine avant le remplissage automatique.",
@@ -1622,7 +1622,7 @@
     "vi": "Khi đăng nhập vào các trang, hãy kiểm tra URL trên thanh địa chỉ: các trang phishing có thể sao chép thiết kế nhưng không thể giả mạo tên miền. Trình quản lý mật khẩu tự động xác minh tên miền trước khi điền, đó là một lý do nữa để sử dụng chúng."
   },
   "seolist_advanced_security_measures_2": {
-    "ua": "Регулярно перевіряйте налаштування безпеки своїх акаунтів: відкликайте доступ додатків, якими не користуєтесь, перевіряйте активні сесії та резервні коди 2FA. Майже всі популярні сервіси мають сторінку «Безпека», яку варто переглядати хоча б раз на квартал.",
+    "uk": "Регулярно перевіряйте налаштування безпеки своїх акаунтів: відкликайте доступ додатків, якими не користуєтесь, перевіряйте активні сесії та резервні коди 2FA. Майже всі популярні сервіси мають сторінку «Безпека», яку варто переглядати хоча б раз на квартал.",
     "en": "Regularly review security settings of your accounts: revoke access for unused apps, check active sessions, and verify 2FA backup codes. Nearly all popular services have a Security page worth reviewing at least once per quarter.",
     "es": "Revisa regularmente la configuración de seguridad de tus cuentas: revoca acceso a aplicaciones no usadas, verifica sesiones activas y códigos de respaldo 2FA. Casi todos los servicios populares tienen una página de Seguridad que vale la pena revisar trimestralmente.",
     "fr": "Vérifiez régulièrement les paramètres de sécurité de vos comptes : révoquez l'accès aux applications inutilisées, vérifiez les sessions actives et les codes de sauvegarde 2FA. Presque tous les services ont une page Sécurité à consulter au moins une fois par trimestre.",
@@ -1636,7 +1636,7 @@
     "vi": "Thường xuyên xem lại cài đặt bảo mật của tài khoản: thu hồi quyền truy cập của các ứng dụng không dùng, kiểm tra các phiên đang hoạt động và xác minh các mã dự phòng 2FA. Hầu hết các dịch vụ phổ biến đều có trang Bảo mật đáng để xem ít nhất một lần mỗi quý."
   },
   "menu_aboutus": {
-    "ua": "Про нас",
+    "uk": "Про нас",
     "en": "About us",
     "es": "Sobre nosotros",
     "fr": "À propos de nous",
@@ -1650,7 +1650,7 @@
     "vi": "Về chúng tôi"
   },
   "menu_howtouse": {
-    "ua": "Як використовувати",
+    "uk": "Як використовувати",
     "en": "How to use",
     "es": "Cómo usar",
     "fr": "Comment utiliser",
@@ -1664,7 +1664,7 @@
     "vi": "Cách sử dụng"
   },
   "menu_guide": {
-    "ua": "Посібник",
+    "uk": "Посібник",
     "en": "Guide",
     "es": "Guía",
     "fr": "Guide",
@@ -1678,7 +1678,7 @@
     "vi": "Hướng dẫn"
   },
   "footer_quick_links": {
-    "ua": "Швидкі посилання",
+    "uk": "Швидкі посилання",
     "en": "Quick links",
     "es": "Enlaces rápidos",
     "fr": "Liens rapides",
@@ -1692,7 +1692,7 @@
     "vi": "Liên kết nhanh"
   },
   "footer_guide_articles": {
-    "ua": "Гайдові статті",
+    "uk": "Гайдові статті",
     "en": "Guide articles",
     "es": "Artículos de guía",
     "fr": "Articles de guide",
@@ -1706,7 +1706,7 @@
     "vi": "Bài viết hướng dẫn"
   },
   "footer_legal": {
-    "ua": "Юридичне",
+    "uk": "Юридичне",
     "en": "Legal",
     "es": "Legal",
     "fr": "Juridique",
@@ -1720,7 +1720,7 @@
     "vi": "Pháp lý"
   },
   "footer_copyright": {
-    "ua": "Авторське право",
+    "uk": "Авторське право",
     "en": "Copyright",
     "es": "Derechos de autor",
     "fr": "Droit d'auteur",
@@ -1734,7 +1734,7 @@
     "vi": "Bản quyền"
   },
   "footer_working_with": {
-    "ua": "Працює на серверах",
+    "uk": "Працює на серверах",
     "en": "Working with",
     "es": "Funciona con",
     "fr": "Fonctionne avec",
@@ -1748,7 +1748,7 @@
     "vi": "Làm việc với"
   },
   "use_characters": {
-    "ua": "Використати символи:",
+    "uk": "Використати символи:",
     "en": "Use characters:",
     "es": "Usar caracteres:",
     "fr": "Utiliser des caractères :",
@@ -1762,7 +1762,7 @@
     "vi": "Sử dụng ký tự:"
   },
   "time_years": {
-    "ua": "років",
+    "uk": "років",
     "en": "years",
     "es": "años",
     "fr": "ans",
@@ -1776,7 +1776,7 @@
     "vi": "năm"
   },
   "time_year": {
-    "ua": "рік",
+    "uk": "рік",
     "en": "year",
     "es": "año",
     "fr": "an",
@@ -1790,7 +1790,7 @@
     "vi": "năm"
   },
   "time_months": {
-    "ua": "місяці",
+    "uk": "місяці",
     "en": "months",
     "es": "meses",
     "fr": "mois",
@@ -1804,7 +1804,7 @@
     "vi": "tháng"
   },
   "time_month": {
-    "ua": "місяць",
+    "uk": "місяць",
     "en": "month",
     "es": "mes",
     "fr": "mois",
@@ -1818,7 +1818,7 @@
     "vi": "tháng"
   },
   "time_days": {
-    "ua": "днів",
+    "uk": "днів",
     "en": "days",
     "es": "días",
     "fr": "jours",
@@ -1832,7 +1832,7 @@
     "vi": "ngày"
   },
   "time_day": {
-    "ua": "день",
+    "uk": "день",
     "en": "day",
     "es": "día",
     "fr": "jour",
@@ -1846,7 +1846,7 @@
     "vi": "ngày"
   },
   "time_hours": {
-    "ua": "годин",
+    "uk": "годин",
     "en": "hours",
     "es": "horas",
     "fr": "heures",
@@ -1860,7 +1860,7 @@
     "vi": "giờ"
   },
   "time_hour": {
-    "ua": "година",
+    "uk": "година",
     "en": "hour",
     "es": "hora",
     "fr": "heure",
@@ -1874,7 +1874,7 @@
     "vi": "giờ"
   },
   "time_minutes": {
-    "ua": "хвилин",
+    "uk": "хвилин",
     "en": "minutes",
     "es": "minutos",
     "fr": "minutes",
@@ -1888,7 +1888,7 @@
     "vi": "phút"
   },
   "time_minute": {
-    "ua": "хвилина",
+    "uk": "хвилина",
     "en": "minute",
     "es": "minuto",
     "fr": "minute",
@@ -1902,7 +1902,7 @@
     "vi": "phút"
   },
   "time_seconds": {
-    "ua": "секунд",
+    "uk": "секунд",
     "en": "seconds",
     "es": "segundos",
     "fr": "secondes",
@@ -1916,7 +1916,7 @@
     "vi": "giây"
   },
   "time_second": {
-    "ua": "секунда",
+    "uk": "секунда",
     "en": "second",
     "es": "segundo",
     "fr": "seconde",
@@ -1930,7 +1930,7 @@
     "vi": "giây"
   },
   "time_century": {
-    "ua": "століття",
+    "uk": "століття",
     "en": "century",
     "es": "siglo",
     "fr": "siècle",
@@ -1943,7 +1943,7 @@
     "vi": "thế kỷ"
   },
   "time_centuries": {
-    "ua": "століття",
+    "uk": "століття",
     "en": "centuries",
     "es": "siglos",
     "fr": "siècles",
@@ -1956,7 +1956,7 @@
     "vi": "thế kỷ"
   },
   "time_less_than_a": {
-    "ua": "менше ніж",
+    "uk": "менше ніж",
     "en": "less than a",
     "es": "menos de",
     "fr": "moins d'un",
@@ -1970,7 +1970,7 @@
   },
   "cookie_consent_title": {
     "en": "We value your privacy",
-    "ua": "Ми цінуємо вашу приватність",
+    "uk": "Ми цінуємо вашу приватність",
     "es": "Valoramos tu privacidad",
     "fr": "Nous respectons votre vie privée",
     "de": "Wir schätzen Ihre Privatsphäre",
@@ -1984,7 +1984,7 @@
   },
   "cookie_consent_description": {
     "en": "We use cookies to enhance your experience, analyze site usage, and assist in our marketing efforts. You can manage your preferences. For more info, see our Privacy Policy.",
-    "ua": "Ми використовуємо cookie для покращення вашого досвіду, аналізу трафіку та маркетингу. Ви можете керувати своїми налаштуваннями. Детальніше у нашій Політиці конфіденційності.",
+    "uk": "Ми використовуємо cookie для покращення вашого досвіду, аналізу трафіку та маркетингу. Ви можете керувати своїми налаштуваннями. Детальніше у нашій Політиці конфіденційності.",
     "es": "Utilizamos cookies para mejorar tu experiencia, analizar el uso del sitio y ayudar en nuestros esfuerzos de marketing. Puedes gestionar tus preferencias. Para más información, consulta nuestra Política de Privacidad.",
     "fr": "Nous utilisons des cookies pour améliorer votre expérience, analyser l'utilisation du site et contribuer à nos efforts de marketing. Vous pouvez gérer vos préférences. Pour plus d'informations, consultez notre Politique de Confidentialité.",
     "de": "Wir verwenden Cookies, um Ihr Erlebnis zu verbessern, die Nutzung der Website zu analysieren und unsere Marketingbemühungen zu unterstützen. Sie können Ihre Einstellungen verwalten. Weitere Informationen finden Sie in unserer Datenschutzerklärung.",
@@ -1998,7 +1998,7 @@
   },
   "cookie_consent_accept_all": {
     "en": "Accept all",
-    "ua": "Прийняти всі",
+    "uk": "Прийняти всі",
     "es": "Aceptar todo",
     "fr": "Tout accepter",
     "de": "Alle akzeptieren",
@@ -2012,7 +2012,7 @@
   },
   "cookie_consent_accept_necessary": {
     "en": "Reject all except necessary",
-    "ua": "Відхилити всі, крім необхідних",
+    "uk": "Відхилити всі, крім необхідних",
     "es": "Rechazar todo excepto lo necesario",
     "fr": "Refuser tout sauf le nécessaire",
     "de": "Alle außer notwendige ablehnen",
@@ -2026,7 +2026,7 @@
   },
   "cookie_consent_customize": {
     "en": "Customize",
-    "ua": "Налаштувати",
+    "uk": "Налаштувати",
     "es": "Personalizar",
     "fr": "Personnaliser",
     "de": "Anpassen",
@@ -2040,7 +2040,7 @@
   },
   "cookie_consent_save": {
     "en": "Save preferences",
-    "ua": "Зберегти вибір",
+    "uk": "Зберегти вибір",
     "es": "Guardar preferencias",
     "fr": "Enregistrer les préférences",
     "de": "Einstellungen speichern",
@@ -2054,7 +2054,7 @@
   },
   "cookie_consent_close": {
     "en": "Close modal",
-    "ua": "Закрити",
+    "uk": "Закрити",
     "es": "Cerrar",
     "fr": "Fermer",
     "de": "Schließen",
@@ -2068,7 +2068,7 @@
   },
   "cookie_preferences_title": {
     "en": "Cookie preferences",
-    "ua": "Налаштування cookie",
+    "uk": "Налаштування cookie",
     "es": "Preferencias de cookies",
     "fr": "Préférences des cookies",
     "de": "Cookie-Einstellungen",
@@ -2082,7 +2082,7 @@
   },
   "cookie_section_usage_title": {
     "en": "Cookie usage",
-    "ua": "Використання cookie",
+    "uk": "Використання cookie",
     "es": "Uso de cookies",
     "fr": "Utilisation des cookies",
     "de": "Cookie-Verwendung",
@@ -2096,7 +2096,7 @@
   },
   "cookie_section_usage_desc": {
     "en": "We use cookies to ensure the basic functionalities of the website and to enhance your online experience. You can choose for each category to opt-in/out whenever you want.",
-    "ua": "Ми використовуємо cookie для забезпечення базових функцій сайту та покращення вашого досвіду. Ви можете обирати для кожної категорії окремо.",
+    "uk": "Ми використовуємо cookie для забезпечення базових функцій сайту та покращення вашого досвіду. Ви можете обирати для кожної категорії окремо.",
     "es": "Utilizamos cookies para garantizar las funcionalidades básicas del sitio web y mejorar tu experiencia en línea. Puedes elegir para cada categoría si deseas aceptarlas o no en cualquier momento.",
     "fr": "Nous utilisons des cookies pour garantir les fonctionnalités de base du site Web et améliorer votre expérience en ligne. Vous pouvez choisir pour chaque catégorie d'accepter ou non à tout moment.",
     "de": "Wir verwenden Cookies, um die grundlegenden Funktionen der Website zu gewährleisten und Ihr Online-Erlebnis zu verbessern. Sie können für jede Kategorie wählen, ob Sie ein- oder aussteigen möchten.",
@@ -2110,7 +2110,7 @@
   },
   "cookie_section_necessary_title": {
     "en": "Strictly necessary cookies",
-    "ua": "Необхідні cookie",
+    "uk": "Необхідні cookie",
     "es": "Cookies estrictamente necesarias",
     "fr": "Cookies strictement nécessaires",
     "de": "Streng notwendige Cookies",
@@ -2124,7 +2124,7 @@
   },
   "cookie_section_necessary_desc": {
     "en": "These cookies are essential for the website to function properly. They cannot be switched off.",
-    "ua": "Ці cookie необхідні для коректної роботи сайту. Вимкнути їх неможливо.",
+    "uk": "Ці cookie необхідні для коректної роботи сайту. Вимкнути їх неможливо.",
     "es": "Estas cookies son esenciales para el funcionamiento del sitio web. No se pueden desactivar.",
     "fr": "Ces cookies sont essentiels au bon fonctionnement du site Web. Ils ne peuvent pas être désactivés.",
     "de": "Diese Cookies sind für die ordnungsgemäße Funktion der Website unerlässlich. Sie können nicht deaktiviert werden.",
@@ -2138,7 +2138,7 @@
   },
   "cookie_section_analytics_title": {
     "en": "Analytics cookies",
-    "ua": "Аналітичні cookie",
+    "uk": "Аналітичні cookie",
     "es": "Cookies de análisis",
     "fr": "Cookies d'analyse",
     "de": "Analyse-Cookies",
@@ -2152,7 +2152,7 @@
   },
   "cookie_section_analytics_desc": {
     "en": "These cookies help us understand how visitors interact with our website, discover errors, and provide better overall analytics.",
-    "ua": "Ці cookie допомагають нам зрозуміти, як відвідувачі взаємодіють із нашим сайтом, знаходити помилки та покращувати загальну аналітику.",
+    "uk": "Ці cookie допомагають нам зрозуміти, як відвідувачі взаємодіють із нашим сайтом, знаходити помилки та покращувати загальну аналітику.",
     "es": "Estas cookies nos ayudan a comprender cómo los visitantes interactúan con nuestro sitio web, descubrir errores y proporcionar mejores análisis generales.",
     "fr": "Ces cookies nous aident à comprendre comment les visiteurs interagissent avec notre site Web, à découvrir des erreurs et à fournir de meilleures analyses globales.",
     "de": "Diese Cookies helfen uns zu verstehen, wie Besucher mit unserer Website interagieren, Fehler zu entdecken und bessere Gesamtanalysen zu liefern.",
@@ -2166,7 +2166,7 @@
   },
   "cookie_section_marketing_title": {
     "en": "Marketing cookies",
-    "ua": "Маркетингові cookie",
+    "uk": "Маркетингові cookie",
     "es": "Cookies de marketing",
     "fr": "Cookies marketing",
     "de": "Marketing-Cookies",
@@ -2180,7 +2180,7 @@
   },
   "cookie_section_marketing_desc": {
     "en": "These cookies are used to deliver personalized advertisements and track advertising campaign performance.",
-    "ua": "Ці cookie використовуються для персоналізованої реклами та відстеження ефективності кампаній.",
+    "uk": "Ці cookie використовуються для персоналізованої реклами та відстеження ефективності кампаній.",
     "es": "Estas cookies se utilizan para ofrecer anuncios personalizados y realizar un seguimiento del rendimiento de las campañas publicitarias.",
     "fr": "Ces cookies sont utilisés pour diffuser des publicités personnalisées et suivre les performances des campagnes publicitaires.",
     "de": "Diese Cookies werden verwendet, um personalisierte Anzeigen zu liefern und die Leistung von Werbekampagnen zu verfolgen.",
@@ -2193,7 +2193,7 @@
     "vi": "Các cookie này được sử dụng để hiển thị quảng cáo cá nhân hóa và theo dõi hiệu quả chiến dịch quảng cáo."
   },
   "howtouse_protect": {
-    "ua": "Захистіть свої акаунти, використовуючи <strong>унікальні паролі</strong> для кожного сервісу та <strong>двофакторну аутентифікацію</strong>, де це можливо.",
+    "uk": "Захистіть свої акаунти, використовуючи <strong>унікальні паролі</strong> для кожного сервісу та <strong>двофакторну аутентифікацію</strong>, де це можливо.",
     "en": "Protect your accounts by using <strong>unique passwords</strong> for each service and <strong>two-factor authentication</strong> where possible.",
     "es": "Protege tus cuentas usando <strong>contraseñas únicas</strong> para cada servicio y <strong>autenticación de dos factores</strong> cuando sea posible.",
     "fr": "Protégez vos comptes en utilisant des <strong>mots de passe uniques</strong> pour chaque service et <strong>l'authentification à deux facteurs</strong> lorsque c'est possible.",
@@ -2207,7 +2207,7 @@
     "vi": "Bảo vệ tài khoản của bạn bằng <strong>mật khẩu duy nhất</strong> cho mỗi dịch vụ và <strong>xác thực hai yếu tố</strong> khi có thể."
   },
   "howtouse_best_practices": {
-    "ua": "Найкращі практики",
+    "uk": "Найкращі практики",
     "en": "Best Practices",
     "es": "Mejores prácticas",
     "fr": "Meilleures pratiques",
@@ -2221,7 +2221,7 @@
     "vi": "Các thực hành tốt nhất"
   },
   "howtouse_best1": {
-    "ua": "Використовуйте <strong>фрази-паролі</strong> для кращої запам'ятовуваності.",
+    "uk": "Використовуйте <strong>фрази-паролі</strong> для кращої запам'ятовуваності.",
     "en": "Use <strong>passphrases</strong> for better memorability.",
     "es": "Utiliza <strong>frases de contraseña</strong> para una mejor memorización.",
     "fr": "Utilisez des <strong>phrases de passe</strong> pour une meilleure mémorisation.",
@@ -2235,7 +2235,7 @@
     "vi": "Dùng <strong>passphrase</strong> để dễ ghi nhớ hơn."
   },
   "howtouse_best2": {
-    "ua": "Не використовуйте <strong>особисту інформацію</strong> у паролях.",
+    "uk": "Не використовуйте <strong>особисту інформацію</strong> у паролях.",
     "en": "Do not use <strong>personal information</strong> in passwords.",
     "es": "No uses <strong>información personal</strong> en las contraseñas.",
     "fr": "N'utilisez pas d'<strong>informations personnelles</strong> dans vos mots de passe.",
@@ -2249,7 +2249,7 @@
     "vi": "Không dùng <strong>thông tin cá nhân</strong> trong mật khẩu."
   },
   "howtouse_best3": {
-    "ua": "Регулярно <strong>оновлюйте свої паролі</strong>.",
+    "uk": "Регулярно <strong>оновлюйте свої паролі</strong>.",
     "en": "Regularly <strong>update your passwords</strong>.",
     "es": "<strong>Actualiza tus contraseñas</strong> regularmente.",
     "fr": "<strong>Mettez à jour vos mots de passe</strong> régulièrement.",
@@ -2263,7 +2263,7 @@
     "vi": "Thường xuyên <strong>cập nhật mật khẩu</strong>."
   },
   "howtouse_best4": {
-    "ua": "Використовуйте <strong>менеджер паролів</strong> для зберігання паролів.",
+    "uk": "Використовуйте <strong>менеджер паролів</strong> для зберігання паролів.",
     "en": "Use a <strong>password manager</strong> to store your passwords.",
     "es": "Utiliza un <strong>gestor de contraseñas</strong> para almacenar tus contraseñas.",
     "fr": "Utilisez un <strong>gestionnaire de mots de passe</strong> pour stocker vos mots de passe.",
@@ -2277,7 +2277,7 @@
     "vi": "Dùng <strong>trình quản lý mật khẩu</strong> để lưu mật khẩu của bạn."
   },
   "security_standards_title": {
-    "ua": "Відповідність стандартам безпеки",
+    "uk": "Відповідність стандартам безпеки",
     "en": "Security Standards Compliance",
     "es": "Cumplimiento de estándares de seguridad",
     "fr": "Conformité aux normes de sécurité",
@@ -2291,7 +2291,7 @@
     "vi": "Tuân thủ các tiêu chuẩn bảo mật"
   },
   "security_standards_intro": {
-    "ua": "Наш генератор паролів відповідає найвищим міжнародним стандартам безпеки, забезпечуючи максимальний захист ваших облікових даних.",
+    "uk": "Наш генератор паролів відповідає найвищим міжнародним стандартам безпеки, забезпечуючи максимальний захист ваших облікових даних.",
     "en": "Our password generator complies with the highest international security standards, ensuring maximum protection for your credentials.",
     "es": "Nuestro generador de contraseñas cumple con los más altos estándares internacionales de seguridad, garantizando la máxima protección para sus credenciales.",
     "fr": "Notre générateur de mots de passe respecte les plus hauts standards internationaux de sécurité, garantissant une protection maximale de vos identifiants.",
@@ -2305,7 +2305,7 @@
     "vi": "Trình tạo mật khẩu của chúng tôi tuân thủ các tiêu chuẩn bảo mật quốc tế cao nhất, đảm bảo bảo vệ tối đa cho thông tin đăng nhập của bạn."
   },
   "nist_compliance_title": {
-    "ua": "Відповідність стандарту NIST",
+    "uk": "Відповідність стандарту NIST",
     "en": "NIST Compliance",
     "es": "Cumplimiento NIST",
     "fr": "Conformité NIST",
@@ -2319,7 +2319,7 @@
     "vi": "Tuân thủ NIST"
   },
   "nist_compliance_desc": {
-    "ua": "Наш генератор відповідає <strong>NIST Special Publication 800-63B</strong>, який є золотим стандартом для аутентифікації цифрових ідентифікаторів. Це означає, що наші паролі генеруються з використанням криптографічно безпечних алгоритмів та відповідають найвищим вимогам безпеки.",
+    "uk": "Наш генератор відповідає <strong>NIST Special Publication 800-63B</strong>, який є золотим стандартом для аутентифікації цифрових ідентифікаторів. Це означає, що наші паролі генеруються з використанням криптографічно безпечних алгоритмів та відповідають найвищим вимогам безпеки.",
     "en": "Our generator complies with <strong>NIST Special Publication 800-63B</strong>, which is the gold standard for digital identity authentication. This means our passwords are generated using cryptographically secure algorithms and meet the highest security requirements.",
     "es": "Nuestro generador cumple con la <strong>Publicación Especial NIST 800-63B</strong>, que es el estándar de oro para la autenticación de identidad digital. Esto significa que nuestras contraseñas se generan usando algoritmos criptográficamente seguros y cumplen con los más altos requisitos de seguridad.",
     "fr": "Notre générateur respecte la <strong>Publication Spéciale NIST 800-63B</strong>, qui est la référence en matière d'authentification d'identité numérique. Cela signifie que nos mots de passe sont générés à l'aide d'algorithmes cryptographiquement sécurisés et répondent aux exigences de sécurité les plus élevées.",
@@ -2333,7 +2333,7 @@
     "vi": "Trình tạo của chúng tôi tuân thủ <strong>NIST Special Publication 800-63B</strong>, tiêu chuẩn vàng cho xác thực danh tính kỹ thuật số. Điều này có nghĩa là mật khẩu được tạo bằng các thuật toán mật mã an toàn và đáp ứng các yêu cầu bảo mật cao nhất."
   },
   "pci_dss_compliance_title": {
-    "ua": "Відповідність стандарту PCI DSS",
+    "uk": "Відповідність стандарту PCI DSS",
     "en": "PCI DSS Compliance",
     "es": "Cumplimiento PCI DSS",
     "fr": "Conformité PCI DSS",
@@ -2347,7 +2347,7 @@
     "vi": "Tuân thủ PCI DSS"
   },
   "pci_dss_compliance_desc": {
-    "ua": "Наш сервіс відповідає <strong>Payment Card Industry Data Security Standard (PCI DSS)</strong>, що гарантує найвищий рівень безпеки для фінансових транзакцій та захисту конфіденційних даних. Цей стандарт використовується банками та фінансовими установами по всьому світу.",
+    "uk": "Наш сервіс відповідає <strong>Payment Card Industry Data Security Standard (PCI DSS)</strong>, що гарантує найвищий рівень безпеки для фінансових транзакцій та захисту конфіденційних даних. Цей стандарт використовується банками та фінансовими установами по всьому світу.",
     "en": "Our service complies with the <strong>Payment Card Industry Data Security Standard (PCI DSS)</strong>, ensuring the highest level of security for financial transactions and protection of sensitive data. This standard is used by banks and financial institutions worldwide.",
     "es": "Nuestro servicio cumple con el <strong>Estándar de Seguridad de Datos de la Industria de Tarjetas de Pago (PCI DSS)</strong>, garantizando el más alto nivel de seguridad para transacciones financieras y protección de datos sensibles. Este estándar es utilizado por bancos e instituciones financieras en todo el mundo.",
     "fr": "Notre service respecte la <strong>norme de sécurité des données de l'industrie des cartes de paiement (PCI DSS)</strong>, garantissant le plus haut niveau de sécurité pour les transactions financières et la protection des données sensibles. Cette norme est utilisée par les banques et institutions financières du monde entier.",
@@ -2361,7 +2361,7 @@
     "vi": "Dịch vụ của chúng tôi tuân thủ <strong>Tiêu chuẩn Bảo mật Dữ liệu Ngành Thẻ Thanh toán (PCI DSS)</strong>, đảm bảo mức bảo mật cao nhất cho các giao dịch tài chính và bảo vệ dữ liệu nhạy cảm. Tiêu chuẩn này được các ngân hàng và tổ chức tài chính trên toàn thế giới sử dụng."
   },
   "security_features_title": {
-    "ua": "Ключові особливості безпеки",
+    "uk": "Ключові особливості безпеки",
     "en": "Key Security Features",
     "es": "Características de seguridad clave",
     "fr": "Fonctionnalités de sécurité clés",
@@ -2375,7 +2375,7 @@
     "vi": "Các tính năng bảo mật chính"
   },
   "security_features_list": {
-    "ua": "<ul><li><strong>Криптографічно безпечні алгоритми</strong> для генерації паролів</li><li><strong>Відсутність зберігання</strong> - паролі не зберігаються на сервері</li><li><strong>HTTPS шифрування</strong> для захисту передачі даних</li><li><strong>Регулярні аудити безпеки</strong> та оновлення</li><li><strong>Відповідність GDPR</strong> та іншим стандартам приватності</li></ul>",
+    "uk": "<ul><li><strong>Криптографічно безпечні алгоритми</strong> для генерації паролів</li><li><strong>Відсутність зберігання</strong> - паролі не зберігаються на сервері</li><li><strong>HTTPS шифрування</strong> для захисту передачі даних</li><li><strong>Регулярні аудити безпеки</strong> та оновлення</li><li><strong>Відповідність GDPR</strong> та іншим стандартам приватності</li></ul>",
     "en": "<ul><li><strong>Cryptographically secure algorithms</strong> for password generation</li><li><strong>No storage</strong> - passwords are not stored on the server</li><li><strong>HTTPS encryption</strong> for data transmission protection</li><li><strong>Regular security audits</strong> and updates</li><li><strong>GDPR compliance</strong> and other privacy standards</li></ul>",
     "es": "<ul><li><strong>Algoritmos criptográficamente seguros</strong> para la generación de contraseñas</li><li><strong>Sin almacenamiento</strong> - las contraseñas no se almacenan en el servidor</li><li><strong>Cifrado HTTPS</strong> para la protección de la transmisión de datos</li><li><strong>Auditorías de seguridad regulares</strong> y actualizaciones</li><li><strong>Cumplimiento GDPR</strong> y otros estándares de privacidad</li></ul>",
     "fr": "<ul><li><strong>Algorithmes cryptographiquement sécurisés</strong> pour la génération de mots de passe</li><li><strong>Aucun stockage</strong> - les mots de passe ne sont pas stockés sur le serveur</li><li><strong>Chiffrement HTTPS</strong> pour la protection de la transmission des données</li><li><strong>Audits de sécurité réguliers</strong> et mises à jour</li><li><strong>Conformité GDPR</strong> et autres normes de confidentialité</li></ul>",
@@ -2389,7 +2389,7 @@
     "vi": "<ul><li><strong>Thuật toán mật mã an toàn</strong> để tạo mật khẩu</li><li><strong>Không lưu trữ</strong> - mật khẩu không được lưu trên máy chủ</li><li><strong>Mã hóa HTTPS</strong> để bảo vệ việc truyền dữ liệu</li><li><strong>Kiểm tra bảo mật thường xuyên</strong> và cập nhật</li><li>Tuân thủ <strong>GDPR</strong> và các tiêu chuẩn quyền riêng tư khác</li></ul>"
   },
   "password_standards_title": {
-    "ua": "Відповідність стандарту",
+    "uk": "Відповідність стандарту",
     "en": "Standard Compliance",
     "es": "Cumplimiento de estándares",
     "fr": "Conformité aux normes",
@@ -2403,7 +2403,7 @@
     "vi": "Tuân thủ tiêu chuẩn"
   },
   "standard_nist": {
-    "ua": "NIST 800-63B",
+    "uk": "NIST 800-63B",
     "en": "NIST 800-63B",
     "es": "NIST 800-63B",
     "fr": "NIST 800-63B",
@@ -2417,7 +2417,7 @@
     "vi": "NIST 800-63B"
   },
   "standard_pci": {
-    "ua": "PCI DSS",
+    "uk": "PCI DSS",
     "en": "PCI DSS",
     "es": "PCI DSS",
     "fr": "PCI DSS",
@@ -2431,7 +2431,7 @@
     "vi": "PCI DSS"
   },
   "standard_nist_desc": {
-    "ua": "Мінімум 8 символів, 1 велика + 1 мала літера + 1 цифра + 1 символ",
+    "uk": "Мінімум 8 символів, 1 велика + 1 мала літера + 1 цифра + 1 символ",
     "en": "Minimum 8 characters, 1 uppercase + 1 lowercase + 1 digit + 1 symbol",
     "es": "Mínimo 8 caracteres, 1 mayúscula + 1 minúscula + 1 dígito + 1 símbolo",
     "fr": "Minimum 8 caractères, 1 majuscule + 1 minuscule + 1 chiffre + 1 symbole",
@@ -2445,7 +2445,7 @@
     "vi": "Tối thiểu 8 ký tự, 1 chữ hoa + 1 chữ thường + 1 chữ số + 1 ký hiệu"
   },
   "standard_pci_desc": {
-    "ua": "Мінімум 12 символів, 1 велика + 1 мала літера + 1 цифра + 1 символ",
+    "uk": "Мінімум 12 символів, 1 велика + 1 мала літера + 1 цифра + 1 символ",
     "en": "Minimum 12 characters, 1 uppercase + 1 lowercase + 1 digit + 1 symbol",
     "es": "Mínimo 12 caracteres, 1 mayúscula + 1 minúscula + 1 dígito + 1 símbolo",
     "fr": "Minimum 12 caractères, 1 majuscule + 1 minuscule + 1 chiffre + 1 symbole",
@@ -2459,7 +2459,7 @@
     "vi": "Tối thiểu 12 ký tự, 1 chữ hoa + 1 chữ thường + 1 chữ số + 1 ký hiệu"
   },
   "standard_custom": {
-    "ua": "Кастомний",
+    "uk": "Кастомний",
     "en": "Custom",
     "es": "Personalizado",
     "fr": "Personnalisé",
@@ -2473,7 +2473,7 @@
     "vi": "Tùy chỉnh"
   },
   "standard_custom_desc": {
-    "ua": "Мінімум 4 символи, власні налаштування символів",
+    "uk": "Мінімум 4 символи, власні налаштування символів",
     "en": "Minimum 4 characters, custom character settings",
     "es": "Mínimo 4 caracteres, configuración personalizada de caracteres",
     "fr": "Minimum 4 caractères, paramètres personnalisés de caractères",
@@ -2487,7 +2487,7 @@
     "vi": "Tối thiểu 4 ký tự, cài đặt ký tự tùy chỉnh"
   },
   "warning_no_characters": {
-    "ua": "Попередження: Не вибрано жодного набору символів. Виберіть хоча б один набір для генерації пароля.",
+    "uk": "Попередження: Не вибрано жодного набору символів. Виберіть хоча б один набір для генерації пароля.",
     "en": "Warning: No character set selected. Please select at least one character set to generate a password.",
     "es": "Advertencia: No se ha seleccionado ningún conjunto de caracteres. Seleccione al menos un conjunto de caracteres para generar una contraseña.",
     "fr": "Avertissement: Aucun ensemble de caractères sélectionné. Veuillez sélectionner au moins un ensemble de caractères pour générer un mot de passe.",
@@ -2501,7 +2501,7 @@
     "vi": "Cảnh báo: Chưa chọn bộ ký tự nào. Vui lòng chọn ít nhất một bộ ký tự để tạo mật khẩu."
   },
   "warning_wordlist_failed": {
-    "ua": "Не вдалося завантажити список слів. Перевірте з'єднання та спробуйте ще раз.",
+    "uk": "Не вдалося завантажити список слів. Перевірте з'єднання та спробуйте ще раз.",
     "en": "Could not load the word list. Check your connection and try again.",
     "es": "No se pudo cargar la lista de palabras. Comprueba tu conexión e inténtalo de nuevo.",
     "fr": "Impossible de charger la liste de mots. Vérifiez votre connexion et réessayez.",
@@ -2515,7 +2515,7 @@
     "vi": "Không thể tải danh sách từ. Vui lòng kiểm tra kết nối và thử lại."
   },
   "warning_last_checkbox": {
-    "ua": "Попередження: Не можна зняти останню галочку. Залиште хоча б один набір символів для генерації пароля.",
+    "uk": "Попередження: Не можна зняти останню галочку. Залиште хоча б один набір символів для генерації пароля.",
     "en": "Warning: Cannot uncheck the last checkbox. Please keep at least one character set for password generation.",
     "es": "Advertencia: No se puede desmarcar la última casilla. Mantenga al menos un conjunto de caracteres para la generación de contraseñas.",
     "fr": "Avertissement: Impossible de décocher la dernière case. Veuillez garder au moins un ensemble de caractères pour la génération de mots de passe.",
@@ -2529,7 +2529,7 @@
     "vi": "Cảnh báo: Không thể bỏ chọn ô cuối cùng. Vui lòng giữ lại ít nhất một bộ ký tự để tạo mật khẩu."
   },
   "guide_links_title": {
-    "ua": "Гайди з безпеки паролів",
+    "uk": "Гайди з безпеки паролів",
     "en": "Password Security Guides",
     "es": "Guías de seguridad de contraseñas",
     "fr": "Guides de sécurité des mots de passe",
@@ -2543,7 +2543,7 @@
     "vi": "Hướng dẫn bảo mật mật khẩu"
   },
   "guide_links_subtitle": {
-    "ua": "Експертні статті про NIST, PCI DSS, менеджери паролів, 2FA та відновлення після витоків даних.",
+    "uk": "Експертні статті про NIST, PCI DSS, менеджери паролів, 2FA та відновлення після витоків даних.",
     "en": "Expert articles on NIST, PCI DSS, password managers, 2FA, and breach recovery best practices.",
     "es": "Artículos expertos sobre NIST, PCI DSS, gestores de contraseñas, 2FA y recuperación de brechas.",
     "fr": "Articles experts sur NIST, PCI DSS, gestionnaires de mots de passe, 2FA et récupération de violations.",
@@ -2557,7 +2557,7 @@
     "vi": "Bài viết chuyên sâu về NIST, PCI DSS, trình quản lý mật khẩu, 2FA và các thực hành tốt nhất để khôi phục sau rò rỉ."
   },
   "guide_link_1_title": {
-    "ua": "Як створити надійний пароль",
+    "uk": "Як створити надійний пароль",
     "en": "How to Create a Strong Password",
     "es": "Cómo crear una contraseña segura",
     "fr": "Comment créer un mot de passe fort",
@@ -2571,7 +2571,7 @@
     "vi": "Cách tạo một mật khẩu mạnh"
   },
   "guide_link_1_desc": {
-    "ua": "Ентропія, NIST 800-63B, парольні фрази та MFA: повний гід.",
+    "uk": "Ентропія, NIST 800-63B, парольні фрази та MFA: повний гід.",
     "en": "Entropy, NIST 800-63B, passphrases, and MFA: the complete guide.",
     "es": "Entropía, NIST 800-63B, frases de contraseña y MFA: guía completa.",
     "fr": "Entropie, NIST 800-63B, phrases de passe et MFA : guide complet.",
@@ -2585,7 +2585,7 @@
     "vi": "Entropy, NIST 800-63B, passphrase và MFA: hướng dẫn đầy đủ."
   },
   "guide_link_2_title": {
-    "ua": "Що робити після витоку паролів",
+    "uk": "Що робити після витоку паролів",
     "en": "What to Do After a Password Breach",
     "es": "Qué hacer tras una brecha de contraseñas",
     "fr": "Que faire après une violation de mot de passe",
@@ -2599,7 +2599,7 @@
     "vi": "Việc cần làm sau khi mật khẩu bị rò rỉ"
   },
   "guide_link_2_desc": {
-    "ua": "Перевірка через Have I Been Pwned, відновлення акаунтів, захист фінансів.",
+    "uk": "Перевірка через Have I Been Pwned, відновлення акаунтів, захист фінансів.",
     "en": "Check via Have I Been Pwned, account recovery, financial protection.",
     "es": "Verificación vía Have I Been Pwned, recuperación de cuentas, protección financiera.",
     "fr": "Vérification via Have I Been Pwned, récupération de comptes, protection financière.",
@@ -2613,7 +2613,7 @@
     "vi": "Kiểm tra qua Have I Been Pwned, khôi phục tài khoản, bảo vệ tài chính."
   },
   "guide_link_3_title": {
-    "ua": "Основи двофакторної аутентифікації",
+    "uk": "Основи двофакторної аутентифікації",
     "en": "Two-Factor Authentication Basics",
     "es": "Fundamentos de autenticación de dos factores",
     "fr": "Bases de l'authentification à deux facteurs",
@@ -2627,7 +2627,7 @@
     "vi": "Cơ bản về xác thực hai yếu tố"
   },
   "guide_link_3_desc": {
-    "ua": "TOTP, FIDO2/WebAuthn, апаратні ключі та ризики SMS-верифікації.",
+    "uk": "TOTP, FIDO2/WebAuthn, апаратні ключі та ризики SMS-верифікації.",
     "en": "TOTP, FIDO2/WebAuthn, hardware keys, and SMS verification risks.",
     "es": "TOTP, FIDO2/WebAuthn, llaves de hardware y riesgos de verificación SMS.",
     "fr": "TOTP, FIDO2/WebAuthn, clés matérielles et risques de vérification SMS.",
@@ -2641,7 +2641,7 @@
     "vi": "TOTP, FIDO2/WebAuthn, khóa phần cứng và rủi ro xác minh qua SMS."
   },
   "guide_link_4_title": {
-    "ua": "Правила NIST 800-63B для паролів",
+    "uk": "Правила NIST 800-63B для паролів",
     "en": "NIST 800-63B Password Rules",
     "es": "Reglas de contraseñas NIST 800-63B",
     "fr": "Règles NIST 800-63B pour les mots de passe",
@@ -2655,7 +2655,7 @@
     "vi": "Quy tắc mật khẩu NIST 800-63B"
   },
   "guide_link_4_desc": {
-    "ua": "Ключові зміни стандарту: мінімальна довжина, заборонені паролі, хешування.",
+    "uk": "Ключові зміни стандарту: мінімальна довжина, заборонені паролі, хешування.",
     "en": "Key standard changes: minimum length, banned passwords, hashing requirements.",
     "es": "Cambios clave del estándar: longitud mínima, contraseñas prohibidas, requisitos de hash.",
     "fr": "Changements clés : longueur minimale, mots de passe interdits, exigences de hachage.",
@@ -2669,7 +2669,7 @@
     "vi": "Những thay đổi chính trong tiêu chuẩn: độ dài tối thiểu, mật khẩu bị cấm, yêu cầu băm."
   },
   "guide_link_5_title": {
-    "ua": "Менеджер паролів vs ручне зберігання",
+    "uk": "Менеджер паролів vs ручне зберігання",
     "en": "Password Manager vs Manual Storage",
     "es": "Gestor de contraseñas vs almacenamiento manual",
     "fr": "Gestionnaire de mots de passe vs stockage manuel",
@@ -2683,7 +2683,7 @@
     "vi": "Trình quản lý mật khẩu so với lưu trữ thủ công"
   },
   "guide_link_5_desc": {
-    "ua": "Порівняння 1Password, Bitwarden, KeePass, Dashlane, NordPass та Proton Pass.",
+    "uk": "Порівняння 1Password, Bitwarden, KeePass, Dashlane, NordPass та Proton Pass.",
     "en": "Comparing 1Password, Bitwarden, KeePass, Dashlane, NordPass, and Proton Pass.",
     "es": "Comparación de 1Password, Bitwarden, KeePass, Dashlane, NordPass y Proton Pass.",
     "fr": "Comparaison de 1Password, Bitwarden, KeePass, Dashlane, NordPass et Proton Pass.",
@@ -2697,7 +2697,7 @@
     "vi": "So sánh 1Password, Bitwarden, KeePass, Dashlane, NordPass và Proton Pass."
   },
   "guide_link_6_title": {
-    "ua": "Типові помилки при створенні паролів",
+    "uk": "Типові помилки при створенні паролів",
     "en": "Common Password Mistakes",
     "es": "Errores comunes con contraseñas",
     "fr": "Erreurs courantes de mot de passe",
@@ -2711,7 +2711,7 @@
     "vi": "Các lỗi thường gặp về mật khẩu"
   },
   "guide_link_6_desc": {
-    "ua": "Короткі паролі, повторне використання, шаблони та відсутність MFA.",
+    "uk": "Короткі паролі, повторне використання, шаблони та відсутність MFA.",
     "en": "Short passwords, reuse, predictable patterns, and missing MFA.",
     "es": "Contraseñas cortas, reutilización, patrones predecibles y falta de MFA.",
     "fr": "Mots de passe courts, réutilisation, modèles prévisibles et absence de MFA.",
@@ -2725,7 +2725,7 @@
     "vi": "Mật khẩu ngắn, dùng lại, mẫu dễ đoán và thiếu MFA."
   },
   "guide_links_view_all": {
-    "ua": "Переглянути всі гайди",
+    "uk": "Переглянути всі гайди",
     "en": "View All Guides",
     "es": "Ver todas las guías",
     "fr": "Voir tous les guides",
@@ -2739,7 +2739,7 @@
     "vi": "Xem tất cả hướng dẫn"
   },
   "faq_storage_question": {
-    "ua": "Чи зберігає Generate Password To Me генеровані паролі?",
+    "uk": "Чи зберігає Generate Password To Me генеровані паролі?",
     "en": "Does Generate Password To Me store generated passwords?",
     "es": "¿Generate Password To Me almacena contraseñas generadas?",
     "fr": "Generate Password To Me stocke-t-il les mots de passe générés ?",
@@ -2753,7 +2753,7 @@
     "vi": "Generate Password To Me có lưu trữ mật khẩu được tạo không?"
   },
   "faq_storage_answer": {
-    "ua": "Ні. Генерування паролів працює у вашому браузері, і генеровані паролі не зберігаються на наших серверах. Інструмент розроблений з орієнтацією на локальну генерацію та безпеку вашої приватності.",
+    "uk": "Ні. Генерування паролів працює у вашому браузері, і генеровані паролі не зберігаються на наших серверах. Інструмент розроблений з орієнтацією на локальну генерацію та безпеку вашої приватності.",
     "en": "No. Password generation runs in your browser, and generated passwords are not stored on our servers. The tool is designed around client-side generation and privacy-first use.",
     "es": "No. La generación de contraseñas se ejecuta en tu navegador y las contraseñas generadas no se almacenan en nuestros servidores. La herramienta está diseñada para generación en el lado del cliente y uso centrado en la privacidad.",
     "fr": "Non. La génération de mots de passe s'exécute dans votre navigateur et les mots de passe générés ne sont pas stockés sur nos serveurs. L'outil est conçu pour la génération côté client et l'utilisation centrée sur la confidentialité.",
@@ -2767,7 +2767,7 @@
     "vi": "Không. Việc tạo mật khẩu chạy trong trình duyệt của bạn, và mật khẩu được tạo không được lưu trên máy chủ của chúng tôi. Công cụ được thiết kế xoay quanh việc tạo phía máy khách và ưu tiên quyền riêng tư."
   },
   "faq_sources_question": {
-    "ua": "Які джерела безпеки керують рекомендаціями?",
+    "uk": "Які джерела безпеки керують рекомендаціями?",
     "en": "Which security sources guide the recommendations?",
     "es": "¿Qué fuentes de seguridad guían las recomendaciones?",
     "fr": "Quelles sources de sécurité guident les recommandations?",
@@ -2781,7 +2781,7 @@
     "vi": "Những nguồn bảo mật nào định hướng các khuyến nghị?"
   },
   "faq_sources_answer": {
-    "ua": "Рекомендації перевіряються за стандартом NIST SP 800-63B для паролів, вимогами PCI DSS v4.0 для паролів та практиками k-анонімності Have I Been Pwned для перевірки витоків.",
+    "uk": "Рекомендації перевіряються за стандартом NIST SP 800-63B для паролів, вимогами PCI DSS v4.0 для паролів та практиками k-анонімності Have I Been Pwned для перевірки витоків.",
     "en": "The guidance is reviewed against NIST SP 800-63B password recommendations, PCI DSS v4.0 password requirements, and Have I Been Pwned k-anonymity breach-checking practices where breach checks are used.",
     "es": "Las recomendaciones se revisan según las recomendaciones de contraseña NIST SP 800-63B, los requisitos de contraseña PCI DSS v4.0 y las prácticas de k-anonimato de Have I Been Pwned.",
     "fr": "Les recommandations sont examinées par rapport aux recommandations de mot de passe NIST SP 800-63B, aux exigences de mot de passe PCI DSS v4.0 et aux pratiques de k-anonymat Have I Been Pwned.",
@@ -2795,7 +2795,7 @@
     "vi": "Các hướng dẫn được rà soát theo các khuyến nghị mật khẩu của NIST SP 800-63B, các yêu cầu mật khẩu của PCI DSS v4.0 và các thực hành kiểm tra rò rỉ bằng k-anonymity của Have I Been Pwned khi sử dụng tính năng kiểm tra rò rỉ."
   },
   "faq_review_question": {
-    "ua": "Коли цей FAQ був останній раз перевірений?",
+    "uk": "Коли цей FAQ був останній раз перевірений?",
     "en": "When was this FAQ reviewed?",
     "es": "¿Cuándo se revisó este FAQ?",
     "fr": "Quand cet FAQ a-t-il été révisé?",
@@ -2809,7 +2809,7 @@
     "vi": "Câu hỏi thường gặp này được rà soát khi nào?"
   },
   "faq_review_answer": {
-    "ua": "Цей FAQ був перевірений у квітні 2026. Ми оновлюємо рекомендації з безпеки, коли змінюються основні стандарти паролів, API браузерів або практики перевірки витоків.",
+    "uk": "Цей FAQ був перевірений у квітні 2026. Ми оновлюємо рекомендації з безпеки, коли змінюються основні стандарти паролів, API браузерів або практики перевірки витоків.",
     "en": "This FAQ was reviewed in April 2026. We update security guidance when major password standards, browser APIs, or breach-checking practices change.",
     "es": "Este FAQ fue revisado en abril de 2026. Actualizamos la orientación de seguridad cuando cambian los estándares de contraseña importantes, las API del navegador o las prácticas de verificación de filtraciones.",
     "fr": "Cette FAQ a été révisée en avril 2026. Nous mettons à jour les recommandations de sécurité lorsque les standards de mot de passe, les API du navigateur ou les pratiques de vérification des fuites changent.",
@@ -2823,7 +2823,7 @@
     "vi": "Câu hỏi thường gặp này được rà soát vào tháng 4 năm 2026. Chúng tôi cập nhật hướng dẫn bảo mật khi các tiêu chuẩn mật khẩu lớn, API trình duyệt hoặc thực hành kiểm tra rò rỉ có thay đổi."
   },
   "faq_trustworthy_question": {
-    "ua": "Як ви забезпечуєте надійність FAQ?",
+    "uk": "Як ви забезпечуєте надійність FAQ?",
     "en": "How do you keep the FAQ trustworthy?",
     "es": "¿Cómo mantienes el FAQ confiable?",
     "fr": "Comment maintenez-vous la FAQ fiable?",
@@ -2837,7 +2837,7 @@
     "vi": "Bằng cách nào chúng tôi giữ cho FAQ luôn đáng tin cậy?"
   },
   "faq_trustworthy_answer": {
-    "ua": "Ми тримаємо відповіді короткими, розділяємо загальну освіту з безпеки від гарантій, посилаємося на первинні джерела та перевіряємо FAQ, коли змінюються основні стандарти паролів, API браузерів або практики перевірки витоків.",
+    "uk": "Ми тримаємо відповіді короткими, розділяємо загальну освіту з безпеки від гарантій, посилаємося на первинні джерела та перевіряємо FAQ, коли змінюються основні стандарти паролів, API браузерів або практики перевірки витоків.",
     "en": "We keep answers short, separate general security education from guarantees, cite primary sources, and review the FAQ when major password standards, browser APIs, or breach-checking practices change.",
     "es": "Mantenemos las respuestas cortas, separamos la educación general de seguridad de las garantías, citamos fuentes primarias y revisamos el FAQ cuando cambian los estándares principales.",
     "fr": "Nous gardons les réponses courtes, séparons l'éducation générale à la sécurité des garanties, citons des sources primaires et examinons la FAQ.",
@@ -2851,7 +2851,7 @@
     "vi": "Chúng tôi giữ câu trả lời ngắn gọn, tách biệt giáo dục an ninh chung khỏi các đảm bảo, dẫn nguồn chính và rà soát FAQ khi các tiêu chuẩn mật khẩu lớn, API trình duyệt hoặc thực hành kiểm tra rò rỉ có thay đổi."
   },
   "faq_accordion_title": {
-    "ua": "FAQ: безпека, приватність та довіра",
+    "uk": "FAQ: безпека, приватність та довіра",
     "en": "FAQ: security, privacy, and trust",
     "es": "FAQ: seguridad, privacidad y confianza",
     "fr": "FAQ: sécurité, confidentialité et confiance",
@@ -2865,7 +2865,7 @@
     "vi": "Câu hỏi thường gặp: bảo mật, quyền riêng tư và sự tin tưởng"
   },
   "a11y_nav_menu": {
-    "ua": "Відкрити меню навігації",
+    "uk": "Відкрити меню навігації",
     "en": "Open navigation menu",
     "es": "Abrir el menú de navegación",
     "fr": "Ouvrir le menu de navigation",
@@ -2879,7 +2879,7 @@
     "vi": "Mở menu điều hướng"
   },
   "a11y_go_home": {
-    "ua": "Перейти на головну сторінку",
+    "uk": "Перейти на головну сторінку",
     "en": "Go to homepage",
     "es": "Ir a la página de inicio",
     "fr": "Aller à la page d'accueil",
@@ -2893,7 +2893,7 @@
     "vi": "Đi đến trang chủ"
   },
   "a11y_language": {
-    "ua": "Мова",
+    "uk": "Мова",
     "en": "Language",
     "es": "Idioma",
     "fr": "Langue",
@@ -2907,7 +2907,7 @@
     "vi": "Ngôn ngữ"
   },
   "a11y_theme_dark": {
-    "ua": "Увімкнути темну тему",
+    "uk": "Увімкнути темну тему",
     "en": "Switch to dark theme",
     "es": "Activar el tema oscuro",
     "fr": "Activer le thème sombre",
@@ -2921,7 +2921,7 @@
     "vi": "Bật giao diện tối"
   },
   "a11y_theme_light": {
-    "ua": "Увімкнути світлу тему",
+    "uk": "Увімкнути світлу тему",
     "en": "Switch to light theme",
     "es": "Activar el tema claro",
     "fr": "Activer le thème clair",
@@ -2935,7 +2935,7 @@
     "vi": "Bật giao diện sáng"
   },
   "a11y_password_generated": {
-    "ua": "Згенерований пароль",
+    "uk": "Згенерований пароль",
     "en": "Generated password",
     "es": "Contraseña generada",
     "fr": "Mot de passe généré",
@@ -2949,7 +2949,7 @@
     "vi": "Mật khẩu đã tạo"
   },
   "a11y_regenerate_password": {
-    "ua": "Згенерувати пароль заново",
+    "uk": "Згенерувати пароль заново",
     "en": "Regenerate password",
     "es": "Generar otra contraseña",
     "fr": "Générer un nouveau mot de passe",
@@ -2963,7 +2963,7 @@
     "vi": "Tạo lại mật khẩu"
   },
   "a11y_share_password": {
-    "ua": "Поділитися паролем",
+    "uk": "Поділитися паролем",
     "en": "Share password",
     "es": "Compartir contraseña",
     "fr": "Partager le mot de passe",
@@ -2977,7 +2977,7 @@
     "vi": "Chia sẻ mật khẩu"
   },
   "a11y_more_actions": {
-    "ua": "Більше дій",
+    "uk": "Більше дій",
     "en": "More actions",
     "es": "Más acciones",
     "fr": "Plus d'actions",
@@ -2991,7 +2991,7 @@
     "vi": "Thêm thao tác"
   },
   "a11y_breadcrumb": {
-    "ua": "Навігаційний ланцюжок",
+    "uk": "Навігаційний ланцюжок",
     "en": "Breadcrumb",
     "es": "Ruta de navegación",
     "fr": "Fil d'Ariane",
@@ -3005,7 +3005,7 @@
     "vi": "Đường dẫn điều hướng"
   },
   "a11y_footer_home": {
-    "ua": "GeneratePasswordToMe: головна сторінка",
+    "uk": "GeneratePasswordToMe: головна сторінка",
     "en": "GeneratePasswordToMe: homepage",
     "es": "GeneratePasswordToMe: página de inicio",
     "fr": "GeneratePasswordToMe : accueil",
@@ -3019,7 +3019,7 @@
     "vi": "GeneratePasswordToMe: trang chủ"
   },
   "a11y_decrease_length": {
-    "ua": "Зменшити довжину пароля",
+    "uk": "Зменшити довжину пароля",
     "en": "Decrease password length",
     "es": "Reducir la longitud de la contraseña",
     "fr": "Réduire la longueur du mot de passe",
@@ -3033,7 +3033,7 @@
     "vi": "Giảm độ dài mật khẩu"
   },
   "a11y_increase_length": {
-    "ua": "Збільшити довжину пароля",
+    "uk": "Збільшити довжину пароля",
     "en": "Increase password length",
     "es": "Aumentar la longitud de la contraseña",
     "fr": "Augmenter la longueur du mot de passe",
@@ -3047,7 +3047,7 @@
     "vi": "Tăng độ dài mật khẩu"
   },
   "a11y_length_slider": {
-    "ua": "Довжина пароля",
+    "uk": "Довжина пароля",
     "en": "Password length",
     "es": "Longitud de la contraseña",
     "fr": "Longueur du mot de passe",
@@ -3061,7 +3061,7 @@
     "vi": "Độ dài mật khẩu"
   },
   "a11y_length_preset": {
-    "ua": "Установити довжину пароля {{length}}",
+    "uk": "Установити довжину пароля {{length}}",
     "en": "Set password length to {{length}}",
     "es": "Establecer la longitud de la contraseña en {{length}}",
     "fr": "Définir la longueur du mot de passe à {{length}}",
@@ -3075,7 +3075,7 @@
     "vi": "Đặt độ dài mật khẩu thành {{length}}"
   },
   "a11y_separator": {
-    "ua": "Розділювач {{separator}}",
+    "uk": "Розділювач {{separator}}",
     "en": "Separator {{separator}}",
     "es": "Separador {{separator}}",
     "fr": "Séparateur {{separator}}",
@@ -3089,7 +3089,7 @@
     "vi": "Ký tự phân cách {{separator}}"
   },
   "a11y_comparison_table": {
-    "ua": "Порівняння менеджерів паролів",
+    "uk": "Порівняння менеджерів паролів",
     "en": "Password manager comparison",
     "es": "Comparación de gestores de contraseñas",
     "fr": "Comparaison des gestionnaires de mots de passe",
@@ -3103,7 +3103,7 @@
     "vi": "So sánh trình quản lý mật khẩu"
   },
   "a11y_space": {
-    "ua": "пробіл",
+    "uk": "пробіл",
     "en": "space",
     "es": "espacio",
     "fr": "espace",
@@ -3117,7 +3117,7 @@
     "vi": "dấu cách"
   },
   "bookmark_title": {
-    "ua": "Додайте цей інструмент у закладки",
+    "uk": "Додайте цей інструмент у закладки",
     "en": "Bookmark this tool",
     "es": "Guarda esta herramienta en marcadores",
     "fr": "Ajoutez cet outil à vos favoris",
@@ -3131,7 +3131,7 @@
     "vi": "Lưu công cụ này vào dấu trang"
   },
   "bookmark_description": {
-    "ua": "Улюблений генератор паролів за один клік. Додайте GeneratePasswordToMe у закладки, щоб мати швидкий доступ щоразу, коли потрібен новий надійний пароль.",
+    "uk": "Улюблений генератор паролів за один клік. Додайте GeneratePasswordToMe у закладки, щоб мати швидкий доступ щоразу, коли потрібен новий надійний пароль.",
     "en": "Your favorite password generator is just one click away. Add GeneratePasswordToMe to your bookmarks and access it whenever you need a new secure password.",
     "es": "Tu generador de contraseñas favorito está a un clic. Añade GeneratePasswordToMe a tus marcadores y accede cuando necesites una nueva contraseña segura.",
     "fr": "Votre générateur de mots de passe préféré est à un clic. Ajoutez GeneratePasswordToMe à vos favoris pour y accéder dès que vous avez besoin d'un nouveau mot de passe sécurisé.",
@@ -3145,7 +3145,7 @@
     "vi": "Trình tạo mật khẩu yêu thích của bạn chỉ cách một cú nhấp. Thêm GeneratePasswordToMe vào dấu trang để truy cập bất cứ khi nào bạn cần mật khẩu mới an toàn."
   },
   "bookmark_cta": {
-    "ua": "Як додати в закладки",
+    "uk": "Як додати в закладки",
     "en": "How to bookmark",
     "es": "Cómo añadir a marcadores",
     "fr": "Comment ajouter aux favoris",
@@ -3159,7 +3159,7 @@
     "vi": "Cách thêm dấu trang"
   },
   "bookmark_dismiss": {
-    "ua": "Приховати",
+    "uk": "Приховати",
     "en": "Dismiss",
     "es": "Ocultar",
     "fr": "Masquer",
@@ -3173,7 +3173,7 @@
     "vi": "Ẩn"
   },
   "bookmark_modal_title": {
-    "ua": "Збережіть цей інструмент на потім",
+    "uk": "Збережіть цей інструмент на потім",
     "en": "Save this tool for later",
     "es": "Guarda esta herramienta para más tarde",
     "fr": "Gardez cet outil pour plus tard",
@@ -3187,7 +3187,7 @@
     "vi": "Lưu công cụ này để dùng sau"
   },
   "bookmark_modal_description": {
-    "ua": "Виберіть свій пристрій і виконайте кілька простих кроків, щоб додати цю сторінку в закладки.",
+    "uk": "Виберіть свій пристрій і виконайте кілька простих кроків, щоб додати цю сторінку в закладки.",
     "en": "Choose your device and follow the simple steps to add this page to your bookmarks.",
     "es": "Elige tu dispositivo y sigue unos pasos sencillos para añadir esta página a tus marcadores.",
     "fr": "Choisissez votre appareil et suivez quelques étapes simples pour ajouter cette page à vos favoris.",
@@ -3201,7 +3201,7 @@
     "vi": "Chọn thiết bị của bạn và làm theo vài bước đơn giản để thêm trang này vào dấu trang."
   },
   "bookmark_close": {
-    "ua": "Закрити",
+    "uk": "Закрити",
     "en": "Close",
     "es": "Cerrar",
     "fr": "Fermer",
@@ -3215,7 +3215,7 @@
     "vi": "Đóng"
   },
   "bookmark_platform_select": {
-    "ua": "Ваш пристрій",
+    "uk": "Ваш пристрій",
     "en": "Your device",
     "es": "Tu dispositivo",
     "fr": "Votre appareil",
@@ -3229,7 +3229,7 @@
     "vi": "Thiết bị của bạn"
   },
   "bookmark_platform_desktop": {
-    "ua": "Комп'ютер",
+    "uk": "Комп'ютер",
     "en": "Desktop",
     "es": "Ordenador",
     "fr": "Ordinateur",
@@ -3243,7 +3243,7 @@
     "vi": "Máy tính"
   },
   "bookmark_platform_tablet": {
-    "ua": "Планшет",
+    "uk": "Планшет",
     "en": "Tablet",
     "es": "Tableta",
     "fr": "Tablette",
@@ -3257,7 +3257,7 @@
     "vi": "Máy tính bảng"
   },
   "bookmark_platform_mobile": {
-    "ua": "Смартфон",
+    "uk": "Смартфон",
     "en": "Mobile",
     "es": "Móvil",
     "fr": "Smartphone",
@@ -3271,7 +3271,7 @@
     "vi": "Điện thoại"
   },
   "bookmark_platform_other": {
-    "ua": "Інше",
+    "uk": "Інше",
     "en": "Other",
     "es": "Otro",
     "fr": "Autre",
@@ -3285,7 +3285,7 @@
     "vi": "Khác"
   },
   "bookmark_manual_instructions": {
-    "ua": "Не ваш пристрій? Виберіть вручну:",
+    "uk": "Не ваш пристрій? Виберіть вручну:",
     "en": "Not your device? Choose it yourself:",
     "es": "¿No es tu dispositivo? Elígelo tú mismo:",
     "fr": "Ce n'est pas votre appareil ? Choisissez-le vous-même :",
@@ -3299,7 +3299,7 @@
     "vi": "Không phải thiết bị của bạn? Hãy tự chọn:"
   },
   "bookmark_os_label": {
-    "ua": "Система",
+    "uk": "Система",
     "en": "System",
     "es": "Sistema",
     "fr": "Système",
@@ -3313,7 +3313,7 @@
     "vi": "Hệ thống"
   },
   "bookmark_browser_label": {
-    "ua": "Браузер",
+    "uk": "Браузер",
     "en": "Browser",
     "es": "Navegador",
     "fr": "Navigateur",
@@ -3327,7 +3327,7 @@
     "vi": "Trình duyệt"
   },
   "bookmark_detected": {
-    "ua": "Визначено: {{device}} · {{os}} · {{browser}}",
+    "uk": "Визначено: {{device}} · {{os}} · {{browser}}",
     "en": "Detected: {{device}} · {{os}} · {{browser}}",
     "es": "Detectado: {{device}} · {{os}} · {{browser}}",
     "fr": "Détecté : {{device}} · {{os}} · {{browser}}",
@@ -3341,7 +3341,7 @@
     "vi": "Đã nhận diện: {{device}} · {{os}} · {{browser}}"
   },
   "bookmark_marked_done": {
-    "ua": "Уже в закладках",
+    "uk": "Уже в закладках",
     "en": "I've saved it",
     "es": "Ya lo he guardado",
     "fr": "Je l'ai enregistré",
@@ -3355,7 +3355,7 @@
     "vi": "Tôi đã lưu"
   },
   "bookmark_step_1": {
-    "ua": "Відкрийте меню браузера.",
+    "uk": "Відкрийте меню браузера.",
     "en": "Open the browser menu.",
     "es": "Abre el menú del navegador.",
     "fr": "Ouvrez le menu du navigateur.",
@@ -3369,7 +3369,7 @@
     "vi": "Mở menu của trình duyệt."
   },
   "bookmark_step_2": {
-    "ua": "Виберіть додавання цієї сторінки до закладок.",
+    "uk": "Виберіть додавання цієї сторінки до закладок.",
     "en": "Choose the option to add this page to bookmarks.",
     "es": "Elige la opción para añadir esta página a marcadores.",
     "fr": "Choisissez l'option pour ajouter cette page aux favoris.",
@@ -3383,7 +3383,7 @@
     "vi": "Chọn tùy chọn thêm trang này vào dấu trang."
   },
   "bookmark_step_3": {
-    "ua": "Підтвердьте назву та збережіть.",
+    "uk": "Підтвердьте назву та збережіть.",
     "en": "Confirm the name and save.",
     "es": "Confirma el nombre y guarda.",
     "fr": "Confirmez le nom et enregistrez.",
@@ -3397,7 +3397,7 @@
     "vi": "Xác nhận tên và lưu."
   },
   "bookmark_step_press_shortcut": {
-    "ua": "Натисніть {{shortcut}}.",
+    "uk": "Натисніть {{shortcut}}.",
     "en": "Press {{shortcut}}.",
     "es": "Pulsa {{shortcut}}.",
     "fr": "Appuyez sur {{shortcut}}.",
@@ -3411,7 +3411,7 @@
     "vi": "Nhấn {{shortcut}}."
   },
   "bookmark_step_menu_alternative": {
-    "ua": "Або відкрийте {{menu}} і виберіть закладки.",
+    "uk": "Або відкрийте {{menu}} і виберіть закладки.",
     "en": "Or open the {{menu}} and choose bookmarks.",
     "es": "O abre {{menu}} y elige marcadores.",
     "fr": "Ou ouvrez le {{menu}} et choisissez les favoris.",
@@ -3425,7 +3425,7 @@
     "vi": "Hoặc mở {{menu}} và chọn dấu trang."
   },
   "bookmark_step_share": {
-    "ua": "Натисніть кнопку «Поділитися».",
+    "uk": "Натисніть кнопку «Поділитися».",
     "en": "Tap the Share button.",
     "es": "Toca el botón Compartir.",
     "fr": "Appuyez sur le bouton Partager.",
@@ -3439,7 +3439,7 @@
     "vi": "Nhấn nút Chia sẻ."
   },
   "bookmark_step_add_bookmark": {
-    "ua": "Виберіть «Додати закладку».",
+    "uk": "Виберіть «Додати закладку».",
     "en": "Choose “Add Bookmark”.",
     "es": "Elige «Añadir marcador».",
     "fr": "Choisissez « Ajouter aux favoris ».",
@@ -3453,7 +3453,7 @@
     "vi": "Chọn “Thêm dấu trang”."
   },
   "bookmark_step_save": {
-    "ua": "Натисніть «Зберегти».",
+    "uk": "Натисніть «Зберегти».",
     "en": "Tap “Save”.",
     "es": "Toca «Guardar».",
     "fr": "Appuyez sur « Enregistrer ».",
@@ -3467,7 +3467,7 @@
     "vi": "Nhấn “Lưu”."
   },
   "bookmark_desktop_instruction": {
-    "ua": "На комп'ютері {{shortcut}} відкриває вікно закладки в Chrome, Edge, Firefox, Safari, Brave та Opera.",
+    "uk": "На комп'ютері {{shortcut}} відкриває вікно закладки в Chrome, Edge, Firefox, Safari, Brave та Opera.",
     "en": "On a computer, {{shortcut}} opens the bookmark dialog in Chrome, Edge, Firefox, Safari, Brave and Opera.",
     "es": "En el ordenador, {{shortcut}} abre el cuadro de marcadores en Chrome, Edge, Firefox, Safari, Brave y Opera.",
     "fr": "Sur ordinateur, {{shortcut}} ouvre la fenêtre des favoris dans Chrome, Edge, Firefox, Safari, Brave et Opera.",
@@ -3481,7 +3481,7 @@
     "vi": "Trên máy tính, {{shortcut}} mở hộp thoại dấu trang trong Chrome, Edge, Firefox, Safari, Brave và Opera."
   },
   "bookmark_windows_instruction": {
-    "ua": "Windows: натисніть Ctrl + D або зірочку в адресному рядку.",
+    "uk": "Windows: натисніть Ctrl + D або зірочку в адресному рядку.",
     "en": "Windows: press Ctrl + D, or click the star icon in the address bar.",
     "es": "Windows: pulsa Ctrl + D o haz clic en la estrella de la barra de direcciones.",
     "fr": "Windows : appuyez sur Ctrl + D ou cliquez sur l'étoile dans la barre d'adresse.",
@@ -3495,7 +3495,7 @@
     "vi": "Windows: nhấn Ctrl + D hoặc nhấp biểu tượng ngôi sao trên thanh địa chỉ."
   },
   "bookmark_macos_instruction": {
-    "ua": "macOS: натисніть Command (⌘) + D або виберіть «Закладки» → «Додати закладку».",
+    "uk": "macOS: натисніть Command (⌘) + D або виберіть «Закладки» → «Додати закладку».",
     "en": "macOS: press Command (⌘) + D, or use Bookmarks → Add Bookmark.",
     "es": "macOS: pulsa Comando (⌘) + D o usa Marcadores → Añadir marcador.",
     "fr": "macOS : appuyez sur Commande (⌘) + D ou utilisez Favoris → Ajouter aux favoris.",
@@ -3509,7 +3509,7 @@
     "vi": "macOS: nhấn Command (⌘) + D hoặc dùng Dấu trang → Thêm dấu trang."
   },
   "bookmark_linux_instruction": {
-    "ua": "Linux: натисніть Ctrl + D або клацніть сторінку правою кнопкою миші та додайте її в закладки.",
+    "uk": "Linux: натисніть Ctrl + D або клацніть сторінку правою кнопкою миші та додайте її в закладки.",
     "en": "Linux: press Ctrl + D, or right-click the page and add it to bookmarks.",
     "es": "Linux: pulsa Ctrl + D o haz clic derecho en la página y añádela a marcadores.",
     "fr": "Linux : appuyez sur Ctrl + D ou faites un clic droit sur la page et ajoutez-la aux favoris.",
@@ -3523,7 +3523,7 @@
     "vi": "Linux: nhấn Ctrl + D hoặc nhấp chuột phải vào trang và thêm vào dấu trang."
   },
   "bookmark_android_instruction": {
-    "ua": "Android: відкрийте меню {{browser}} і виберіть пункт додавання в закладки.",
+    "uk": "Android: відкрийте меню {{browser}} і виберіть пункт додавання в закладки.",
     "en": "Android: open the {{browser}} menu and choose the bookmark option.",
     "es": "Android: abre el menú de {{browser}} y elige la opción de añadir a marcadores.",
     "fr": "Android : ouvrez le menu de {{browser}} et choisissez l'option d'ajout aux favoris.",
@@ -3537,7 +3537,7 @@
     "vi": "Android: mở menu của {{browser}} và chọn tùy chọn thêm vào dấu trang."
   },
   "bookmark_ios_instruction": {
-    "ua": "iPhone та iPad: скористайтеся кнопкою «Поділитися», щоб додати цю сторінку в закладки.",
+    "uk": "iPhone та iPad: скористайтеся кнопкою «Поділитися», щоб додати цю сторінку в закладки.",
     "en": "iPhone and iPad: use the Share button to add this page to bookmarks.",
     "es": "iPhone y iPad: usa el botón Compartir para añadir esta página a marcadores.",
     "fr": "iPhone et iPad : utilisez le bouton Partager pour ajouter cette page aux favoris.",
@@ -3551,7 +3551,7 @@
     "vi": "iPhone và iPad: dùng nút Chia sẻ để thêm trang này vào dấu trang."
   },
   "bookmark_mobile_instruction": {
-    "ua": "На смартфоні чи планшеті закладки додають через меню браузера.",
+    "uk": "На смартфоні чи планшеті закладки додають через меню браузера.",
     "en": "On a phone or tablet, bookmarks live in the browser menu.",
     "es": "En el móvil o la tableta, los marcadores están en el menú del navegador.",
     "fr": "Sur mobile, les favoris se trouvent dans le menu du navigateur.",
@@ -3565,7 +3565,7 @@
     "vi": "Trên điện thoại và máy tính bảng, dấu trang nằm trong menu trình duyệt."
   },
   "bookmark_browser_menu": {
-    "ua": "меню браузера (⋮)",
+    "uk": "меню браузера (⋮)",
     "en": "browser menu (⋮)",
     "es": "menú del navegador (⋮)",
     "fr": "menu du navigateur (⋮)",
@@ -3579,7 +3579,7 @@
     "vi": "menu trình duyệt (⋮)"
   },
   "bookmark_keyboard_shortcut": {
-    "ua": "Клавіатурне скорочення",
+    "uk": "Клавіатурне скорочення",
     "en": "Keyboard shortcut",
     "es": "Atajo de teclado",
     "fr": "Raccourci clavier",
@@ -3594,7 +3594,7 @@
   },
   "faq_length_question": {
     "en": "How long should a password be?",
-    "ua": "Якою має бути довжина пароля?",
+    "uk": "Якою має бути довжина пароля?",
     "es": "¿Cuántos caracteres debe tener una contraseña?",
     "fr": "Combien de caractères doit avoir un mot de passe ?",
     "de": "Wie lang sollte ein Passwort sein?",
@@ -3608,7 +3608,7 @@
   },
   "faq_length_answer": {
     "en": "Use at least 12 characters for everyday accounts and 16 for email, banking and work. The preset buttons set 8, 12, 16 or 20 characters in one click.",
-    "ua": "Для повсякденних акаунтів достатньо 12 символів, для пошти, банкінгу й роботи краще 16. Кнопки пресетів одразу виставляють 8, 12, 16 або 20 символів.",
+    "uk": "Для повсякденних акаунтів достатньо 12 символів, для пошти, банкінгу й роботи краще 16. Кнопки пресетів одразу виставляють 8, 12, 16 або 20 символів.",
     "es": "Una contraseña de 12 caracteres sirve para cuentas cotidianas; usa 16 para correo, banca y trabajo. Los botones de ajustes aplican 8, 12, 16 o 20 caracteres con un clic.",
     "fr": "Un mot de passe de 12 caractères suffit pour les comptes courants ; utilisez 16 caractères pour le courriel, la banque et le travail. Les boutons de préréglage appliquent 8, 12, 16 ou 20 caractères.",
     "de": "Für Alltagskonten reichen 12 Zeichen, für E-Mail, Banking und Arbeit besser 16. Die Preset-Tasten setzen mit einem Klick 8, 12, 16 oder 20 Zeichen.",
@@ -3622,7 +3622,7 @@
   },
   "faq_passphrase_question": {
     "en": "Is a passphrase stronger than a short password?",
-    "ua": "Чи надійніша парольна фраза за короткий пароль?",
+    "uk": "Чи надійніша парольна фраза за короткий пароль?",
     "es": "¿Una frase de contraseña es más segura que una contraseña corta?",
     "fr": "Une phrase secrète est-elle plus sûre qu’un mot de passe court ?",
     "de": "Ist eine Passphrase sicherer als ein kurzes Passwort?",
@@ -3636,7 +3636,7 @@
   },
   "faq_passphrase_answer": {
     "en": "A passphrase of five or six random words is easier to type and usually stronger than a short password with symbols. Switch the generator to Words mode; it works as a passphrase generator.",
-    "ua": "Парольна фраза з п’яти-шести випадкових слів легша для введення і зазвичай надійніша за короткий пароль із символами. Увімкніть режим «Слова»: він працює як генератор парольних фраз.",
+    "uk": "Парольна фраза з п’яти-шести випадкових слів легша для введення і зазвичай надійніша за короткий пароль із символами. Увімкніть режим «Слова»: він працює як генератор парольних фраз.",
     "es": "Una frase de cinco o seis palabras aleatorias es más fácil de escribir y suele ser más segura que una contraseña corta con símbolos. Cambia el generador al modo Palabras, que funciona como generador de frases de paso.",
     "fr": "Une phrase de cinq ou six mots aléatoires se tape plus facilement et résiste mieux qu’un mot de passe court avec des symboles. Passez le générateur en mode Mots, qui fonctionne comme générateur de phrase secrète.",
     "de": "Eine Passphrase aus fünf oder sechs zufälligen Wörtern tippt sich leichter und ist meist stärker als ein kurzes Passwort mit Sonderzeichen. Wechseln Sie im Generator in den Modus Wörter; er arbeitet als Passphrase Generator.",
@@ -3650,7 +3650,7 @@
   },
   "faq_wifi_question": {
     "en": "How do I create a strong Wi-Fi password?",
-    "ua": "Як створити надійний пароль для Wi-Fi?",
+    "uk": "Як створити надійний пароль для Wi-Fi?",
     "es": "¿Cómo creo una contraseña wifi segura?",
     "fr": "Comment créer un mot de passe sécurisé pour le Wi-Fi ?",
     "de": "Wie erstelle ich ein starkes WLAN-Passwort?",
@@ -3664,7 +3664,7 @@
   },
   "faq_wifi_answer": {
     "en": "Generate 16 or more random characters, set the router to WPA3 or WPA2/WPA3 mixed mode, and disable WPS. The Wi-Fi password guide covers the full router checklist.",
-    "ua": "Згенеруйте 16 або більше випадкових символів, увімкніть на роутері WPA3 чи змішаний WPA2/WPA3 і вимкніть WPS. Повний чекліст налаштувань є в нашому гіді з паролів Wi-Fi.",
+    "uk": "Згенеруйте 16 або більше випадкових символів, увімкніть на роутері WPA3 чи змішаний WPA2/WPA3 і вимкніть WPS. Повний чекліст налаштувань є в нашому гіді з паролів Wi-Fi.",
     "es": "Genera 16 caracteres aleatorios o más, configura el router en WPA3 o en modo mixto WPA2/WPA3 y desactiva WPS. La guía de contraseñas wifi repasa todos los ajustes.",
     "fr": "Générez au moins 16 caractères aléatoires, réglez le routeur sur WPA3 ou en mode mixte WPA2/WPA3, puis désactivez WPS. Le guide du mot de passe Wi-Fi détaille chaque réglage.",
     "de": "Erzeugen Sie mindestens 16 zufällige Zeichen, stellen Sie den Router auf WPA3 oder WPA2/WPA3 und schalten Sie WPS aus. Der WLAN-Passwort-Ratgeber führt durch alle Einstellungen.",
@@ -3678,7 +3678,7 @@
   },
   "faq_ideas_question": {
     "en": "Where can I find good password ideas?",
-    "ua": "Де взяти ідеї для пароля?",
+    "uk": "Де взяти ідеї для пароля?",
     "es": "¿Dónde encuentro buenas ideas de contraseñas?",
     "fr": "Où trouver de bonnes idées de mots de passe ?",
     "de": "Wo finde ich gute Passwort-Ideen?",
@@ -3692,7 +3692,7 @@
   },
   "faq_ideas_answer": {
     "en": "Generate several random options instead of copying password examples from articles or social media. Pick one you can store in a password manager, and use our strong-password guide to check length and entropy.",
-    "ua": "Згенеруйте кілька випадкових варіантів, а не копіюйте приклади паролів зі статей чи соцмереж. Виберіть той, який зможете зберегти в менеджері паролів, а довжину й ентропію перевірте в нашому гіді.",
+    "uk": "Згенеруйте кілька випадкових варіантів, а не копіюйте приклади паролів зі статей чи соцмереж. Виберіть той, який зможете зберегти в менеджері паролів, а довжину й ентропію перевірте в нашому гіді.",
     "es": "Genera varias opciones aleatorias en lugar de copiar ejemplos de contraseñas de artículos o redes sociales. Elige una que puedas guardar en un gestor y revisa longitud y entropía en nuestra guía.",
     "fr": "Générez plusieurs options aléatoires au lieu de copier des exemples de mots de passe trouvés dans des articles ou sur les réseaux sociaux. Choisissez-en une à stocker dans un gestionnaire et vérifiez la longueur et l’entropie dans notre guide.",
     "de": "Erzeugen Sie mehrere zufällige Varianten, statt Passwort-Beispiele aus Artikeln oder sozialen Netzwerken zu kopieren. Wählen Sie eine, die Sie im Passwort-Manager speichern können, und prüfen Sie Länge und Entropie im Ratgeber.",
@@ -3706,7 +3706,7 @@
   },
   "faq_create_question": {
     "en": "How do I create a strong password?",
-    "ua": "Як створити надійний пароль?",
+    "uk": "Як створити надійний пароль?",
     "es": "¿Cómo creo una contraseña segura?",
     "fr": "Comment créer un mot de passe sécurisé ?",
     "de": "Wie kann ich ein Passwort erstellen?",
@@ -3720,7 +3720,7 @@
   },
   "faq_create_answer": {
     "en": "Open the generator, choose 16 characters or a five-word passphrase, and let it create the value. Store it in a password manager and use it for one account only.",
-    "ua": "Відкрийте генератор, виберіть 16 символів або парольну фразу з п’яти слів і дозвольте йому створити значення. Збережіть його в менеджері паролів і використовуйте лише для одного акаунта.",
+    "uk": "Відкрийте генератор, виберіть 16 символів або парольну фразу з п’яти слів і дозвольте йому створити значення. Збережіть його в менеджері паролів і використовуйте лише для одного акаунта.",
     "es": "Abre el generador, elige 16 caracteres o una frase de cinco palabras y deja que cree el valor. Guárdalo en un gestor de contraseñas y úsalo solo en una cuenta.",
     "fr": "Ouvrez le générateur, choisissez 16 caractères ou une phrase de cinq mots et laissez-le créer la valeur. Stockez-la dans un gestionnaire de mots de passe et utilisez-la pour un seul compte.",
     "de": "Öffnen Sie den Generator, wählen Sie 16 Zeichen oder eine Passphrase aus fünf Wörtern und lassen Sie den Wert erzeugen. Speichern Sie ihn im Passwort-Manager. Ein Passwort prüfen können Sie zusätzlich mit unserem Leak-Check, bevor Sie es verwenden.",
@@ -3734,7 +3734,7 @@
   },
   "faq_manager_question": {
     "en": "Do I need a password manager?",
-    "ua": "Чи потрібен менеджер паролів?",
+    "uk": "Чи потрібен менеджер паролів?",
     "es": "¿Necesito un gestor de contraseñas?",
     "fr": "Ai-je besoin d’un gestionnaire de mots de passe ?",
     "de": "Brauche ich einen Passwort Manager?",
@@ -3748,7 +3748,7 @@
   },
   "faq_manager_answer": {
     "en": "Yes, once you have more accounts than you can memorize. A manager stores unique passwords, fills them on your devices and warns about breaches. Our best password managers comparison covers the 2026 options.",
-    "ua": "Так, коли акаунтів більше, ніж ви можете запам’ятати. Менеджер зберігає унікальні паролі, заповнює їх на пристроях і попереджає про витоки. Порівняння найкращих менеджерів паролів 2026 допоможе вибрати перший.",
+    "uk": "Так, коли акаунтів більше, ніж ви можете запам’ятати. Менеджер зберігає унікальні паролі, заповнює їх на пристроях і попереджає про витоки. Порівняння найкращих менеджерів паролів 2026 допоможе вибрати перший.",
     "es": "Sí, cuando tienes más cuentas de las que puedes memorizar. Un gestor guarda contraseñas únicas, las rellena en tus dispositivos y avisa de filtraciones. Nuestra comparación de los mejores gestores de 2026 cubre las opciones actuales.",
     "fr": "Oui, dès que vous avez plus de comptes que de mémoire. Un gestionnaire stocke des mots de passe uniques, les remplit sur vos appareils et signale les fuites. Notre comparaison des meilleurs gestionnaires 2026 présente les options actuelles.",
     "de": "Ja, sobald Sie mehr Konten haben, als Sie sich merken können. Ein Manager speichert einzigartige Passwörter, füllt sie auf Ihren Geräten aus und warnt vor Leaks. Unser Vergleich der besten Passwort-Manager 2026 zeigt die aktuellen Optionen.",

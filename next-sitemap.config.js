@@ -9,7 +9,7 @@ const { lastmodForPath } = require('./sitemap-lastmod.js');
  * one of the things Search Console flags and Google resolves by ignoring the
  * cluster.
  */
-const SITEMAP_LANGUAGES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
+const SITEMAP_LANGUAGES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
 const ALL_LANGUAGES = [...SITEMAP_LANGUAGES, 'vi'];
 
 const siteUrl = 'https://www.generatepasswordto.me';
@@ -61,12 +61,12 @@ const viTranslatedGuideSlugs = [
   'wifi-password-guide',
 ];
 
-/* Map locale codes to hreflang values (ua → uk for Ukrainian) */
-const hreflangMap = { ua: 'uk' };
+/* No hreflang remap: uk is its own hreflang value after the URL migration. */
+const hreflangMap = {};
 const toHreflang = (code) => hreflangMap[code] || code;
 
 /** Locales a specific page exists in. Everything except the data page is 12/12. */
-const DATA_PAGE_LANGUAGES = ['en', 'ua', 'vi'];
+const DATA_PAGE_LANGUAGES = [...SITEMAP_LANGUAGES, 'vi'];
 const languagesForPage = (pathSuffix) =>
   pathSuffix === '/password-statistics-2026' ? DATA_PAGE_LANGUAGES : ALL_LANGUAGES;
 
@@ -80,22 +80,22 @@ const languagesForGuide = (slug) =>
 
 /**
  * Build xhtml:link alternateRefs for a given path suffix.
- * e.g. suffix = '/guides' → alternates for /en/guides, /ua/guides, …
+ * e.g. suffix = '/guides' → alternates for /en/guides, /uk/guides, …
  *
- * `x-default` always points at the English URL (the root for the home page).
+ * `x-default` always points at the English URL (the canonical home is `/en`).
  */
 function buildAlternateRefs(pathSuffix, langs) {
   const refs = langs.map((langCode) => ({
-    // The English home lives at `/`; its `/en` alias is redirected.
+    // The English home lives at `/en` (the root `/` redirects there).
     href:
       langCode === 'en' && pathSuffix === ''
-        ? siteUrl
+        ? `${siteUrl}/en`
         : `${siteUrl}/${langCode}${pathSuffix}`,
     hreflang: toHreflang(langCode),
     hrefIsAbsolute: true,
   }));
   refs.push({
-    href: pathSuffix === '' ? siteUrl : `${siteUrl}/en${pathSuffix}`,
+    href: pathSuffix === '' ? `${siteUrl}/en` : `${siteUrl}/en${pathSuffix}`,
     hreflang: 'x-default',
     hrefIsAbsolute: true,
   });
@@ -137,9 +137,7 @@ module.exports = {
     ],
   },
   additionalPaths: async (config) => {
-    const localePages = ALL_LANGUAGES
-      .filter((langCode) => langCode !== 'en')
-      .map((langCode) => ({
+    const localePages = ALL_LANGUAGES.map((langCode) => ({
         loc: `/${langCode}`,
         changefreq: 'weekly',
         priority: 0.9,
@@ -177,7 +175,7 @@ module.exports = {
       }))
     );
 
-    // Link-worthy data page (published in EN, UA and VI).
+    // Link-worthy data page (published in EN, UK and VI).
     const dataPages = DATA_PAGE_LANGUAGES.map((langCode) => ({
       loc: `/${langCode}/password-statistics-2026`,
       changefreq: 'monthly',
@@ -189,20 +187,13 @@ module.exports = {
       ),
     }));
 
-    // Root URL (English home, served via middleware rewrite) — no page.tsx generates it anymore.
-    const rootPage = {
-      loc: '/',
-      changefreq: 'weekly',
-      priority: 1.0,
-      lastmod: lastmodForPath('/'),
-      alternateRefs: buildAlternateRefs('', languagesForPage('')),
-    };
-
-    return [rootPage, ...localePages, ...guideIndexPages, ...guideArticlePages, ...staticPages, ...dataPages];
+    // The root `/` redirects to `/en`; the canonical English home is listed
+    // via the localePages set (/en). No rootPage is emitted.
+    return [...localePages, ...guideIndexPages, ...guideArticlePages, ...staticPages, ...dataPages];
   },
   transform: async (config, path) => {
-    // `/en` redirects to `/`; only the canonical URL belongs in the sitemap.
-    if (path === '/en' || path === '/en/') return null;
+    // `/` redirects to `/en`; only the canonical URL belongs in the sitemap.
+    if (path === '/') return null;
     // Never list generated OG-image routes as pages — they are PNG endpoints,
     // not indexable HTML. Keeps crawl budget on real pages only.
     if (/\/opengraph-image(\/|$)/.test(path)) return null;

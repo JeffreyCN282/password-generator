@@ -18,7 +18,7 @@ export const getAvailableLanguages = () => {
 // Country codes for the flag icons.
 const countryCodeMap = {
   'en': '840', // USA
-  'ua': '804', // Ukraine
+  'uk': '804', // Ukraine
   'es': '724', // Spain
   'fr': '250', // France
   'de': '276', // Germany
@@ -34,7 +34,7 @@ const countryCodeMap = {
 // Language display names.
 const languageNamesMap = {
   'en': 'English',
-  'ua': 'Українська',
+  'uk': 'Українська',
   'es': 'Español',
   'fr': 'Français',
   'de': 'Deutsch',
@@ -62,7 +62,7 @@ export const getLanguagesWithFlags = () => {
 export const getLanguageSelectionText = (language) => {
   const languageSelectionMap = {
     'en': 'Choose language',
-    'ua': 'Виберіть мову',
+    'uk': 'Виберіть мову',
     'es': 'Elegir idioma',
     'fr': 'Choisir la langue',
     'de': 'Sprache wählen',
@@ -82,7 +82,7 @@ export const getLanguageSelectionText = (language) => {
 export const getThemeText = (language) => {
   const themeMap = {
     'en': 'Theme',
-    'ua': 'Тема',
+    'uk': 'Тема',
     'es': 'Tema',
     'fr': 'Thème',
     'de': 'Thema',

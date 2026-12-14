@@ -23,7 +23,7 @@ import path from 'node:path';
 import process from 'node:process';
 
 const DEFAULT_BASE = 'https://www.generatepasswordto.me';
-const UA = 'adsense-audit/1.0 (+https://www.generatepasswordto.me)';
+const UK = 'adsense-audit/1.0 (+https://www.generatepasswordto.me)';
 const CONCURRENCY = 6;
 const THIN = 300;
 const VERY_THIN = 150;
@@ -39,7 +39,7 @@ const LIMIT = Number.parseInt(arg('limit', '0'), 10) || 0;
 const SAMPLE = arg('sample', '') === '1';
 const OUT = arg('out', 'docs/adsense-audit-2026-11-02.json');
 
-const LOCALES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const LOCALES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
 
 function decodeEntities(text) {
   return text
@@ -100,7 +100,7 @@ async function get(url, asText = true) {
   const timer = setTimeout(() => controller.abort(), 20000);
   try {
     const res = await fetch(url, {
-      headers: { 'user-agent': UA, accept: asText ? 'text/html,application/xhtml+xml' : '*/*' },
+      headers: { 'user-agent': UK, accept: asText ? 'text/html,application/xhtml+xml' : '*/*' },
       redirect: 'follow',
       signal: controller.signal,
     });

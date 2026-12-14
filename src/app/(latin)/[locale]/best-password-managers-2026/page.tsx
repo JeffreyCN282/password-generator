@@ -7,8 +7,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import NordPassAffiliatePromo from '@/components/affiliate/NordPassAffiliatePromo';
 
 const baseUrl = 'https://www.generatepasswordto.me';
-const hreflangMap: Record<string, string> = { ua: 'uk' };
-const supportedLangs = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const hreflangMap: Record<string, string> = { uk: 'uk' };
+const supportedLangs = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
 
 export const runtime = 'nodejs';
 
@@ -84,14 +84,14 @@ export async function generateMetadata({
 /* Breadcrumb translations. */
 
 const breadcrumbHome: Record<string, string> = {
-  en: 'Home', ua: 'Головна', es: 'Inicio', fr: 'Accueil', de: 'Startseite',
+  en: 'Home', uk: 'Головна', es: 'Inicio', fr: 'Accueil', de: 'Startseite',
   it: 'Home', pt: 'Início', ru: 'Главная', zh: '首页', ja: 'ホーム', pl: 'Strona główna',
   vi: 'Trang chủ',
 };
 
 const breadcrumbPage: Record<string, string> = {
   en: 'Best Password Managers 2026',
-  ua: 'Кращі менеджери паролів 2026',
+  uk: 'Кращі менеджери паролів 2026',
   es: 'Mejores gestores 2026',
   fr: 'Meilleurs gestionnaires 2026',
   de: 'Beste Passwort-Manager 2026',
@@ -111,7 +111,7 @@ const buyerChecklist: Record<string, { title: string; text: string }> = {
     text:
       'Сравнивайте не только цену первого года: проверьте стоимость продления, поддержку двухфакторной аутентификации, офлайн-доступ и экспорт хранилища. Для семейного плана важно, сколько участников можно добавить и есть ли аварийный доступ. Если вы пользуетесь только одним браузером, встроенный менеджер закроет базовые задачи, но синхронизация между устройствами обычно требует отдельного приложения.',
   },
-  ua: {
+  uk: {
     title: 'Що перевірити перед покупкою',
     text:
       'Порівнюйте не лише ціну першого року: перевірте вартість продовження, підтримку двофакторної автентифікації, офлайн-доступ і експорт сховища. Для сімейного плану важливо, скільки учасників можна додати і чи є аварійний доступ. Якщо ви користуєтеся лише одним браузером, вбудований менеджер закриє базові задачі, але синхронізація між пристроями зазвичай потребує окремого застосунку.',
@@ -145,7 +145,7 @@ const platformGuide: Record<
       },
     ],
   },
-  ua: {
+  uk: {
     title: 'Який менеджер паролів підходить вашій платформі?',
     intro:
       'Вибір залежить від пристроїв і від того, чи хочете ви вбудований інструмент чи окреме сховище. Ці нотатки охоплюють чотири платформи, про які питають найчастіше.',

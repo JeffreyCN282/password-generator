@@ -17,7 +17,7 @@ const research = JSON.parse(fs.readFileSync(researchPath, 'utf8'));
 
 const STOPWORDS = {
   en: new Set(['a','an','the','to','of','for','in','on','with','and','or','is','are','how','what','best','my','your','you','it','that','this','be','can','do','does','from','at','by','as','vs','free','online','new','use','using','make','create','good','safe','secure']),
-  ua: new Set(['як','що','для','на','з','та','і','в','у','до','по','це','чи','або','від','про','не','є','можна','краще','найкращий','онлайн','безкоштовний','створити','зробити','пароль']),
+  uk: new Set(['як','що','для','на','з','та','і','в','у','до','по','це','чи','або','від','про','не','є','можна','краще','найкращий','онлайн','безкоштовний','створити','зробити','пароль']),
   ru: new Set(['как','что','для','на','с','и','в','у','до','по','это','или','от','про','не','есть','можно','лучше','лучший','онлайн','бесплатный','создать','сделать','пароль']),
   pl: new Set(['jak','co','dla','na','z','i','w','do','po','to','lub','od','o','nie','jest','mozna','lepiej','najlepszy','online','darmowy','stworzyc','haslo']),
   de: new Set(['wie','was','für','auf','mit','und','oder','ist','zu','von','im','in','das','der','die','ein','eine','man','kann','besser','beste','online','kostenlos','erstellen','passwort']),

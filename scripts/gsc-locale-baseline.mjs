@@ -33,7 +33,7 @@ const OUTPUT =
   getArg('output', '') ||
   `docs/gsc-baseline-${new Date().toISOString().slice(0, 10)}.json`;
 
-const LOCALES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const LOCALES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
 const TOP_QUERIES = 20;
 
 const b64url = (data) =>

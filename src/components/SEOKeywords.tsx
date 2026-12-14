@@ -5,7 +5,7 @@ interface SEOKeywordsProps {
 
 const naturalTextByLang: Record<string, string> = {
   en: 'Our generator uses cryptographic randomness to create passwords that resist brute-force attacks. Each password is built entirely in your browser, so nothing is sent to a server.',
-  ua: 'Наш генератор використовує криптографічну випадковість для створення паролів, стійких до атак перебору. Кожен пароль створюється безпосередньо у вашому браузері, тож нічого не надсилається на сервер.',
+  uk: 'Наш генератор використовує криптографічну випадковість для створення паролів, стійких до атак перебору. Кожен пароль створюється безпосередньо у вашому браузері, тож нічого не надсилається на сервер.',
   es: 'Nuestro generador utiliza aleatoriedad criptográfica para crear contraseñas resistentes a ataques de fuerza bruta. Cada contraseña se genera en tu navegador, así que nada se envía a un servidor.',
   fr: 'Notre générateur utilise un aléa cryptographique pour créer des mots de passe résistants aux attaques par force brute. Chaque mot de passe est généré dans votre navigateur, rien n\'est envoyé à un serveur.',
   de: 'Unser Generator nutzt kryptografische Zufälligkeit, um Passwörter zu erstellen, die Brute-Force-Angriffen widerstehen. Jedes Passwort wird direkt in Ihrem Browser erstellt, nichts wird an einen Server gesendet.',

@@ -2,7 +2,7 @@ export function getStrengthWord(score, language) {
     switch (score) {
       case 1:
         switch (language) {
-          case "ua": return "Дуже слабкий";
+          case "uk": return "Дуже слабкий";
           case "en": return "Very Weak";
           case "es": return "Muy Débil";
           case "fr": return "Très Faible";
@@ -18,7 +18,7 @@ export function getStrengthWord(score, language) {
         }
       case 2:
         switch (language) {
-          case "ua": return "Слабкий";
+          case "uk": return "Слабкий";
           case "en": return "Weak";
           case "es": return "Débil";
           case "fr": return "Faible";
@@ -34,7 +34,7 @@ export function getStrengthWord(score, language) {
         }
       case 3:
         switch (language) {
-          case "ua": return "Середній";
+          case "uk": return "Середній";
           case "en": return "Moderate";
           case "es": return "Moderado";
           case "fr": return "Modéré";
@@ -50,7 +50,7 @@ export function getStrengthWord(score, language) {
         }
       case 4:
         switch (language) {
-          case "ua": return "Сильний";
+          case "uk": return "Сильний";
           case "en": return "Strong";
           case "es": return "Fuerte";
           case "fr": return "Fort";
@@ -66,7 +66,7 @@ export function getStrengthWord(score, language) {
         }
       default:
         switch (language) {
-          case "ua": return "Дуже слабкий";
+          case "uk": return "Дуже слабкий";
           case "en": return "Very Weak";
           case "es": return "Muy Débil";
           case "fr": return "Très Faible";

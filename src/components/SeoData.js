@@ -7,7 +7,7 @@ const SEO_SEPARATOR = ' - ';
 const COMPLIANCE_NOTE = 'NIST 800-63B, PCI DSS.';
 const LONG_TAIL_BY_LANG = {
   en: ['free password generator', 'online password generator', 'strong password generator'],
-  ua: ['безкоштовний генератор паролів', 'онлайн генератор паролів', 'генератор складних паролів'],
+  uk: ['безкоштовний генератор паролів', 'онлайн генератор паролів', 'генератор складних паролів'],
   es: ['generador de contraseñas gratis', 'generador de contraseñas online', 'generador de contraseñas seguras'],
   fr: ['générateur de mots de passe gratuit', 'générateur de mots de passe en ligne', 'générateur de mots de passe sécurisé'],
   de: ['kostenloser Passwort Generator', 'Online Passwort Generator', 'sicherer Passwort Generator'],

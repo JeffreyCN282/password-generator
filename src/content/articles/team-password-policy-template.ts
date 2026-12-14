@@ -106,7 +106,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Шаблон політики паролів для команд: готовий фреймворк',
   excerpt:
     'Використовуйте цей комплексний фреймворк політики для стандартизації безпеки паролів у вашій організації. Включає готові шаблони, узгоджені з NIST 800-63B та PCI DSS v4. 0.',

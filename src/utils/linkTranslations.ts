@@ -14,7 +14,7 @@ export type LinkLabelKey =
 
 export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
   generator: {
-    ua: 'Генератор',
+    uk: 'Генератор',
     en: 'Generator',
     es: 'Generador',
     fr: 'Générateur',
@@ -28,7 +28,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Trình tạo',
   },
   guides: {
-    ua: 'Гайди',
+    uk: 'Гайди',
     en: 'Guides',
     es: 'Guias',
     fr: 'Guides',
@@ -42,7 +42,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Hướng dẫn',
   },
   bestManagers: {
-    ua: 'Менеджери паролів',
+    uk: 'Менеджери паролів',
     en: 'Password managers',
     es: 'Gestores de contraseñas',
     fr: 'Gestionnaires',
@@ -56,7 +56,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Trình quản lý mật khẩu',
   },
   vpn: {
-    ua: 'VPN',
+    uk: 'VPN',
     en: 'VPN',
     es: 'VPN',
     fr: 'VPN',
@@ -70,7 +70,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'VPN',
   },
   nist: {
-    ua: 'NIST',
+    uk: 'NIST',
     en: 'NIST',
     es: 'NIST',
     fr: 'NIST',
@@ -84,7 +84,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'NIST',
   },
   pci: {
-    ua: 'PCI DSS',
+    uk: 'PCI DSS',
     en: 'PCI DSS',
     es: 'PCI DSS',
     fr: 'PCI DSS',
@@ -98,7 +98,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'PCI DSS',
   },
   afterBreach: {
-    ua: 'Після витоку пароля',
+    uk: 'Після витоку пароля',
     en: 'After Password Breach',
     es: 'Después de una filtración',
     fr: 'Après une fuite',
@@ -112,7 +112,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Sau khi lộ mật khẩu',
   },
   sitemap: {
-    ua: 'Карта сайту',
+    uk: 'Карта сайту',
     en: 'Sitemap',
     es: 'Mapa del sitio',
     fr: 'Plan du site',
@@ -126,7 +126,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Sơ đồ trang',
   },
   github: {
-    ua: 'GitHub',
+    uk: 'GitHub',
     en: 'GitHub',
     es: 'GitHub',
     fr: 'GitHub',
@@ -140,7 +140,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'GitHub',
   },
   privacyPolicy: {
-    ua: 'Політика конфіденційності',
+    uk: 'Політика конфіденційності',
     en: 'Privacy Policy',
     es: 'Política de Privacidad',
     fr: 'Politique de Confidentialité',
@@ -154,7 +154,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Chính sách quyền riêng tư',
   },
   termsOfService: {
-    ua: 'Умови використання',
+    uk: 'Умови використання',
     en: 'Terms of Service',
     es: 'Términos del Servicio',
     fr: 'Conditions d’Utilisation',
@@ -168,7 +168,7 @@ export const linkTranslations: Record<LinkLabelKey, Record<string, string>> = {
     vi: 'Điều khoản dịch vụ',
   },
   contact: {
-    ua: 'Контакти',
+    uk: 'Контакти',
     en: 'Contact',
     es: 'Contacto',
     fr: 'Contact',

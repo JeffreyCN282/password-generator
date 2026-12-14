@@ -43,7 +43,7 @@ const VPN_GUIDE_VISUAL_BY_SECTION: Partial<Record<number, VpnGuideVisualBlockId>
   4: 'checklist',
   6: 'myths',
 };
-const hreflangMap: Record<string, string> = { ua: 'uk' };
+const hreflangMap: Record<string, string> = { uk: 'uk' };
 
 /**
  * Guides where the NordVPN offer is shown instead of (or before) NordPass.

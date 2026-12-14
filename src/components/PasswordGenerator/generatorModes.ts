@@ -11,7 +11,7 @@ export interface ModeLabels {
 
 const MODE_LABELS: Record<string, ModeLabels> = {
   en: { chars: 'Characters', words: 'Words', pin: 'PIN', wordCount: 'Words', separator: 'Separator', capitalize: 'Capitalize one word' },
-  ua: { chars: 'Символи', words: 'Слова', pin: 'PIN', wordCount: 'Слів', separator: 'Роздільник', capitalize: 'Одне слово з великої літери' },
+  uk: { chars: 'Символи', words: 'Слова', pin: 'PIN', wordCount: 'Слів', separator: 'Роздільник', capitalize: 'Одне слово з великої літери' },
   ru: { chars: 'Символы', words: 'Слова', pin: 'PIN', wordCount: 'Слов', separator: 'Разделитель', capitalize: 'Одно слово с заглавной' },
   pl: { chars: 'Znaki', words: 'Słowa', pin: 'PIN', wordCount: 'Słów', separator: 'Separator', capitalize: 'Jedno słowo wielką literą' },
   de: { chars: 'Zeichen', words: 'Wörter', pin: 'PIN', wordCount: 'Wörter', separator: 'Trennzeichen', capitalize: 'Ein Wort groß schreiben' },

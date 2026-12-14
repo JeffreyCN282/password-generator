@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const lang = JSON.parse(readFileSync(new URL('../lang.json', import.meta.url), 'utf8'));
 
-const LANGS = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const LANGS = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
 
 /** Keys required by the Bookmark This Tool specification. */
 const REQUIRED_KEYS = [
@@ -78,7 +78,7 @@ test('interpolation placeholders are preserved in every language', () => {
 });
 
 test('non-Latin and Cyrillic locales are actually translated, not copied from English', () => {
-  for (const locale of ['ua', 'ru', 'zh', 'ja']) {
+  for (const locale of ['uk', 'ru', 'zh', 'ja']) {
     for (const key of BOOKMARK_KEYS) {
       assert.notEqual(
         lang[key][locale],

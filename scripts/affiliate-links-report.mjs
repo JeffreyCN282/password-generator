@@ -12,7 +12,7 @@
  *     "nordpassFamily": { "default": "https://..." },
  *     "nordvpn":        { "en": "https://..." }
  *   }
- * Keys: locale codes (en, ua, es, fr, de, it, pt, ru, zh, ja, pl) or ISO country
+ * Keys: locale codes (en, uk, es, fr, de, it, pt, ru, zh, ja, pl) or ISO country
  * codes (DE, FR, US) or "default". Nothing but tracking URLs belongs here — never
  * usernames, passwords or API keys.
  */
@@ -22,7 +22,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const LINKS_PATH = path.join(ROOT, 'src/content/affiliate/links.json');
-const LOCALES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
+const LOCALES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
 
 const args = process.argv.slice(2);
 const doCheck = args.includes('--check');

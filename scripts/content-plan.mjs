@@ -88,7 +88,7 @@ const tierOf = (row) => {
 
 const languageNames = {
   en: 'English',
-  ua: 'Ukrainian',
+  uk: 'Ukrainian',
   es: 'Spanish',
   fr: 'French',
   de: 'German',
@@ -191,7 +191,7 @@ ${summaryRows.join('\n')}
 ${sections.join('\n')}
 ## Production order
 
-1. **Weeks 1-2 — repair and extend the six largest locales:** \`en\`, \`ua\`, \`es\`, \`de\`, \`fr\`, \`pt\`. Refresh title/H1/FAQ against the high tier, add the medium-tier sections to existing guides, and publish one long-tail example page only where the cluster has no existing target.
+1. **Weeks 1-2 — repair and extend the six largest locales:** \`en\`, \`uk\`, \`es\`, \`de\`, \`fr\`, \`pt\`. Refresh title/H1/FAQ against the high tier, add the medium-tier sections to existing guides, and publish one long-tail example page only where the cluster has no existing target.
 2. **Weeks 3-4 — complete the remaining locales:** \`ru\`, \`pl\`, \`it\`, \`ja\`, \`zh\`, \`vi\`. Reuse the same page shapes and translate the intent, not the sentences. Check CJK title lengths separately: natural Chinese and Japanese titles are shorter than the Latin 50-65 character range.
 3. **Week 5 — internal links:** connect each new section to the generator, the Wi-Fi guide, the passphrase guide and the manager comparison page. Use one canonical URL per intent.
 4. **Week 6 — measure:** re-run \`npm run gsc:baseline\`, compare per locale and per query cluster, then promote only queries with impressions and positions 4-20.

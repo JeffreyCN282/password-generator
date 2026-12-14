@@ -90,7 +90,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Менеджер паролів vs ручне зберігання: повне порівняння 2026',
   excerpt:
     'Порівняння топ-менеджерів паролів 2026 року з ручними методами зберігання. Дізнайтеся, який підхід найкраще захищає ваші акаунти, з чесними плюсами, мінусами та порадами щодо міграції.',

@@ -1,4 +1,4 @@
-type SupportedLang = 'en' | 'ua' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'ru' | 'zh' | 'ja' | 'pl' | 'vi';
+type SupportedLang = 'en' | 'uk' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'ru' | 'zh' | 'ja' | 'pl' | 'vi';
 
 interface UnitTranslations {
   century: [singular: string, plural: string];
@@ -24,7 +24,7 @@ const TRANSLATIONS: Record<SupportedLang, UnitTranslations> = {
     instant: 'instant',
     lessThanASecond: 'less than a second',
   },
-  ua: {
+  uk: {
     century: ['століття', 'століть'],
     year: ['рік', 'років'],
     month: ['місяць', 'місяців'],
@@ -174,8 +174,8 @@ export function formatCrackTime(enDisplay: string, langCode: string): string {
   // Handle bare plural without a leading number (e.g., "centuries") for better natural phrasing
   if (normalized === 'centuries') {
     switch (lang) {
-      case 'ua':
-        return 'кілька ' + TRANSLATIONS.ua.century[1]; // кілька століть
+      case 'uk':
+        return 'кілька ' + TRANSLATIONS.uk.century[1]; // кілька століть
       case 'es':
         return 'varios ' + TRANSLATIONS.es.century[1];
       case 'fr':

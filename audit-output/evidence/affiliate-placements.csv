@@ -1,0 +1,20 @@
+page_url,locale,viewport,placement,CTA,destination_host,disclosure,tracking_status,evidence_id
+https://www.generatepasswordto.me/en/,en,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-en-home,EV-050
+https://www.generatepasswordto.me/en/,en,mobile,home-banner,NordPass family CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-en-home,EV-051
+https://www.generatepasswordto.me/ua/,ua,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-uk-home,EV-052
+https://www.generatepasswordto.me/ua/,ua,mobile,home-banner,NordPass family CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-uk-home,EV-053
+https://www.generatepasswordto.me/ru/,ru,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-ru-home,EV-054
+https://www.generatepasswordto.me/zh/,zh,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-zh-home,EV-055
+https://www.generatepasswordto.me/ja/,ja,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-ja-home,EV-056
+https://www.generatepasswordto.me/vi/,vi,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-vi-home,EV-057
+https://www.generatepasswordto.me/en/best-password-managers-2026/,en,desktop,best-page,NordPass review page CTA,nordpass.com,Yes - disclosure present,tracked via aff_sub=gen-en-best,EV-058
+https://www.generatepasswordto.me/en/guides/vpn-security-privacy-guide/,en,desktop,guide-inline,NordVPN inline card,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-en-vpn,EV-059
+https://www.generatepasswordto.me/en/,en,desktop,offer-strip,Save-password CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-en-save,EV-060
+https://www.generatepasswordto.me/de/best-password-managers-2026/,de,desktop,best-page,NordPass review page CTA,nordpass.com,Yes - disclosure present,tracked via aff_sub=gen-de-best,EV-061
+https://www.generatepasswordto.me/de/,de,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-de-home,EV-062
+https://www.generatepasswordto.me/es/,es,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-es-home,EV-063
+https://www.generatepasswordto.me/fr/,fr,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-fr-home,EV-064
+https://www.generatepasswordto.me/it/,it,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-it-home,EV-065
+https://www.generatepasswordto.me/pt/,pt,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-pt-home,EV-066
+https://www.generatepasswordto.me/pl/,pl,desktop,home-banner,NordPass premium CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-pl-home,EV-067
+https://www.generatepasswordto.me/en/,en,mobile,offer-strip,Save-password CTA,go.nordvpn.net,Yes - disclosure present,tracked via aff_sub=gen-en-save,EV-068

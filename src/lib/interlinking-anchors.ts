@@ -1,7 +1,7 @@
 const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   'home-generator': {
     en: 'password generator',
-    ua: 'генератор паролів',
+    uk: 'генератор паролів',
     de: 'Passwortgenerator',
     fr: 'générateur de mots de passe',
     es: 'generador de contraseñas',
@@ -15,7 +15,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'visit-guide-hub': {
     en: 'browse the full guide collection',
-    ua: 'переглянути всю добірку гідів',
+    uk: 'переглянути всю добірку гідів',
     de: 'stöbern Sie in der vollständigen Leitfadensammlung',
     fr: 'explorez l’intégralité des guides',
     es: 'explora toda la colección de guías',
@@ -29,7 +29,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'generator-mixes-randomness': {
     en: 'how the generator mixes randomness',
-    ua: 'як генератор змішує випадковість',
+    uk: 'як генератор змішує випадковість',
     de: 'wie der Generator Zufälligkeit mischt',
     fr: 'comment le générateur mélange l’aléatoire',
     es: 'cómo el generador mezcla la aleatoriedad',
@@ -43,7 +43,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'avoid-common-password-mistakes': {
     en: 'avoid the most common password mistakes',
-    ua: 'уникайте найпоширеніших помилок паролів',
+    uk: 'уникайте найпоширеніших помилок паролів',
     de: 'vermeide die häufigsten Passwortfehler',
     fr: 'évitez les erreurs de mot de passe les plus courantes',
     es: 'evita los errores de contraseña más comunes',
@@ -57,7 +57,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'secure-wifi-password': {
     en: 'secure your Wi-Fi password',
-    ua: 'захистіть пароль Wi-Fi',
+    uk: 'захистіть пароль Wi-Fi',
     de: 'sichern Sie Ihr WLAN-Passwort',
     fr: 'sécurisez votre mot de passe Wi-Fi',
     es: 'protege la contraseña del Wi-Fi',
@@ -71,7 +71,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'passphrases-beat-short-passwords': {
     en: 'why passphrases beat short passwords',
-    ua: 'чому пасфрази кращі за короткі паролі',
+    uk: 'чому пасфрази кращі за короткі паролі',
     de: 'warum Passphrasen kurzen Passwörtern überlegen sind',
     fr: 'pourquoi les phrases secrètes surpassent les mots de passe courts',
     es: 'por qué las frases de contraseña superan a las contraseñas cortas',
@@ -85,7 +85,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'align-with-modern-nist-standards': {
     en: 'align with modern NIST standards',
-    ua: 'працюйте за сучасними стандартами NIST',
+    uk: 'працюйте за сучасними стандартами NIST',
     de: 'richten Sie sich nach den aktuellen NIST-Standards',
     fr: 'alignez-vous sur les normes NIST modernes',
     es: 'alinearse con las normas NIST modernas',
@@ -99,7 +99,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'strong-password-method': {
     en: 'step-by-step strong-password method',
-    ua: 'покроковий метод сильного пароля',
+    uk: 'покроковий метод сильного пароля',
     de: 'schrittweise Methode für starke Passwörter',
     fr: 'méthode étape par étape pour un mot de passe robuste',
     es: 'método paso a paso para una contraseña fuerte',
@@ -113,7 +113,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'combine-with-mfa': {
     en: 'combine with two-factor authentication',
-    ua: 'поєднайте з двофакторною автентифікацією',
+    uk: 'поєднайте з двофакторною автентифікацією',
     de: 'mit Zwei-Faktor-Authentifizierung kombinieren',
     fr: 'associez-la à la double authentification',
     es: 'combina con la autenticación de dos factores',
@@ -127,7 +127,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'how-to-use-passphrases': {
     en: 'how to use passphrases effectively',
-    ua: 'як ефективно використовувати пасфрази',
+    uk: 'як ефективно використовувати пасфрази',
     de: 'wie man Passphrasen effektiv nutzt',
     fr: 'comment exploiter efficacement les phrases secrètes',
     es: 'cómo usar las frases de contraseña de forma eficaz',
@@ -141,7 +141,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'store-long-secrets-in-manager': {
     en: 'store long secrets in a manager',
-    ua: 'зберігайте довгі секрети в менеджері',
+    uk: 'зберігайте довгі секрети в менеджері',
     de: 'speichere lange Geheimnisse im Manager',
     fr: 'conservez de longues clés dans un gestionnaire',
     es: 'almacena secretos largos en un gestor',
@@ -155,7 +155,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'generate-high-entropy-passphrases': {
     en: 'generate high-entropy passphrases',
-    ua: 'генеруйте пасфрази з високою ентропією',
+    uk: 'генеруйте пасфрази з високою ентропією',
     de: 'generiere Passphrasen mit hoher Entropie',
     fr: 'générez des phrases à haute entropie',
     es: 'genera frases con alta entropía',
@@ -169,7 +169,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'what-makes-a-strong-password': {
     en: 'what makes a strong password',
-    ua: 'що робить пароль сильним',
+    uk: 'що робить пароль сильним',
     de: 'was ein starkes Passwort ausmacht',
     fr: 'ce qui fait un mot de passe solide',
     es: 'qué hace que una contraseña sea fuerte',
@@ -183,7 +183,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'apply-entropy-principles': {
     en: 'apply entropy principles to generation',
-    ua: 'застосуйте принципи ентропії під час генерації',
+    uk: 'застосуйте принципи ентропії під час генерації',
     de: 'wendet Entropieprinzipien bei der Generierung an',
     fr: 'appliquez les principes d’entropie à la génération',
     es: 'aplica principios de entropía a la generación',
@@ -197,7 +197,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'avoid-mistakes-while-generating': {
     en: 'avoid those mistakes while generating',
-    ua: 'уникайте цих помилок під час генерації',
+    uk: 'уникайте цих помилок під час генерації',
     de: 'vermeide diese Fehler bei der Generierung',
     fr: 'évitez ces erreurs lors de la génération',
     es: 'evita esos errores al generar',
@@ -211,7 +211,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'standardize-storage-policies': {
     en: 'standardize storage policies',
-    ua: 'стандартизувати політики зберігання',
+    uk: 'стандартизувати політики зберігання',
     de: 'Speicherungsrichtlinien standardisieren',
     fr: 'standardisez les politiques de stockage',
     es: 'estandariza las políticas de almacenamiento',
@@ -225,7 +225,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'generate-before-saving': {
     en: 'generate before saving to a vault',
-    ua: 'генеруйте перед збереженням у сховище',
+    uk: 'генеруйте перед збереженням у сховище',
     de: 'generiere vor dem Speichern im Tresor',
     fr: 'générez avant d’enregistrer dans un coffre',
     es: 'genera antes de guardar en una bóveda',
@@ -239,7 +239,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'manage-entropy-rich-passphrases': {
     en: 'manage entropy-rich passphrases',
-    ua: 'керуйте пасфразами з великою ентропією',
+    uk: 'керуйте пасфразами з великою ентропією',
     de: 'verwalte Passphrasen mit hoher Entropie',
     fr: 'gérez des phrases secrètes à haute entropie',
     es: 'gestiona frases de contraseña con alta entropía',
@@ -253,7 +253,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'organize-generator-for-teams': {
     en: 'organize generator usage for teams',
-    ua: 'організуйте використання генератора для команд',
+    uk: 'організуйте використання генератора для команд',
     de: 'organisiere die Generatornutzung für Teams',
     fr: 'organisez l’utilisation du générateur pour les équipes',
     es: 'organiza el uso del generador para equipos',
@@ -267,7 +267,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'add-mfa-rules': {
     en: 'add MFA rules to your policy',
-    ua: 'додайте правила MFA до політики',
+    uk: 'додайте правила MFA до політики',
     de: 'füge MFA-Regeln zu deiner Richtlinie hinzu',
     fr: 'ajoutez des règles MFA à votre politique',
     es: 'agrega reglas de MFA a tu política',
@@ -281,7 +281,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'compare-pci-with-nist': {
     en: 'compare PCI with NIST',
-    ua: 'порівняйте PCI з NIST',
+    uk: 'порівняйте PCI з NIST',
     de: 'vergleiche PCI mit NIST',
     fr: 'comparez PCI à NIST',
     es: 'compara PCI con NIST',
@@ -295,7 +295,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'build-pci-policies': {
     en: 'build policies that meet PCI',
-    ua: 'побудуйте політики відповідно до PCI',
+    uk: 'побудуйте політики відповідно до PCI',
     de: 'erstelle Richtlinien, die PCI erfüllen',
     fr: 'construisez des politiques conformes à PCI',
     es: 'construye políticas que cumplan PCI',
@@ -309,7 +309,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'restore-pci-compliance': {
     en: 'restore PCI compliance',
-    ua: 'відновіть відповідність PCI',
+    uk: 'відновіть відповідність PCI',
     de: 'stelle die PCI-Konformität wieder her',
     fr: 'restaurez la conformité PCI',
     es: 'restaura el cumplimiento PCI',
@@ -323,7 +323,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'align-response-with-nist': {
     en: 'align your response with NIST',
-    ua: 'узгодьте реакцію з NIST',
+    uk: 'узгодьте реакцію з NIST',
     de: 'stimmen Sie Ihre Reaktion mit NIST ab',
     fr: 'alignez votre réponse sur NIST',
     es: 'alinear tu respuesta con NIST',
@@ -337,7 +337,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'restore-controls-after-incident': {
     en: 'restore controls after an incident',
-    ua: 'відновіть контролі після інциденту',
+    uk: 'відновіть контролі після інциденту',
     de: 'stelle Kontrollen nach einem Vorfall wieder her',
     fr: 'rétablissez les contrôles après un incident',
     es: 'restaura controles tras un incidente',
@@ -351,7 +351,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'reconfigure-mfa-after-breach': {
     en: 'reconfigure MFA after a breach',
-    ua: 'переналаштуйте MFA після витоку',
+    uk: 'переналаштуйте MFA після витоку',
     de: 'konfiguriere MFA nach einem Verstoß neu',
     fr: 'reconfigurez la MFA après une violation',
     es: 'reconfigura el MFA después de una brecha',
@@ -365,7 +365,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'mfa-helps-breach-recovery': {
     en: 'MFA plays into breach recovery',
-    ua: 'MFA допомагає відновитись після витоку',
+    uk: 'MFA допомагає відновитись після витоку',
     de: 'MFA unterstützt die Wiederherstellung nach einem Verstoß',
     fr: 'le MFA aide la reprise après un incident',
     es: 'MFA ayuda en la recuperación tras una brecha',
@@ -379,7 +379,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'pair-mfa-with-better-passwords': {
     en: 'pair MFA with better password habits',
-    ua: 'поєднайте MFA з кращими звичками паролів',
+    uk: 'поєднайте MFA з кращими звичками паролів',
     de: 'kombiniere MFA mit besseren Passwortgewohnheiten',
     fr: 'associez MFA à de meilleures habitudes de mot de passe',
     es: 'combina MFA con hábitos de contraseña mejores',
@@ -393,7 +393,7 @@ const INTERLINK_ANCHOR_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   'include-mfa-in-policy': {
     en: 'include MFA in your policy',
-    ua: 'включіть MFA у вашу політику',
+    uk: 'включіть MFA у вашу політику',
     de: 'füge MFA in deine Richtlinie ein',
     fr: 'intégrez MFA à votre politique',
     es: 'incluye MFA en tu política',

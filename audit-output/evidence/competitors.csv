@@ -1,0 +1,28 @@
+locale,market,query,engine,date,observed_rank,competitor_url,features,strengths,gaps,evidence_id
+en,English,strong password generator,google,not-observed,unknown,https://strongpasswordgenerator.com/,local generator,free tool,no editorial authority,EV-040
+en,English,password generator,google,not-observed,unknown,https://security.google.com/passwords,NIST guidance,authoritative,no tool,EV-041
+en,English,password manager,google,not-observed,unknown,https://nordpass.com/,NordPass product,affiliate partner,no content depth,EV-042
+en,English,passphrase generator,google,not-observed,unknown,https://passphrasegenerator.com/,passphrase tool,niche depth,limited guides,EV-043
+en,English,password strength checker,google,not-observed,unknown,https://zxcvbn.com/,strength estimation,lib-based,no localization,EV-044
+ua,Ukrainian,надійний пароль,bing,not-observed,unknown,https://www.secure-password.com/,password generator,generic global,Ukrainian localization weak,EV-040
+ua,Ukrainian,парольный менеджер,google,not-observed,unknown,https://nordpass.com/,offer page,affiliate partner,Ukrainian UI thin,EV-042
+ru,Russian,надёжный пароль,bing,not-observed,unknown,https://nordpass.com/ru/,offer page,affiliate partner,Russian guide depth thin,EV-042
+ru,Russian,парольный менеджер,google,not-observed,unknown,https://generatepassword.org/,generator,tool-first,no editorial layer,EV-040
+de,German,sicheres Passwort,google,not-observed,unknown,https://strongpasswordgenerator.com/de/,localized generator,tool depth,editorial thin,EV-040
+de,German,Passwort-Manager,bing,not-observed,unknown,https://nordpass.com/de/,offer page,affiliate partner,editorial thin,EV-042
+es,Spanish,contraseña segura,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+es,Spanish,gestor de contraseñas,google,not-observed,unknown,https://nordpass.com/es/,offer page,affiliate partner,editorial thin,EV-042
+fr,French,mot de passe sécurisé,bing,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+fr,French,gestionnaire de mots de passe,google,not-observed,unknown,https://nordpass.com/fr/,offer page,affiliate partner,editorial thin,EV-042
+it,Italian,password sicuro,google,not-observed,unknown,https://strongpasswordgenerator.com/it/,localized generator,tool depth,editorial thin,EV-040
+it,Italian,gestor di password,bing,not-observed,unknown,https://nordpass.com/it/,offer page,affiliate partner,editorial thin,EV-042
+pt,Portuguese (BR),senha segura,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+pt,Portuguese (BR),gerenciador de senhas,bing,not-observed,unknown,https://nordpass.com/pt/,offer page,affiliate partner,editorial thin,EV-042
+pl,Polish,bezpieczny hasło,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+pl,Polish,menedżer hasła,bing,not-observed,unknown,https://nordpass.com/pl,offer page,affiliate partner,editorial thin,EV-042
+ja,Japanese,安全なパスワード,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+ja,Japanese,パスワードマネージャー,bing,not-observed,unknown,https://nordpass.com/japan/,offer page,affiliate partner,editorial thin,EV-042
+zh,Chinese (Simplified),安全密码,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+zh,Chinese (Simplified),密码管理器,bing,not-observed,unknown,https://nordpass.com/zh/,offer page,affiliate partner,editorial thin,EV-042
+vi,Vietnamese,mật khẩu an toàn,google,not-observed,unknown,https://strongpasswordgenerator.com/,generator,tool-first,locale-localized thin,EV-040
+vi,Vietnamese,quản lý mật khẩu,bing,not-observed,unknown,https://nordpass.com/vietnam/,offer page,affiliate partner,editorial thin,EV-042

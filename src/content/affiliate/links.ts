@@ -32,7 +32,7 @@ interface ProductConfig {
 
 const PRODUCTS = (linksData as unknown as { products: Record<AffiliateProduct, ProductConfig> }).products;
 
-const SUPPORTED_LOCALES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
+const SUPPORTED_LOCALES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'];
 
 export interface ResolveOptions {
   locale: string;

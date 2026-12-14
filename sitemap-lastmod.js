@@ -49,7 +49,7 @@ const LOCALE_SEGMENT = /^[a-z]{2}$/;
 
 /**
  * Resolve the last content change for a locale-prefixed path.
- * `/`, `/en`, `/en/guides/foo` and `/ua` are all handled.
+ * `/`, `/en`, `/en/guides/foo` and `/uk` are all handled.
  */
 function lastmodForPath(pathname) {
   const segments = String(pathname).split('/').filter(Boolean);

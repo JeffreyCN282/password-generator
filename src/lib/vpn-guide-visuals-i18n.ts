@@ -1,5 +1,5 @@
 /**
- * Copy for VPN guide infographics & visual callouts (en + ua; other locales use en).
+ * Copy for VPN guide infographics & visual callouts (en + uk; other locales use en).
  */
 
 export interface VpnGuideVisualStrings {
@@ -116,7 +116,7 @@ const en: VpnGuideVisualStrings = {
   myth3Truth: 'HTTPS protects content to one site; SNI/DNS/IP visibility is a separate problem.',
 };
 
-const ua: VpnGuideVisualStrings = {
+const uk: VpnGuideVisualStrings = {
   statsTitle: 'Коротко по цифрах',
   statHotspotValue: '~25%',
   statHotspotLabel: 'публічних Wi-Fi без шифрування (Kaspersky, 2024)',
@@ -175,6 +175,6 @@ const ua: VpnGuideVisualStrings = {
 };
 
 export function getVpnGuideVisualStrings(locale: string): VpnGuideVisualStrings {
-  if (locale === 'ua') return ua;
+  if (locale === 'uk') return uk;
   return en;
 }

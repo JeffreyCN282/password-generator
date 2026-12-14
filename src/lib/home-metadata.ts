@@ -3,13 +3,13 @@ import seoData from '@/components/SeoData';
 
 export const BASE_URL = 'https://www.generatepasswordto.me';
 
-export const SUPPORTED_LANGS = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
+export const SUPPORTED_LANGS = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
 
-export const HREFLANG_MAP: Record<string, string> = { ua: 'uk' };
+export const HREFLANG_MAP: Record<string, string> = {};
 
 export const OG_LOCALE_MAP: Record<string, string> = {
   en: 'en_US',
-  ua: 'uk_UA',
+  uk: 'uk_UA',
   es: 'es_ES',
   fr: 'fr_FR',
   de: 'de_DE',
@@ -32,7 +32,7 @@ const DEFAULT_META_DESCRIPTION = 'Generate strong, secure passwords quickly with
 
 export const HTML_LANG_MAP: Record<string, string> = {
   en: 'en',
-  ua: 'uk',
+  uk: 'uk',
   es: 'es',
   fr: 'fr',
   de: 'de',
@@ -49,7 +49,7 @@ export const HTML_LANG_MAP: Record<string, string> = {
 // truncates the phrase mid-word in SERPs.
 const localizedMetaTitles: Record<string, string> = {
   en: 'Strong Random Password Generator',
-  ua: 'Генератор надійних паролів онлайн',
+  uk: 'Генератор надійних паролів онлайн',
   es: 'Generador de contraseñas seguras',
   fr: 'Générateur de mots de passe forts',
   de: 'Sicherer Passwort-Generator',
@@ -64,7 +64,7 @@ const localizedMetaTitles: Record<string, string> = {
 
 const localizedMetaDescriptions: Record<string, string> = {
   en: 'Free online password generator: create strong, random passwords or memorable passphrases that meet NIST 800-63B. Generated locally in your browser, nothing is sent to a server.',
-  ua: 'Безкоштовний генератор паролів онлайн: створюйте надійні випадкові паролі або парольні фрази за NIST 800-63B. Генерація локально у браузері, дані не надсилаються.',
+  uk: 'Безкоштовний генератор паролів онлайн: створюйте надійні випадкові паролі або парольні фрази за NIST 800-63B. Генерація локально у браузері, дані не надсилаються.',
   es: 'Generador de contraseñas online gratis: crea contraseñas aleatorias seguras o frases memorables según NIST 800-63B. Generado en tu navegador, sin enviar datos.',
   fr: 'Générateur de mots de passe gratuit : créez des mots de passe forts et aléatoires ou des phrases secrètes selon NIST 800-63B. Généré dans votre navigateur.',
   de: 'Kostenloser Passwort-Generator: starke, zufällige Passwörter oder merkbare Passphrasen nach NIST 800-63B. Lokal im Browser erzeugt – ohne Speicherung.',
@@ -119,7 +119,7 @@ export function getLocalizedMetaDescription(locale: string): string {
  * Home / generator metadata (canonical, OG, Twitter, icons). Used by `[locale]/layout` and root `app/page`.
  */
 export function buildHomeMetadata(locale: string): Metadata {
-  const canonical = locale === 'en' ? BASE_URL : `${BASE_URL}/${locale}`.replace(/\/$/, '');
+  const canonical = locale === 'en' ? `${BASE_URL}/en` : `${BASE_URL}/${locale}`.replace(/\/$/, '');
 
   const metaTitle = localizedMetaTitles[locale]
     ? buildMetaTitle(localizedMetaTitles[locale])
@@ -157,9 +157,9 @@ export function buildHomeMetadata(locale: string): Metadata {
       canonical,
       languages: {
         ...Object.fromEntries(
-          SUPPORTED_LANGS.map((lang) => [HREFLANG_MAP[lang] || lang, lang === 'en' ? BASE_URL : `${BASE_URL}/${lang}`])
+          SUPPORTED_LANGS.map((lang) => [HREFLANG_MAP[lang] || lang, lang === 'en' ? `${BASE_URL}/en` : `${BASE_URL}/${lang}`])
         ),
-        'x-default': BASE_URL,
+        'x-default': `${BASE_URL}/en`,
       },
     },
     openGraph: {

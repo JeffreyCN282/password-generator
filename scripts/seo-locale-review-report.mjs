@@ -10,10 +10,10 @@
  */
 import fs from 'node:fs';
 
-const locales = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const locales = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
 const languageNames = {
   en: 'English',
-  ua: 'Ukrainian',
+  uk: 'Ukrainian',
   es: 'Spanish',
   fr: 'French',
   de: 'German',

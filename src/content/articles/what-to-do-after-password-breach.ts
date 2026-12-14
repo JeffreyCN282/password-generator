@@ -88,7 +88,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Що робити після витоку пароля: покрокове відновлення',
   excerpt:
     'Ваші облікові дані потрапили у витік даних. Ось покроковий план реагування: зміна паролів, моніторинг, налаштування MFA та стратегії довгострокового захисту.',

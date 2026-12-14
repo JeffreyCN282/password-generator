@@ -418,6 +418,7 @@ export default function PasswordGenerator({ language }: PasswordGeneratorProps) 
           locale={language}
           open={saveModalOpen}
           onClose={() => setSaveModalOpen(false)}
+          password={passwords[0]}
         />
       </div>
       {/* Pinned to the viewport bottom (portal) once a password exists and cookie consent is settled. */}

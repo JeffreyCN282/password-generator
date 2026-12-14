@@ -1,6 +1,6 @@
 const GUIDE_UI_DICTIONARY = {
   en: { home: 'Home', guides: 'Guides', guidesTitle: 'Security Guides', readGuide: 'Read guide' },
-  ua: { home: 'Головна', guides: 'Гайди', guidesTitle: 'Гайди з безпеки', readGuide: 'Читати гід' },
+  uk: { home: 'Головна', guides: 'Гайди', guidesTitle: 'Гайди з безпеки', readGuide: 'Читати гід' },
   es: { home: 'Inicio', guides: 'Guías', guidesTitle: 'Guías de seguridad', readGuide: 'Leer guía' },
   fr: { home: 'Accueil', guides: 'Guides', guidesTitle: 'Guides de sécurité', readGuide: 'Lire le guide' },
   de: { home: 'Start', guides: 'Leitfäden', guidesTitle: 'Sicherheitsleitfäden', readGuide: 'Leitfaden lesen' },
@@ -27,7 +27,7 @@ const GUIDE_CATEGORY_DICTIONARY = {
     implementation: 'Implementation',
     'incident-response': 'Incident response',
   },
-  ua: {
+  uk: {
     'security-basics': 'Основи безпеки',
     policy: 'Політики',
     implementation: 'Впровадження',

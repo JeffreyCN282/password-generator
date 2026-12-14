@@ -21,7 +21,7 @@ export default function NavigationProgress() {
   const displayLocale = pendingLocale || locale;
   const loadingLabel: Record<string, string> = {
     en: 'Loading...',
-    ua: 'Завантаження...',
+    uk: 'Завантаження...',
     es: 'Cargando...',
     fr: 'Chargement...',
     de: 'Wird geladen...',

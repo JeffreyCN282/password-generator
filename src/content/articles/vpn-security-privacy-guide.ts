@@ -103,7 +103,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Як VPN підсилює вашу онлайн-безпеку у 2026 році',
   excerpt:
     'Більшість людей вважають, що надійного пароля достатньо. Це не так. Без VPN ваш трафік можуть перехопити у публічних мережах, провайдер логує кожен сайт, а реальна IP-адреса розкриває ваше місцезнаходження.',

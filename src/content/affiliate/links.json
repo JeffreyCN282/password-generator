@@ -26,7 +26,7 @@
         "pl": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
         "ja": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
         "zh": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
-        "ua": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616"
+        "uk": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616"
       },
       "byGeo": {}
     },
@@ -37,7 +37,12 @@
       "byLocale": {
         "en": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616&url_id=24599",
         "it": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616&url_id=24656",
-        "es": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616&url_id=24657"
+        "es": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616&url_id=24657",
+        "ru": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
+        "pl": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
+        "ja": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
+        "zh": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616",
+        "uk": "https://go.nordvpn.net/aff_c?offer_id=488&aff_id=146616"
       },
       "byGeo": {}
     },
@@ -56,7 +61,7 @@
         "ru": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=146616&url_id=6",
         "ja": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=146616",
         "zh": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=146616",
-        "ua": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=146616"
+        "uk": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=146616"
       },
       "byGeo": {
         "CN": "https://go.nordvpn.net/aff_c?offer_id=153&aff_id=146616&url_id=2777",

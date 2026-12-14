@@ -15,8 +15,15 @@ test('internal /cjk URLs are dropped (the proxy redirects them to /zh and /ja)',
   assert.ok(await config.transform(config, '/zh/guides'));
 });
 
-test('password-statistics-2026 is listed only for en, ua and vi', async () => {
+test('root / is excluded (redirects to /en); /en is canonical', async () => {
+  assert.equal(await config.transform(config, '/'), null);
+  const urls = (await config.additionalPaths(config)).map((e) => e.loc);
+  assert.ok(urls.includes('/en'));
+  assert.ok(!urls.includes('/'));
+});
+
+test('password-statistics-2026 is listed for all 12 locales', async () => {
   const urls = (await config.additionalPaths(config)).map((e) => e.loc);
   const stats = urls.filter((loc) => loc.endsWith('/password-statistics-2026')).sort();
-  assert.deepEqual(stats, ['/en/', '/ua/', '/vi/'].map((l) => `${l.slice(0, -1)}/password-statistics-2026`));
+  assert.deepEqual(stats, ['de', 'en', 'es', 'fr', 'it', 'ja', 'pl', 'pt', 'ru', 'uk', 'vi', 'zh'].map((l) => `/${l}/password-statistics-2026`));
 });

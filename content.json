@@ -160,7 +160,7 @@
   },
   {
     "slug": "how-to-create-strong-passwords",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/how-to-create-strong-passwords.webp",
     "category": "security-basics",
     "readingMinutes": 14,
@@ -2003,7 +2003,7 @@
   },
   {
     "slug": "password-manager-vs-manual-storage",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/password-manager-vs-manual-storage.webp",
     "category": "security-basics",
     "readingMinutes": 14,
@@ -3069,7 +3069,7 @@
   },
   {
     "slug": "passphrase-vs-password-entropy",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/passphrase-vs-password-entropy.webp",
     "category": "implementation",
     "readingMinutes": 11,
@@ -4401,7 +4401,7 @@
   },
   {
     "slug": "nist-800-63b-password-rules",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/nist-800-63b-password-rules.webp",
     "category": "policy",
     "readingMinutes": 13,
@@ -5592,7 +5592,7 @@
   },
   {
     "slug": "pci-dss-password-requirements",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/pci-dss-password-requirements.webp",
     "category": "policy",
     "readingMinutes": 12,
@@ -6697,7 +6697,7 @@
   },
   {
     "slug": "what-to-do-after-password-breach",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/what-to-do-after-password-breach.webp",
     "category": "incident-response",
     "readingMinutes": 12,
@@ -7677,7 +7677,7 @@
   },
   {
     "slug": "two-factor-authentication-basics",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/two-factor-authentication-basics.webp",
     "category": "security-basics",
     "readingMinutes": 11,
@@ -8701,7 +8701,7 @@
   },
   {
     "slug": "common-password-mistakes",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/common-password-mistakes.webp",
     "category": "security-basics",
     "readingMinutes": 13,
@@ -9881,7 +9881,7 @@
   },
   {
     "slug": "team-password-policy-template",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/team-password-policy-template.webp",
     "category": "implementation",
     "readingMinutes": 14,
@@ -11105,7 +11105,7 @@
   },
   {
     "slug": "secure-password-generator-guide",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/secure-password-generator-guide.webp",
     "category": "implementation",
     "readingMinutes": 12,
@@ -12360,7 +12360,7 @@
   },
   {
     "slug": "vpn-security-privacy-guide",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/vpn-security-privacy-guide.webp",
     "category": "security-basics",
     "readingMinutes": 16,
@@ -13607,7 +13607,7 @@
   },
   {
     "slug": "wifi-password-guide",
-    "locale": "ua",
+    "locale": "uk",
     "image": "/images/guides/wifi-password-guide.webp",
     "category": "security-basics",
     "readingMinutes": 11,

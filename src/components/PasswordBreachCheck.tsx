@@ -17,7 +17,7 @@ function t(key: string, language: string): string {
 /* Post-result CTA copy (kept local to avoid touching the shared lang.json). */
 const CTA_TITLE: Record<string, string> = {
   en: 'Keep passwords in one place and audit them automatically.',
-  ua: 'Тримайте паролі в одному місці й перевіряйте їх автоматично.',
+  uk: 'Тримайте паролі в одному місці й перевіряйте їх автоматично.',
   es: 'Guarda tus contraseñas en un solo lugar y audítalas automáticamente.',
   fr: 'Gardez vos mots de passe au même endroit et auditez-les automatiquement.',
   de: 'Bewahren Sie Passwörter an einem Ort auf und prüfen Sie sie automatisch.',
@@ -31,7 +31,7 @@ const CTA_TITLE: Record<string, string> = {
 
 const CTA_BUTTON: Record<string, string> = {
   en: 'See password managers',
-  ua: 'Обрати менеджер',
+  uk: 'Обрати менеджер',
   es: 'Ver gestores',
   fr: 'Voir les gestionnaires',
   de: 'Passwort-Manager ansehen',
@@ -48,7 +48,7 @@ const CTA_BUTTON: Record<string, string> = {
 /* Data-source attribution (trust block): HIBP and Troy Hunt. */
 const SOURCE_LABEL: Record<string, string> = {
   en: 'Data source',
-  ua: 'Джерело даних',
+  uk: 'Джерело даних',
   es: 'Origen de los datos',
   fr: 'Source des données',
   de: 'Datenquelle',
@@ -62,7 +62,7 @@ const SOURCE_LABEL: Record<string, string> = {
 
 const SOURCE_DESC: Record<string, string> = {
   en: 'Powered by the open Pwned Passwords database: billions of real credentials surfaced in public data breaches.',
-  ua: 'Працює на відкритій базі Pwned Passwords: мільярди справжніх паролів, викритих у публічних витоках даних.',
+  uk: 'Працює на відкритій базі Pwned Passwords: мільярди справжніх паролів, викритих у публічних витоках даних.',
   es: 'Funciona con la base abierta Pwned Passwords: miles de millones de contraseñas reales filtradas en fugas públicas de datos.',
   fr: 'Fonctionne avec la base ouverte Pwned Passwords : des milliards de mots de passe réels révélés par des fuites publiques de données.',
   de: 'Basiert auf der offenen Pwned-Passwords-Datenbank – Milliarden echter Passwörter aus öffentlich bekannten Datenschutzlecks.',
@@ -76,7 +76,7 @@ const SOURCE_DESC: Record<string, string> = {
 
 const AUTHOR_BIO: Record<string, string> = {
   en: 'Australian security researcher, founder of Have I Been Pwned (2013), Microsoft MVP. Firefox Monitor, 1Password Watchtower and Microsoft Edge rely on HIBP data.',
-  ua: 'Австралійський дослідник безпеки, засновник Have I Been Pwned (2013), Microsoft MVP. Дані HIBP використовують Firefox Monitor, 1Password Watchtower і Microsoft Edge.',
+  uk: 'Австралійський дослідник безпеки, засновник Have I Been Pwned (2013), Microsoft MVP. Дані HIBP використовують Firefox Monitor, 1Password Watchtower і Microsoft Edge.',
   es: 'Investigador de seguridad australiano, fundador de Have I Been Pwned (2013), Microsoft MVP. Firefox Monitor, 1Password Watchtower y Microsoft Edge usan datos de HIBP.',
   fr: 'Chercheur en sécurité australien, fondateur de Have I Been Pwned (2013), Microsoft MVP. Firefox Monitor, 1Password Watchtower et Microsoft Edge utilisent les données HIBP.',
   de: 'Australischer Security-Forscher, Gründer von Have I Been Pwned (2013), Microsoft MVP. Firefox Monitor, 1Password Watchtower und Microsoft Edge nutzen HIBP-Daten.',
@@ -90,7 +90,7 @@ const AUTHOR_BIO: Record<string, string> = {
 
 const AUTHOR_ALT: Record<string, string> = {
   en: 'Troy Hunt, founder of Have I Been Pwned',
-  ua: 'Трой Хант, засновник Have I Been Pwned',
+  uk: 'Трой Хант, засновник Have I Been Pwned',
   es: 'Troy Hunt, fundador de Have I Been Pwned',
   fr: 'Troy Hunt, fondateur de Have I Been Pwned',
   de: 'Troy Hunt, Gründer von Have I Been Pwned',

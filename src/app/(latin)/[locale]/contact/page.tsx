@@ -9,8 +9,8 @@ import { homeHref } from '@/lib/locale-links';
 
 const baseUrl = 'https://www.generatepasswordto.me';
 const contactEmail = 'support@generatepasswordto.me';
-const supportedLangs = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
-const hreflangMap: Record<string, string> = { ua: 'uk' };
+const supportedLangs = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'];
+const hreflangMap: Record<string, string> = { uk: 'uk' };
 
 export const runtime = 'nodejs';
 export const revalidate = 3600;

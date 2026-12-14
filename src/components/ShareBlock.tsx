@@ -133,7 +133,7 @@ export default function ShareBlock({
         copyMarkdown: 'Copy Markdown',
         email: 'Share via Email',
       },
-      ua: {
+      uk: {
         share: 'Поділитись',
         help: 'Допоможіть іншим знайти надійні паролі',
         snippet: 'Генеруйте надійні та безпечні паролі миттєво.',

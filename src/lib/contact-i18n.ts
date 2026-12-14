@@ -49,7 +49,7 @@ export const CONTACT_COPY: Record<string, ContactCopy> = {
       },
     ],
   },
-  ua: {
+  uk: {
     intro:
       'Ця сторінка для питань про генератор, приватність, виправлення контенту, партнерство або повідомлень про вразливості. Ми читаємо кожне повідомлення і зазвичай відповідаємо протягом 1–3 робочих днів. Будь ласка, не надсилайте справжні паролі, коди відновлення чи інші секрети.',
     before:
@@ -469,7 +469,7 @@ export const CONTACT_COPY: Record<string, ContactCopy> = {
 
 export const FAQ_TITLE: Record<string, string> = {
   en: 'Frequently asked questions',
-  ua: 'Часті запитання',
+  uk: 'Часті запитання',
   ru: 'Частые вопросы',
   es: 'Preguntas frecuentes',
   fr: 'Questions fréquentes',

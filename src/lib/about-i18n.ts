@@ -11,7 +11,7 @@ export const ABOUT_COPY: Record<string, AboutCopy> = {
       'Generate Password To Me is a free, browser-based password generator. It exists to make strong, unique passwords easy to create without sending anything to a server. The guides cover the standards behind the advice, and this page explains what the project is, how it works, and how to reach us.',
     contact: 'Questions, corrections, or security reports:',
   },
-  ua: {
+  uk: {
     title: 'Про Generate Password To Me',
     intro:
       'Generate Password To Me це безкоштовний генератор паролів, який працює у браузері. Його мета допомогти створювати надійні унікальні паролі, не передаючи дані на сервер. У довідниках пояснено стандарти, на яких ґрунтуються поради, а на цій сторінці розказано, що це за проєкт, як він працює і як з нами зв’язатися.',

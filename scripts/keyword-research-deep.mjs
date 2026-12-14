@@ -21,7 +21,7 @@
  *
  * Usage:
  *   npm run keywords:deep
- *   node scripts/keyword-research-deep.mjs --locales=en,ua --min=1200
+ *   node scripts/keyword-research-deep.mjs --locales=en,uk --min=1200
  *   node scripts/keyword-research-deep.mjs --rounds=2 --refresh
  *
  * NOTE: this collects real autocomplete queries, not search volumes. The
@@ -68,8 +68,8 @@ const LOCALES = {
     match: (n) => /password|passphrase|pass word|\bpwd\b|passkey/.test(n),
     suffixes: LATIN_SUFFIXES,
   },
-  ua: {
-    label: 'Ukrainian', hl: 'uk', gl: 'ua', bing: 'uk-UA',
+  uk: {
+    label: 'Ukrainian', hl: 'uk', gl: 'uk', bing: 'uk-UK',
     seeds: [
       'генератор паролів', 'надійний пароль', 'пароль онлайн', 'згенерувати пароль',
       'придумати пароль', 'менеджер паролів', 'парольна фраза',
@@ -210,7 +210,7 @@ const LOCALES = {
 };
 
 // Locales most likely to need the deepest coverage.
-const TARGETS = { en: 2500, ua: 2000, ru: 1800, _default: 1200 };
+const TARGETS = { en: 2500, uk: 2000, ru: 1800, _default: 1200 };
 
 const ALLOW_ADJACENT =
   /(2fa|mfa|otp|totp|authenticator|passkey|passwordless|have i been pwned|breach|leak|pwned|wifi|router|wi-fi)/i;
@@ -764,7 +764,7 @@ function writeOutputs(results) {
   fs.writeFileSync(path.join(OUT_DIR, 'README.md'), renderReadme(results, totals, allRows));
   fs.writeFileSync(path.join(OUT_DIR, 'cluster-matrix.csv'), renderMatrix(results));
 
-  const hreflang = { ua: 'uk', pt: 'pt-BR', zh: 'zh-CN' };
+  const hreflang = { uk: 'uk', pt: 'pt-BR', zh: 'zh-CN' };
   const languageRows = Object.entries(results).map(([code, data]) => ({
     code,
     language: data.label,
@@ -835,7 +835,7 @@ function renderReadme(results, totals, allRows) {
     );
   }
   lines.push('');
-  lines.push('Every locale in the site is covered. Codes follow the app (`ua`, not `uk`); exported hreflang equivalents: `ua → uk`, `pt → pt-BR`, `zh → zh-CN`. Per-language slices are in `locales/<code>.csv`; `languages.csv` is the index.');
+  lines.push('Every locale in the site is covered. Codes follow the app (`uk`, not `uk`); exported hreflang equivalents: `uk → uk`, `pt → pt-BR`, `zh → zh-CN`. Per-language slices are in `locales/<code>.csv`; `languages.csv` is the index.');
   lines.push('');
   lines.push('## Method');
   lines.push('');
@@ -927,7 +927,7 @@ function renderReadme(results, totals, allRows) {
   lines.push('npm run keywords:cloud           # weighted term/bigram cloud');
   lines.push('```');
   lines.push('');
-  lines.push('Useful flags: `--locales=en,ua`, `--min=1500`, `--rounds=2`, `--refresh`, `--heads=30`.');
+  lines.push('Useful flags: `--locales=en,uk`, `--min=1500`, `--rounds=2`, `--refresh`, `--heads=30`.');
   lines.push('');
   return lines.join('\n');
 }

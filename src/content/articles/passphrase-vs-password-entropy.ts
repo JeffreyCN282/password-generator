@@ -108,7 +108,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Парольна фраза vs пароль: ентропія та безпека',
   excerpt:
     'Зрозумійте математику ентропії паролів та дізнайтеся, коли парольні фрази переважають традиційні паролі. Включає розрахунки ентропії, методологію Diceware та практичні рекомендації.',

@@ -105,7 +105,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Генератор паролів: повний гід з безпечної онлайн-генерації',
   excerpt:
     'Як налаштувати довжину пароля, набори символів та стандарти для безпечних згенерованих паролів. Охоплює CSPRNG, генерацію в браузері та найкращі практики генераторів без реєстрації.',

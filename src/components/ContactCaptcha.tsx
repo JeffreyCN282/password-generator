@@ -22,7 +22,7 @@ const CAPTCHA_COPY: Record<string, CaptchaCopy> = {
     success: 'Verified: contact email unlocked.',
     error: 'Captcha answer is incorrect. Please try again.',
   },
-  ua: {
+  uk: {
     prompt: "Щоб захистити сторінку контактів від ботів, розв'яжіть капчу.",
     question: 'Скільки буде {a} + {b}?',
     label: 'Відповідь',

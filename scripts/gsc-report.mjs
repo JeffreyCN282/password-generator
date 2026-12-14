@@ -172,7 +172,7 @@ async function buildReport(token) {
   }
 
   property.inspection = {};
-  for (const url of [`https://www.${DOMAIN_HINT}/`, `https://www.${DOMAIN_HINT}/ua`]) {
+  for (const url of [`https://www.${DOMAIN_HINT}/`, `https://www.${DOMAIN_HINT}/uk`]) {
     try {
       const res = await api(token, 'POST', 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
         inspectionUrl: url,

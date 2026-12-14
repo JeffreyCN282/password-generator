@@ -46,13 +46,20 @@ function readCountry(request: NextRequest): string | null {
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // The English home is canonical at `/`. `/en` is an internal alias; send
-  // direct requests to the canonical URL so sitemap, canonical and hreflang
-  // all describe one page. Rewrites do not re-enter the proxy, so `/` → `/en`
-  // below is unaffected.
-  if (pathname === '/en') {
+  // The English home is canonical at /en. `/` is a legacy alias; send direct
+  // requests to the canonical URL so sitemap, canonical and hreflang all
+  // describe one page. `/en` stays available as the canonical page.
+  if (pathname === '/') {
     const canonical = request.nextUrl.clone();
-    canonical.pathname = '/';
+    canonical.pathname = '/en';
+    return NextResponse.redirect(canonical, 301);
+  }
+
+  // `/ua` was the Ukrainian URL before the hreflang alignment to `uk`; send
+  // legacy direct requests to the canonical `/uk` URL.
+  if (pathname === '/ua' || pathname.startsWith('/ua/')) {
+    const canonical = request.nextUrl.clone();
+    canonical.pathname = pathname.replace(/^\/ua/, '/uk');
     return NextResponse.redirect(canonical, 301);
   }
 
@@ -64,13 +71,9 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(canonical, 301);
   }
 
-  // Root URL renders the English locale without changing the URL (the canonical
-  // home stays https://www.generatepasswordto.me), so `/` is rewritten to `/en`.
   // zh and ja keep their URLs and are rewritten onto the CJK root layout under /cjk.
   let response: NextResponse;
-  if (pathname === '/') {
-    response = NextResponse.rewrite(new URL('/en', request.url));
-  } else if (isCjkLocale(pathname.split('/')[1])) {
+  if (isCjkLocale(pathname.split('/')[1])) {
     const internal = request.nextUrl.clone();
     internal.pathname = `/cjk${pathname}`;
     response = NextResponse.rewrite(internal);

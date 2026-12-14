@@ -10,7 +10,7 @@ type StripCopy = { text: string; cta: string };
 
 const COPY: Record<string, StripCopy> = {
   en: { text: 'Don’t keep this password in a note. Store it encrypted.', cta: 'NordPass' },
-  ua: { text: 'Не зберігайте цей пароль у нотатках. Тримайте його зашифрованим.', cta: 'NordPass' },
+  uk: { text: 'Не зберігайте цей пароль у нотатках. Тримайте його зашифрованим.', cta: 'NordPass' },
   es: { text: 'No guardes esta contraseña en una nota. Guárdala cifrada.', cta: 'NordPass' },
   fr: { text: 'Ne gardez pas ce mot de passe dans une note. Stockez-le chiffré.', cta: 'NordPass' },
   de: { text: 'Speichern Sie dieses Passwort nicht in einer Notiz. Sondern verschlüsselt.', cta: 'NordPass' },

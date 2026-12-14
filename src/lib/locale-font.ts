@@ -2,7 +2,7 @@
  * Locale fonts for text rendered outside `.container.<locale>`.
  *
  * The site maps fonts per locale in `src/styles/index.css` with selectors such
- * as `.container.ua *`. Page content is inside that container, but dialogs are
+ * as `.container.uk *`. Page content is inside that container, but dialogs are
  * rendered through a portal directly under `<body>`, so they used to fall back
  * to the default Varela Round stack: Cyrillic then dropped to a system face and
  * CJK to the browser default, which no longer matched the rest of the page.
@@ -16,9 +16,9 @@
 /** Class that applies the locale font to the element and all of its children. */
 export function localeFontClass(locale: string | undefined | null): string {
   switch (locale) {
-    case 'ua':
+    case 'uk':
     case 'ru':
-      return 'locale-font-ua';
+      return 'locale-font-uk';
     case 'zh':
       return 'locale-font-zh';
     case 'ja':

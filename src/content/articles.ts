@@ -11,7 +11,7 @@ import * as securePasswordGeneratorGuide from './articles/secure-password-genera
 import * as vpnSecurityPrivacyGuide from './articles/vpn-security-privacy-guide';
 import * as wifiPasswordGuide from './articles/wifi-password-guide';
 
-export const SUPPORTED_CONTENT_LANGUAGES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
+export const SUPPORTED_CONTENT_LANGUAGES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
 
 export type ContentLanguage = (typeof SUPPORTED_CONTENT_LANGUAGES)[number];
 
@@ -48,7 +48,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: howToCreateStrongPasswords.en,
-      ua: howToCreateStrongPasswords.ua,
+      uk: howToCreateStrongPasswords.uk,
       es: howToCreateStrongPasswords.es,
       fr: howToCreateStrongPasswords.fr,
       de: howToCreateStrongPasswords.de,
@@ -69,7 +69,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: passwordManagerVsManualStorage.en,
-      ua: passwordManagerVsManualStorage.ua,
+      uk: passwordManagerVsManualStorage.uk,
       es: passwordManagerVsManualStorage.es,
       fr: passwordManagerVsManualStorage.fr,
       de: passwordManagerVsManualStorage.de,
@@ -90,7 +90,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: passphraseVsPasswordEntropy.en,
-      ua: passphraseVsPasswordEntropy.ua,
+      uk: passphraseVsPasswordEntropy.uk,
       es: passphraseVsPasswordEntropy.es,
       fr: passphraseVsPasswordEntropy.fr,
       de: passphraseVsPasswordEntropy.de,
@@ -111,7 +111,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: nist80063bPasswordRules.en,
-      ua: nist80063bPasswordRules.ua,
+      uk: nist80063bPasswordRules.uk,
       es: nist80063bPasswordRules.es,
       fr: nist80063bPasswordRules.fr,
       de: nist80063bPasswordRules.de,
@@ -132,7 +132,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: pciDssPasswordRequirements.en,
-      ua: pciDssPasswordRequirements.ua,
+      uk: pciDssPasswordRequirements.uk,
       es: pciDssPasswordRequirements.es,
       fr: pciDssPasswordRequirements.fr,
       de: pciDssPasswordRequirements.de,
@@ -153,7 +153,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: whatToDoAfterPasswordBreach.en,
-      ua: whatToDoAfterPasswordBreach.ua,
+      uk: whatToDoAfterPasswordBreach.uk,
       es: whatToDoAfterPasswordBreach.es,
       fr: whatToDoAfterPasswordBreach.fr,
       de: whatToDoAfterPasswordBreach.de,
@@ -174,7 +174,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: twoFactorAuthenticationBasics.en,
-      ua: twoFactorAuthenticationBasics.ua,
+      uk: twoFactorAuthenticationBasics.uk,
       es: twoFactorAuthenticationBasics.es,
       fr: twoFactorAuthenticationBasics.fr,
       de: twoFactorAuthenticationBasics.de,
@@ -195,7 +195,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: commonPasswordMistakes.en,
-      ua: commonPasswordMistakes.ua,
+      uk: commonPasswordMistakes.uk,
       es: commonPasswordMistakes.es,
       fr: commonPasswordMistakes.fr,
       de: commonPasswordMistakes.de,
@@ -216,7 +216,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: teamPasswordPolicyTemplate.en,
-      ua: teamPasswordPolicyTemplate.ua,
+      uk: teamPasswordPolicyTemplate.uk,
       es: teamPasswordPolicyTemplate.es,
       fr: teamPasswordPolicyTemplate.fr,
       de: teamPasswordPolicyTemplate.de,
@@ -237,7 +237,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: securePasswordGeneratorGuide.en,
-      ua: securePasswordGeneratorGuide.ua,
+      uk: securePasswordGeneratorGuide.uk,
       es: securePasswordGeneratorGuide.es,
       fr: securePasswordGeneratorGuide.fr,
       de: securePasswordGeneratorGuide.de,
@@ -258,7 +258,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: vpnSecurityPrivacyGuide.en,
-      ua: vpnSecurityPrivacyGuide.ua,
+      uk: vpnSecurityPrivacyGuide.uk,
       es: vpnSecurityPrivacyGuide.es,
       fr: vpnSecurityPrivacyGuide.fr,
       de: vpnSecurityPrivacyGuide.de,
@@ -282,7 +282,7 @@ export const ARTICLE_CATALOG: ArticleEntry[] = [
     author: 'GeneratePasswordTo Editorial Team',
     content: {
       en: wifiPasswordGuide.en,
-      ua: wifiPasswordGuide.ua,
+      uk: wifiPasswordGuide.uk,
       es: wifiPasswordGuide.es,
       fr: wifiPasswordGuide.fr,
       de: wifiPasswordGuide.de,
@@ -308,7 +308,7 @@ export function getArticleBySlug(slug: string): ArticleEntry | undefined {
  */
 export function getArticleContentLocale(article: ArticleEntry, locale: string): ContentLanguage | null {
   const normalized = String(locale || 'en').toLowerCase().split(/[-_]/)[0];
-  const candidate = normalized === 'uk' ? 'ua' : normalized;
+  const candidate = normalized === 'uk' ? 'uk' : normalized;
   return article.content[candidate as ContentLanguage] ? (candidate as ContentLanguage) : null;
 }
 

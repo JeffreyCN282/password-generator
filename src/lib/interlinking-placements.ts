@@ -1,7 +1,7 @@
 export const PLACEMENT_TRANSLATIONS: Record<string, Record<string, string>> = {
   intro: {
     en: 'Need-to-know reading',
-    ua: 'Обов’язкове для розуміння',
+    uk: 'Обов’язкове для розуміння',
     es: 'Lectura imprescindible',
     fr: 'Lecture essentielle',
     de: 'Wissenswert',
@@ -15,7 +15,7 @@ export const PLACEMENT_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   body: {
     en: 'Related guidance',
-    ua: 'Супутні матеріали',
+    uk: 'Супутні матеріали',
     es: 'Orientación relacionada',
     fr: 'Conseils associés',
     de: 'Verwandte Hinweise',
@@ -29,7 +29,7 @@ export const PLACEMENT_TRANSLATIONS: Record<string, Record<string, string>> = {
   },
   conclusion: {
     en: 'Next steps',
-    ua: 'Наступні кроки',
+    uk: 'Наступні кроки',
     es: 'Próximos pasos',
     fr: 'Étapes suivantes',
     de: 'Nächste Schritte',

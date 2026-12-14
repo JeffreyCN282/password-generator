@@ -51,7 +51,7 @@ const vpnAffiliateI18n: Record<string, VpnAffiliateStrings> = {
     ctaLearnMore: 'Learn More About NordVPN',
     disclosure: 'This is an affiliate link. If you subscribe through this link, we may earn a commission at no extra cost to you, and it helps keep this site free.',
   },
-  ua: {
+  uk: {
     heading: 'Доповніть надійний пароль перевіреним VPN',
     intro: 'Надійний пароль захищає ваші акаунти, але що щодо самого з\'єднання? У публічних Wi-Fi мережах або незахищених мережах зловмисники можуть перехопити трафік ще до того, як він дійде до сторінки входу.',
     introLine2: 'VPN шифрує все ваше інтернет-з\'єднання, приховуючи реальну IP-адресу та захищаючи дані від перехоплення, провайдерів та атак "людина посередині".',

@@ -1,5 +1,5 @@
 const GUIDE_LOCALE_MAP: Record<string, string> = {
-  ua: 'uk-UA',
+  uk: 'uk-UK',
   en: 'en-US',
   es: 'es-ES',
   fr: 'fr-FR',
@@ -27,7 +27,7 @@ const GUIDE_UI_COPY: Record<string, GuideUiCopy> = {
     authorLabel: 'Author',
     loadingLabel: 'Loading...',
   },
-  ua: {
+  uk: {
     minRead: (minutes) => `${minutes} хв читання`,
     updatedLabel: 'Оновлено',
     authorLabel: 'Автор',

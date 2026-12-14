@@ -1,4 +1,4 @@
-export const STATIC_PAGE_LOCALES = ['en', 'ua', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
+export const STATIC_PAGE_LOCALES = ['en', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'vi'] as const;
 
 export type StaticPageLocale = (typeof STATIC_PAGE_LOCALES)[number];
 
@@ -76,7 +76,7 @@ const COPY: Record<StaticPageLocale, StaticPageCopy> = {
     contactEmailLabel: 'Email',
     contactResponseLabel: 'Thời gian phản hồi thông thường: 1-3 ngày làm việc',
   },
-  ua: {
+  uk: {
     home: 'Головна',
     privacyPolicy: 'Політика конфіденційності',
     termsOfService: 'Умови використання',

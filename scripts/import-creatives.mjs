@@ -24,7 +24,7 @@ const ROOT = process.cwd();
 const BANNERS_JSON = path.join(ROOT, 'src/content/affiliate/banners.json');
 const PUBLIC_DIR = path.join(ROOT, 'public/affiliate');
 
-const LOCALES = ['en', 'ua', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'nl', 'ko', 'ar', 'tr', 'br'];
+const LOCALES = ['en', 'uk', 'uk', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'pl', 'nl', 'ko', 'ar', 'tr', 'br'];
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg']);
 
 const args = process.argv.slice(2);
@@ -71,7 +71,7 @@ function detectLocale(name) {
   const tokens = name.toLowerCase().replace(/\.[a-z0-9]+$/, '').split(/[^a-z]+/).filter(Boolean);
   for (const token of tokens) {
     if (token === 'br' || token === 'ptbr' || token === 'pt-br') return 'pt';
-    if (LOCALES.includes(token)) return token === 'uk' ? 'ua' : token;
+    if (LOCALES.includes(token)) return token === 'uk' ? 'uk' : token;
   }
   return 'en';
 }

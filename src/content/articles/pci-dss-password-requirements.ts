@@ -87,7 +87,7 @@ export const en: LocalizedArticleContent = {
   ],
 };
 
-export const ua: LocalizedArticleContent = {
+export const uk: LocalizedArticleContent = {
   title: 'Вимоги PCI DSS до паролів для команд у 2026 році',
   excerpt:
     'Що PCI DSS v4. 0 вимагає від контролю паролів та як привести робочий процес команди у відповідність без шкоди для зручності. Вимоги до аутентифікації, політики паролів та практичні стратегії впровадження.',

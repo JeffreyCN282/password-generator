@@ -23,7 +23,7 @@ const PATTERNS = {
     /\bultimately,?\s/gi, /\bessentially,?\s/gi, /\bbasically,?\s/gi, /very (?:important|secure|strong|simple)/gi,
     /could potentially/gi, /in order to/gi, /due to the fact that/gi, /has the ability to/gi,
   ],
-  ua: [
+  uk: [
     /варто (?:зазначити|відзначити)/gi, /важливо (?:зазначити|відзначити)/gi, /у сучасному (?:світі|цифровому)/gi,
     /в сучасному світі/gi, /не секрет/gi, /давайте розглянемо/gi, /ключов(?:ий|ого) (?:гравець|гравця)/gi,
     /відіграє (?:важливу|ключову) роль/gi, /у підсумку/gi, /таким чином/gi, /більше того/gi, /крім того/gi,

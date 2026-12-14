@@ -13,7 +13,7 @@ import GuideReadButton from '@/components/GuideReadButton';
 import NordPassAffiliatePromo from '@/components/affiliate/NordPassAffiliatePromo';
 
 const baseUrl = 'https://www.generatepasswordto.me';
-const hreflangMap: Record<string, string> = { ua: 'uk' };
+const hreflangMap: Record<string, string> = { uk: 'uk' };
 export const runtime = 'nodejs';
 export const revalidate = 3600;
 
@@ -22,7 +22,7 @@ const guidesMetaI18n: Record<string, { title: string; description: string }> = {
     title: 'Password Security Guides: Expert Articles & Best Practices',
     description: 'In-depth guides about password security, compliance standards (NIST, PCI DSS), breach recovery, 2FA setup, and account protection best practices.',
   },
-  ua: {
+  uk: {
     title: 'Гайди з безпеки паролів: експертні статті та найкращі практики',
     description: 'Детальні гайди з безпеки паролів, стандартів відповідності (NIST, PCI DSS), відновлення після витоків, налаштування 2FA та захисту акаунтів.',
   },
