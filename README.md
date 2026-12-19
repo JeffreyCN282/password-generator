@@ -13,13 +13,21 @@ A privacy-first password generator, breach checker, and password security tool b
 
 ## Demo
 
-![Generate Password To Me demo showing password generation, strength meter, and breach check](public/demo_preview_without_ads.gif)
+![Guided tour of the generator, breach check, and password security guides](public/demo_preview_without_ads.gif)
 
 ## Design
 
 [Open the PasswordGenerate design in Figma](https://www.figma.com/design/W6v02rZH7WvjzufLwf0e9i/PasswordGenerate?node-id=0-1&p=f&t=C5W1HR5ar0i38ejx-0)
 
-![PasswordGenerate Figma design reference](public/images/design_preview_767px.png)
+![Generator mockup with a strength rating, Copy button, length slider, quantity field, and character checkboxes](public/images/design_preview_767px.png)
+
+<!--
+Image accessibility notes for maintainers:
+- Demo GIF: describe the workflow rather than the individual animation frames.
+- Design screenshot: identify the controls, omitting the sample value.
+- Social preview (public/images/github-social-preview.png): when embedding the card,
+  use "Generate Password To Me: a browser password generator with strength and breach checks".
+-->
 
 ## Why This Project?
 
