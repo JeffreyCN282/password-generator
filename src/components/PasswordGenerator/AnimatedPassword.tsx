@@ -17,9 +17,20 @@ export default function AnimatedPassword({ length = 5 }: AnimatedPasswordProps) 
     const characters = ['*', 'A', 'B', 'C', '1', '2', '3', 'X', 'Y', 'Z', '9', '8', '7'];
     let charIndex = 0;
     let isPaused = false;
+    let pause: ReturnType<typeof setTimeout> | undefined;
+
+    if (isBlinking) {
+      const reset = setTimeout(() => {
+        setIsBlinking(false);
+        setIsComplete(false);
+        setCurrentChars(Array(length).fill('*'));
+        setActiveIndex(0);
+      }, 4000);
+      return () => clearTimeout(reset);
+    }
 
     const interval = setInterval(() => {
-      if (!isPaused && !isBlinking) {
+      if (!isPaused) {
         setCurrentChars((prev) => {
           const newChars = [...prev];
           newChars[activeIndex] = characters[charIndex % characters.length];
@@ -28,7 +39,7 @@ export default function AnimatedPassword({ length = 5 }: AnimatedPasswordProps) 
         charIndex++;
         if (charIndex >= characters.length) {
           isPaused = true;
-          setTimeout(() => {
+          pause = setTimeout(() => {
             isPaused = false;
             charIndex = 0;
             if (activeIndex < length - 1) {
@@ -36,19 +47,15 @@ export default function AnimatedPassword({ length = 5 }: AnimatedPasswordProps) 
             } else {
               setIsComplete(true);
               setIsBlinking(true);
-              const blinkInterval = setInterval(() => {
-                setIsBlinking(false);
-                setIsComplete(false);
-                setCurrentChars(Array(length).fill('*'));
-                setActiveIndex(0);
-                clearInterval(blinkInterval);
-              }, 4000);
             }
           }, 1000);
         }
       }
     }, 1000);
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      clearTimeout(pause);
+    };
   }, [activeIndex, length, isComplete, isBlinking]);
 
   return (

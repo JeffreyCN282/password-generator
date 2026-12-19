@@ -41,7 +41,14 @@ export default function PasswordRow({
   const fieldRef = useRef<HTMLDivElement>(null);
   const density = useDensity(fieldRef);
   const showLabel = density === 'labels';
-  const [copied, setCopied] = useState(false);
+  // A second successful copy restarts the feedback window.
+  const [copyCount, setCopyCount] = useState(0);
+  const copied = copyCount > 0;
+  useEffect(() => {
+    if (!copyCount) return;
+    const reset = setTimeout(() => setCopyCount(0), 1000);
+    return () => clearTimeout(reset);
+  }, [copyCount]);
   const [menu, setMenu] = useState<{ kind: 'more' | 'share'; anchor: HTMLElement } | null>(null);
   const closeMenu = () => setMenu(null);
 
@@ -51,8 +58,7 @@ export default function PasswordRow({
   const handleCopy = async () => {
     const copiedOk = await onCopy(index);
     if (!copiedOk) return;
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1000);
+    setCopyCount((count) => count + 1);
   };
 
   const generate = () => onGenerate(index);
