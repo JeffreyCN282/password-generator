@@ -193,6 +193,12 @@ src/
 - Enable the character groups you need: uppercase, lowercase, numbers, and symbols.
 - Generate, copy, copy all, or download the result.
 
+#### Generate and copy with the keyboard
+
+1. Press **Tab** until you reach **Generate**. If the row is narrow, open **More actions** with **Enter** and use the arrow keys to reach **Generate**.
+2. Press **Enter** to generate a new value. Wait for the animation to finish.
+3. Use **Shift+Tab** to return to **Copy** beside the generated value. Press **Enter** and look for **Copied**.
+
 ### 2. Review strength
 
 - Each generated password is analyzed with [`zxcvbn`](https://github.com/dropbox/zxcvbn), a password-strength estimator designed to model realistic guessing attacks instead of relying only on simple character rules.
