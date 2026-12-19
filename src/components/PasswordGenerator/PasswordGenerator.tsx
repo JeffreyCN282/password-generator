@@ -241,11 +241,17 @@ export default function PasswordGenerator({ language }: PasswordGeneratorProps) 
   const handleDownloadAll = (list: string[]) => {
     if (list.length === 0) return;
     const link = document.createElement('a');
-    link.href = URL.createObjectURL(new Blob([list.join('\n')], { type: 'text/plain' }));
+    const url = URL.createObjectURL(new Blob([list.join('\n')], { type: 'text/plain' }));
+    link.href = url;
     link.download = 'passwords.txt';
     document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    try {
+      link.click();
+    } finally {
+      link.remove();
+      // Give the browser a turn to start reading the blob before releasing it.
+      window.setTimeout(() => URL.revokeObjectURL(url), 0);
+    }
     ga('passwords_downloaded', { count: list.length, ui_language: language, surface: 'bulk' });
   };
 

@@ -210,8 +210,12 @@ describe('PasswordGenerator', () => {
 
     it('copies, regenerates and downloads the whole list from the toolbar', async () => {
       const writeText = stubClipboard();
-      // jsdom has no createObjectURL; stub just that, URL itself must stay a constructor
-      Object.defineProperty(URL, 'createObjectURL', { value: vi.fn(() => 'blob:passwords'), configurable: true });
+      // Preserve the URL constructor and isolate the browser-only blob methods.
+      const revoke = vi.fn();
+      vi.stubGlobal('URL', class extends URL {
+        static createObjectURL = vi.fn(() => 'blob:passwords');
+        static revokeObjectURL = revoke;
+      });
       const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {});
       await renderGenerator();
       openBulk();
@@ -233,6 +237,9 @@ describe('PasswordGenerator', () => {
 
       fireEvent.click(toolbarBtn('Download'));
       expect(click).toHaveBeenCalledOnce();
+      expect(revoke).not.toHaveBeenCalled();
+      await waitFor(() => expect(revoke).toHaveBeenCalledWith('blob:passwords'));
+      expect(revoke).toHaveBeenCalledOnce();
       expect(lastEvent('passwords_downloaded')).toMatchObject({ count: 10, surface: 'bulk' });
       click.mockRestore();
     });
